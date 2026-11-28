@@ -153,6 +153,143 @@
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
 
 
+<details class="staticReport" id="static-261129" open>
+<summary><span class="staticDate">11.29</span><span class="staticTitle">로봇·서보·비전을 EtherCAT 한 축으로 묶는 Kawasaki–Beckhoff PC 제어 협업</span><span class="staticAxis">전기·제어</span></summary>
+<div class="staticMeta"><div class="tags"><span class="tag">PC 제어</span><span class="tag">산업용 로봇</span><span class="tag">EtherCAT</span><span class="tag">TwinCAT</span><span class="tag">개방형 제어</span></div><p>Kawasaki Heavy Industries와 Beckhoff는 중앙 PC 제어기에서 로봇·실시간 모션·안전·시스템 통합을 실행하고 EtherCAT으로 서보·카메라·I/O·컨베이어를 연결하는 차세대 로봇 제어구조를 공동 검토합니다.</p></div>
+<article class="reportBody staticContent"><div class="newsArticle">
+<header class="newsHeader"><p class="newsKicker">개방형 로봇 PC 제어 · 2026-11-29</p><h2>로봇·서보·비전을 EtherCAT 한 축으로 묶는 Kawasaki–Beckhoff PC 제어 협업</h2><p class="newsLead">Kawasaki Heavy Industries와 Beckhoff Automation은 2026년 11월 27일 SPS 2026에서 산업용 로봇의 개방형 제어기술을 공동 개발하기 위한 MOU를 발표했습니다. 양사는 Kawasaki 로봇시스템에 EtherCAT을 적용하고 TwinCAT을 포함한 PC 기반 제어를 검토하며, 시스템 통합업체용 교육·지원체계도 함께 설계합니다.</p></header>
+<section class="articleSummary" aria-label="오늘 리포트 요약">
+<div><strong>오늘 전체 흐름</strong><p>최근 24시간에 설비 제어구조를 바꿀 새 공식발표는 없었습니다. 최근 일주일에는 로봇 전용제어기와 주변장치별 인터페이스를 유지하는 대신 PC 제어와 실시간 산업통신으로 로봇·비전·설비제어를 한 구조에 넣으려는 움직임이 이어졌습니다.</p></div>
+<div><strong>주요 기술</strong><p>공개 구성도는 중앙 PC 제어기에 개방형 소프트웨어, 안전·보안, 실시간 모션과 시스템 통합기능을 배치합니다. EtherCAT은 로봇, 서보, 카메라, I/O와 컨베이어를 같은 현장망으로 연결합니다.</p></div>
+<div><strong>선정 이유</strong><p>2025년 iREX에서 공개한 차세대 제어기 개념이 11월 27일 양사 공동 워킹그룹과 세 가지 실행과제로 바뀌었습니다. EtherCAT 채택, TwinCAT 적용 검토와 SI 교육까지 범위가 정해져 후속 시험항목을 구체화할 수 있습니다.</p></div>
+</section>
+
+<h3>주요 내용</h3>
+<p><b>확인된 사실.</b> Kawasaki Heavy Industries와 Beckhoff Automation은 독일 뉘른베르크 SPS 2026에서 차세대 로봇 제어 협업 MOU를 체결했습니다. 양사는 첫째 시스템 통합업체용 교육·지원체계, 둘째 Kawasaki 산업용 로봇시스템의 EtherCAT 적용, 셋째 TwinCAT을 포함한 PC 기반 제어 적용 가능성을 공동 검토합니다. 양사는 별도 워킹그룹을 구성해 이 세 과제를 추진합니다.</p>
+<p><b>공급사 설명.</b> Kawasaki는 제조현장에서 로봇이 카메라, 센서, AI와 클라우드에 연결될수록 제조사별 개별 연결·제어가 시스템 구축 부담을 키운다고 설명합니다. Beckhoff는 TwinCAT이 한 PC에서 PLC, 모션, 통신, 측정, 비전과 로봇 런타임을 실행하고 EtherCAT이 현장장치의 실시간 데이터 경로를 맡을 수 있다고 제시합니다.</p>
+<p><b>작성자 해석.</b> 이번 발표의 변화는 로봇 통신규격 하나를 추가하는 수준이 아닙니다. 로봇 전용제어기, 설비 PLC, 비전 PC와 게이트웨이를 장치별로 연동하던 구조에서 중앙 PC 제어기를 공통 제어축으로 두고 로봇·서보·카메라·I/O를 EtherCAT에 배치하려는 시도입니다. 상용 하드웨어와 지원 로봇 목록은 아직 공개되지 않았으므로 현재 판단대상은 제품성능이 아니라 제어경계와 통합시험 방법입니다.</p>
+
+<h3>기술 구조와 작동 과정</h3>
+<ol>
+<li>중앙 PC 제어기는 TwinCAT 실시간 런타임에서 로봇 궤적, 서보축, 컨베이어와 설비 순서를 계산합니다.</li>
+<li>EtherCAT 현장망은 로봇, 서보드라이브, 카메라 트리거, I/O와 주변장치에 주기 데이터를 전달합니다.</li>
+<li>카메라는 작업물 위치와 상태를 PC 제어기로 보냅니다. 제어기는 비전 결과와 설비 인터록을 확인한 뒤 로봇과 컨베이어 명령을 같은 실행순서에 반영합니다.</li>
+<li>HMI는 작업자 명령과 상태를 표시하고 IT·클라우드 연결은 생산데이터와 분석결과를 상위시스템으로 보냅니다.</li>
+<li>안전기능은 로봇·서보·주변설비의 정지요구를 처리합니다. 실제 적용 전에는 안전신호 경로, 독립성, 정지시간과 인증범위를 별도 확인해야 합니다.</li>
+</ol>
+
+<h3>기존 방식과 달라진 점</h3>
+<p>기존 로봇 셀은 제조사 전용 로봇 제어기, 설비 PLC, 비전 PC와 서보제어기가 각자 프로그램과 통신주기를 가집니다. 시스템 통합업체는 로봇 좌표, PLC 인터록, 비전 결과와 컨베이어 위치를 장치별 인터페이스로 맞춥니다. 새 구상은 중앙 PC 제어기에 실시간 모션·로봇·비전·설비논리를 모으고 EtherCAT을 공통 현장망으로 사용해 장치 간 데이터 복사와 게이트웨이를 줄이는 구조입니다.</p>
+
+<figure class="reportVisual" aria-labelledby="visual-261129-1-title">
+<figcaption><strong id="visual-261129-1-title">장치별 로봇 셀과 중앙 PC·EtherCAT 통합구조 비교</strong><span>왼쪽은 로봇 제어기, 설비 PLC와 비전 PC가 개별 인터페이스로 연결됩니다. 오른쪽은 중앙 PC 제어기가 실시간 모션·로봇·비전·설비논리를 실행하고 EtherCAT이 현장장치를 잇습니다. 직접 제작한 설명도·실제 배치도 아님.</span></figcaption>
+<div class="visualScroll"><svg viewBox="0 0 960 470" role="img" aria-labelledby="visual-261129-1-svg-title visual-261129-1-desc">
+<title id="visual-261129-1-svg-title">기존 장치별 로봇 제어와 Kawasaki Beckhoff 개방형 PC 제어구조 비교</title>
+<desc id="visual-261129-1-desc">기존 구조는 로봇 전용제어기, 설비 PLC, 비전 PC와 서보제어기를 개별 연결합니다. 새 구조는 중앙 PC 제어기에서 실시간 모션, 시스템 통합, 안전과 개방형 소프트웨어를 실행하며 EtherCAT이 로봇, 서보, 카메라, 입출력과 컨베이어를 연결합니다.</desc>
+<defs><marker id="arr261129a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#35576d"/></marker></defs>
+<rect x="20" y="25" width="440" height="420" rx="18" fill="#f8fafc" stroke="#bcc9d3" stroke-width="2"/><text x="44" y="62" font-size="24" font-weight="800" fill="#0f2942">기존: 장치별 제어·연동</text>
+<rect x="50" y="100" width="150" height="72" rx="12" fill="#edf5fb" stroke="#2d6da3" stroke-width="2"/><text x="125" y="130" text-anchor="middle" font-size="16" font-weight="800">로봇 전용제어기</text><text x="125" y="153" text-anchor="middle" font-size="13">궤적·축 제어</text>
+<rect x="260" y="100" width="150" height="72" rx="12" fill="#eaf7f5" stroke="#168c80" stroke-width="2"/><text x="335" y="130" text-anchor="middle" font-size="16" font-weight="800">설비 PLC</text><text x="335" y="153" text-anchor="middle" font-size="13">인터록·순서</text>
+<rect x="50" y="238" width="150" height="72" rx="12" fill="#f3eefb" stroke="#70509a" stroke-width="2"/><text x="125" y="268" text-anchor="middle" font-size="16" font-weight="800">비전 PC</text><text x="125" y="291" text-anchor="middle" font-size="13">카메라·좌표</text>
+<rect x="260" y="238" width="150" height="72" rx="12" fill="#fff6e6" stroke="#a86d16" stroke-width="2"/><text x="335" y="268" text-anchor="middle" font-size="16" font-weight="800">서보·컨베이어</text><text x="335" y="291" text-anchor="middle" font-size="13">별도 축 제어</text>
+<path d="M200 136H260M125 172V238M335 172V238M200 274H260" stroke="#35576d" stroke-width="4" marker-end="url(#arr261129a)"/><text x="55" y="365" font-size="14" fill="#526170">제조사별 통신과 좌표변환</text><text x="55" y="391" font-size="14" fill="#526170">프로젝트·예비품·주기 관리 분리</text>
+<rect x="500" y="25" width="440" height="420" rx="18" fill="#f3faf8" stroke="#73b9ac" stroke-width="2"/><text x="524" y="62" font-size="24" font-weight="800" fill="#0f2942">새 구상: 중앙 PC 제어축</text>
+<rect x="585" y="90" width="270" height="115" rx="14" fill="#edf5fb" stroke="#2d6da3" stroke-width="2"/><text x="720" y="121" text-anchor="middle" font-size="18" font-weight="800">PC 기반 중앙제어기</text><text x="720" y="148" text-anchor="middle" font-size="13">실시간 모션·시스템 통합</text><text x="720" y="173" text-anchor="middle" font-size="13">개방형 소프트웨어·안전·보안</text>
+<rect x="585" y="235" width="270" height="48" rx="10" fill="#fff6e6" stroke="#a86d16" stroke-width="2"/><text x="720" y="266" text-anchor="middle" font-size="17" font-weight="800">EtherCAT 공통 현장망</text>
+<rect x="520" y="330" width="78" height="58" rx="9" fill="#fff" stroke="#168c80"/><text x="559" y="365" text-anchor="middle" font-size="13">로봇</text>
+<rect x="610" y="330" width="78" height="58" rx="9" fill="#fff" stroke="#168c80"/><text x="649" y="365" text-anchor="middle" font-size="13">서보</text>
+<rect x="700" y="330" width="78" height="58" rx="9" fill="#fff" stroke="#168c80"/><text x="739" y="365" text-anchor="middle" font-size="13">카메라</text>
+<rect x="790" y="330" width="60" height="58" rx="9" fill="#fff" stroke="#168c80"/><text x="820" y="365" text-anchor="middle" font-size="13">I/O</text>
+<rect x="862" y="330" width="60" height="58" rx="9" fill="#fff" stroke="#168c80"/><text x="892" y="365" text-anchor="middle" font-size="13">반송</text>
+<path d="M720 205V235M720 283V310M559 310V330M649 310V330M739 310V330M820 310V330M892 310V330M559 310H892" stroke="#35576d" stroke-width="4" marker-end="url(#arr261129a)"/>
+</svg></div>
+<p class="visualNote">구조 근거: Kawasaki Heavy Industries 2026년 11월 27일 공식 구성도. 중앙 PC 제어기의 개방형 소프트웨어, 안전·보안, 실시간 모션, 시스템 통합과 EtherCAT 하위 로봇·서보·카메라·I/O·컨베이어 연결을 표시했습니다.</p>
+</figure>
+
+<h4>장점</h4>
+<ul>
+<li>로봇, 비전, 컨베이어와 설비 I/O가 같은 현장망과 시간기준을 사용하면 장치 사이의 좌표·상태 복사단계를 줄일 수 있습니다.</li>
+<li>로봇과 설비 모션을 중앙 PC의 실시간 런타임에서 실행하면 컨베이어 추종과 다축 동작을 하나의 프로젝트에서 조정할 수 있습니다.</li>
+<li>개방형 인터페이스는 로봇 주변의 카메라, 서보와 소프트웨어를 용도에 맞게 선택할 여지를 넓힙니다.</li>
+<li>양사가 SI 교육·지원체계를 공동 검토하므로 하드웨어 통합뿐 아니라 엔지니어링 절차를 표준화할 수 있습니다.</li>
+</ul>
+<hr>
+<h4>한계</h4>
+<ul>
+<li>현재 공개단계는 MOU와 적용 검토입니다. 지원 로봇모델, PC 사양, 상용화 일정과 가격은 발표되지 않았습니다.</li>
+<li>공개 구성도에는 EtherCAT 주기, 로봇 보간주기, 축 동기오차와 비전 입력 후 출력까지의 지연값이 없습니다.</li>
+<li>중앙 PC에 로봇·설비·비전 기능을 모으면 PC나 공통 현장망 장애가 셀 전체에 미치는 범위가 커질 수 있습니다.</li>
+<li>안전·보안 기능이 구성도에 포함됐지만 실제 안전등급, 인증범위와 비상정지 경로는 제품화 단계에서 확인해야 합니다.</li>
+</ul>
+
+<h3>현장 적용과 당사 공정·PC 제어 연결점</h3>
+<p><b>공개 적용단계.</b> Kawasaki는 2025년 12월 iREX에서 EtherCAT 중심의 차세대 로봇 제어기 개념을 공개했습니다. 2026년 11월 SPS에서는 Beckhoff와 MOU를 체결하고 공동 워킹그룹, EtherCAT 적용, TwinCAT 검토와 SI 지원을 실행항목으로 정했습니다. 특정 고객 생산라인의 사이클타임, 정지시간 또는 불량률 개선값은 아직 공개자료에 없습니다.</p>
+<p><b>연결해 볼 부분.</b> 일반 조립·이송 셀에서 로봇 2대, 컨베이어, 비전카메라와 원격 I/O를 하나의 PC 제어 프로젝트에 배치하는 비교시험이 가능합니다. 기존 분리구성의 로봇–PLC 핸드셰이크, 좌표변환 태그와 게이트웨이 수를 세고, 통합구성에서 줄어든 태그 수와 늘어난 공통 장애영향을 함께 산정해야 합니다.</p>
+
+<h3>사전검증 순서</h3>
+<ol>
+<li><b>기준구성 고정.</b> 기존 로봇 전용제어기, 설비 PLC와 비전 PC 구성에서 로봇 2대, 서보 4축, 카메라 2대와 원격 I/O 64점을 동일 작업으로 운전합니다. 로봇–PLC 핸드셰이크 지연, 비전응답과 전체 사이클시간을 기록합니다.</li>
+<li><b>통합구성 작성.</b> 같은 작업순서와 인터록을 중앙 PC 제어기에 배치하고 EtherCAT으로 로봇, 서보, 카메라 트리거와 I/O를 연결합니다. 기존과 동일한 속도·가감속·안전영역을 사용합니다.</li>
+<li><b>동기성 측정.</b> 1밀리초 현장망 주기와 1천만 제어주기 조건에서 최대지터, 로봇–컨베이어 위치오차와 카메라 트리거 편차를 잽니다. 합격기준은 주기누락 0회와 기존구성 대비 위치오차 10% 이내입니다.</li>
+<li><b>안전정지 시험.</b> 로봇, 서보와 컨베이어가 동시에 운전할 때 비상정지와 보호문 입력을 각각 20회 발생시킵니다. 입력시점부터 각 축 정지까지의 시간과 정지순서가 위험성 평가값을 만족하는지 확인합니다.</li>
+<li><b>장애격리 시험.</b> 카메라 단절, EtherCAT 슬레이브 이탈, TwinCAT 태스크 과부하와 상위망 단절을 각각 주입합니다. 로봇·컨베이어의 안전상태, 오류전파 범위와 복구시간을 기록합니다.</li>
+<li><b>엔지니어링 비교.</b> 장치별 프로젝트 수, 인터페이스 태그 수, 좌표변환 코드, 예비품과 복구절차를 기존구성과 비교합니다. 개발시간 감소가 공통장애와 교육비용 증가보다 큰지 판정합니다.</li>
+</ol>
+
+<figure class="reportVisual" aria-labelledby="visual-261129-2-title">
+<figcaption><strong id="visual-261129-2-title">동기성·안전정지·장애범위를 함께 재는 시험 위치</strong><span>EtherCAT 분석기와 출력 측정기는 현장망 주기와 축 정지를 기록합니다. 비전 PC, 부하발생기와 장애주입기는 카메라 단절·태스크 과부하·슬레이브 이탈을 재현합니다. 직접 제작한 측정 위치도·실제 시험설비 배치도 아님.</span></figcaption>
+<div class="visualScroll"><svg viewBox="0 0 960 430" role="img" aria-labelledby="visual-261129-2-svg-title visual-261129-2-desc">
+<title id="visual-261129-2-svg-title">개방형 로봇 PC 제어 사전검증 장비와 측정 위치</title>
+<desc id="visual-261129-2-desc">중앙 PC 제어기는 EtherCAT을 통해 로봇 두 대, 서보 네 축, 카메라 두 대와 입출력 64점에 연결됩니다. 네트워크 분석기, 출력 측정기와 장애주입기가 동기오차, 안전정지시간과 복구시간을 기록합니다.</desc>
+<defs><marker id="arr261129b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#35576d"/></marker></defs>
+<rect x="340" y="58" width="280" height="120" rx="16" fill="#edf5fb" stroke="#2d6da3" stroke-width="3"/><text x="480" y="94" text-anchor="middle" font-size="23" font-weight="800">중앙 PC 제어기</text><text x="480" y="124" text-anchor="middle" font-size="14">로봇·모션·비전·설비논리</text><text x="480" y="151" text-anchor="middle" font-size="14">태스크 부하·오류 기록</text>
+<rect x="340" y="215" width="280" height="50" rx="10" fill="#fff6e6" stroke="#a86d16" stroke-width="2"/><text x="480" y="247" text-anchor="middle" font-size="17" font-weight="800">EtherCAT 1ms 시험주기</text>
+<rect x="45" y="72" width="190" height="76" rx="12" fill="#eaf7f5" stroke="#168c80" stroke-width="2"/><text x="140" y="103" text-anchor="middle" font-size="16" font-weight="800">로봇 2대·서보 4축</text><text x="140" y="127" text-anchor="middle" font-size="13">위치·정지시간 측정</text>
+<rect x="45" y="276" width="190" height="76" rx="12" fill="#f3eefb" stroke="#70509a" stroke-width="2"/><text x="140" y="307" text-anchor="middle" font-size="16" font-weight="800">카메라 2대·I/O 64점</text><text x="140" y="331" text-anchor="middle" font-size="13">트리거·출력시점 측정</text>
+<rect x="725" y="72" width="190" height="76" rx="12" fill="#fff3f1" stroke="#b54a3a" stroke-width="2"/><text x="820" y="103" text-anchor="middle" font-size="16" font-weight="800">망 분석기·부하발생기</text><text x="820" y="127" text-anchor="middle" font-size="13">주기·지터·과부하</text>
+<rect x="725" y="276" width="190" height="76" rx="12" fill="#edf5fb" stroke="#2d6da3" stroke-width="2"/><text x="820" y="307" text-anchor="middle" font-size="16" font-weight="800">안전입력·장애주입기</text><text x="820" y="331" text-anchor="middle" font-size="13">정지·이탈·단절·복구</text>
+<path d="M235 110H340M235 314H340M620 110H725M620 314H725M480 178V215M340 240H260V314M620 240H700V314" stroke="#35576d" stroke-width="5" marker-end="url(#arr261129b)"/>
+</svg></div>
+<p class="visualNote">로봇 2대, 서보 4축, 카메라 2대, I/O 64점, 1밀리초 주기, 1천만 제어주기와 20회 안전정지는 비교시험 제안조건입니다. 공개 제품 보증값이 아니며 기존 분리제어 구성과 동일한 작업·속도·안전영역에서 상대값을 판정합니다.</p>
+</figure>
+
+<h3>관련 업체와 접촉 경로</h3>
+<p><a href="https://kawasakirobotics.com/kr/" target="_blank" rel="noopener noreferrer"><b>한국가와사키로보틱스</b></a>는 Kawasaki 산업용 로봇의 국내 공급, 시스템 상담과 서비스 지원을 제공합니다. 공개 협업구조의 대상 로봇, 제어기 출시계획과 국내 공동검증 가능범위는 공식 문의창구로 확인할 수 있습니다.</p>
+<p><a href="https://www.beckhoff.com/ko-kr/" target="_blank" rel="noopener noreferrer"><b>Beckhoff Automation Korea</b></a>는 산업용 PC, EtherCAT, TwinCAT 모션·비전·안전 기술을 국내에서 지원합니다. 실시간 태스크 설계와 EtherCAT 구성은 support-kr@beckhoff.com 또는 02-2107-3242로 문의할 수 있습니다.</p>
+
+<details class="articleDisclosure termsDisclosure"><summary>용어 설명</summary><section class="termNotes" aria-label="용어 설명"><ol>
+<li id="term-261129-1"><b>PC · Personal Computer</b><span>운영체제 위에서 제어·화면·비전과 데이터 프로그램을 실행하는 범용 컴퓨터 구조입니다.</span></li>
+<li id="term-261129-2"><b>IPC · Industrial Personal Computer</b><span>진동·온도·연속운전 조건에 맞춰 산업현장용으로 설계한 컴퓨터입니다.</span></li>
+<li id="term-261129-3"><b>PLC · Programmable Logic Controller</b><span>센서 입력, 순서논리와 구동기 출력을 정해진 주기에 처리하는 산업용 제어기입니다.</span></li>
+<li id="term-261129-4"><b>HMI · Human-Machine Interface</b><span>로봇과 설비상태를 표시하고 작업자가 운전값을 입력하는 화면입니다.</span></li>
+<li id="term-261129-5"><b>I/O · Input/Output</b><span>센서 입력과 밸브·모터 등의 출력신호를 제어기와 주고받는 입출력입니다.</span></li>
+<li id="term-261129-6"><b>IT · Information Technology</b><span>서버, 업무시스템과 클라우드 데이터망을 관리하는 정보기술 영역입니다.</span></li>
+<li id="term-261129-7"><b>AI · Artificial Intelligence</b><span>영상·센서데이터에서 상태를 판단하거나 작업계획을 만드는 인공지능 기술입니다.</span></li>
+<li id="term-261129-8"><b>SI · System Integrator</b><span>로봇, 제어기와 주변장치를 한 생산시스템으로 설계·구축하는 시스템 통합업체입니다.</span></li>
+<li id="term-261129-9"><b>MOU · Memorandum of Understanding</b><span>양사가 공동 검토할 목적과 범위를 정한 기본합의서입니다.</span></li>
+<li id="term-261129-10"><b>EtherCAT · Ethernet for Control Automation Technology</b><span>로봇, 서보와 I/O를 짧은 주기로 동기 연결하는 실시간 산업용 이더넷입니다.</span></li>
+<li id="term-261129-11"><b>TwinCAT · The Windows Control and Automation Technology</b><span>PC에서 PLC·모션·로봇·비전·통신기능을 실행하는 Beckhoff 자동화 소프트웨어 제품명입니다.</span></li>
+<li id="term-261129-12"><b>SPS · Smart Production Solutions</b><span>2026년 11월 24~26일 독일 뉘른베르크에서 열린 산업자동화 전시회입니다.</span></li>
+<li id="term-261129-13"><b>iREX · International Robot Exhibition</b><span>Kawasaki가 2025년 12월 차세대 로봇 제어기 개념을 공개한 일본 국제로봇전시회입니다.</span></li>
+<li id="term-261129-14"><b>Kawasaki</b><span>Kawasaki Heavy Industries의 산업용 로봇 제품과 사업을 가리키는 상표명입니다.</span></li>
+<li id="term-261129-15"><b>Beckhoff</b><span>산업용 PC, EtherCAT과 TwinCAT을 공급하는 Beckhoff Automation의 회사·상표명입니다.</span></li>
+<li id="term-261129-16"><b>실시간 모션제어</b><span>정해진 주기 안에 여러 축의 위치·속도 명령을 계산하고 동기화하는 제어방식입니다.</span></li>
+<li id="term-261129-17"><b>개방형 제어</b><span>여러 제조사의 장치와 소프트웨어를 공개 인터페이스로 조합할 수 있게 한 제어구조입니다.</span></li>
+</ol></section></details>
+
+<h3>공식 근거자료</h3>
+<ol class="sourceList">
+<li><a href="https://www.khi.co.jp/pressrelease/news_261127-1.pdf" target="_blank" rel="noopener noreferrer"><b>Kawasaki Heavy Industries·Beckhoff 공동 MOU 발표</b></a><span>2026-11-27 · 개방형 로봇 제어구성도, EtherCAT·TwinCAT 적용검토와 공동 워킹그룹</span></li>
+<li><a href="https://www.beckhoff.com/en-gb/company/news/open-control-technologies-for-next-generation-robot-systems.html" target="_blank" rel="noopener noreferrer"><b>Open control technologies for next-generation robot systems</b></a><span>2026-11-26 · 협업목적, 3개 검토영역과 PC 기반 제어의 로봇 적용범위</span></li>
+<li><a href="https://www.beckhoff.com/ko-kr/products/automation/twincat/" target="_blank" rel="noopener noreferrer"><b>TwinCAT automation software</b></a><span>2026-11-29 확인 · PC 실시간 런타임, 모션·비전·로봇과 개방형 확장구조</span></li>
+<li><a href="https://www.beckhoff.com/media/downloads/information-media/flyer_beckhoff_robotic-2.pdf" target="_blank" rel="noopener noreferrer"><b>PC-based control for robotics</b></a><span>2026 제품자료 · 중앙 PC의 로봇·모션·비전·안전 통합과 EtherCAT 현장구조</span></li>
+<li><a href="https://kawasakirobotics.com/kr/" target="_blank" rel="noopener noreferrer"><b>Kawasaki Robotics Korea 공식 홈페이지</b></a><span>2026-11-29 확인 · 국내 산업용 로봇 공급·서비스와 공식 문의경로</span></li>
+</ol>
+<p class="reportAuthor">작성자 · 김남인, 선행제어기술팀 미래기술파트</p>
+</div></article></details>
+
+
+
 <details class="staticReport" id="static-261128" open>
 <summary><span class="staticDate">11.28</span><span class="staticTitle">결정론 제어와 컨테이너 앱을 한 IPC에 합친 Rockwell LogixEdge</span><span class="staticAxis">전기·제어</span></summary>
 <div class="staticMeta"><div class="tags"><span class="tag">PC 제어</span><span class="tag">LogixEdge</span><span class="tag">컨테이너</span><span class="tag">EtherNet/IP</span><span class="tag">제어반 축소</span></div><p>Rockwell Automation은 Logix 제어 엔진과 컨테이너형 HMI·분석 앱을 한 산업용 PC에 실행하는 LogixEdge를 SPS 2026에서 시연했습니다. 1기가비트/초 포트 2개를 제어와 워크로드에 각각 배정해 단일장치 통합과 통신경로 분담을 함께 설계했습니다.</p></div>
@@ -7174,6 +7311,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261126","date":"2026-11-26","title":"외장센서·배터리 없이 자속·온도·진동 진단을 모터에 내장한 ABB Intelleqt","axis":"전기·제어","category":"공장내장형 지능모터","tags":["ABB Intelleqt","지능형 모터","에너지 하베스팅","엣지 진단","상태감시"],"summary":"ABB는 공극 자속·온도·진동 센서, 에너지 하베스팅과 엣지 진단을 제조단계에 내장한 Intelleqt 저압모터를 공개했습니다. 외장센서와 배터리 없이 첫 회전부터 상태데이터를 생성합니다.","discovery":"공극 자속·온도·진동 센서, 에너지 하베스팅, 엣지 진단과 무선통신을 11~1,300 kW 저압모터 제조단계에 통합한 구조","why":"기존 Smart Sensor는 모터 외함에서 표면온도·진동을 배터리로 주기 측정했습니다. Intelleqt는 자속측정·자체발전·연속 엣지 진단을 모터 내부기능으로 바꿨습니다.","study":"공극 자속, 온도·진동, 에너지 하베스팅, 엣지 진단, LED 상태, MQTT, 데이터 소유권, 기준센서 비교, 오경보, 통신복구","companies":"ABB코리아는 저압모터, 드라이브와 디지털 상태감시를 지원하며 Intelleqt의 국내 출시와 공동검증 범위를 협의할 수 있습니다.","poc":"동일 부하에서 내장값과 기준센서값을 비교하고 정렬불량·불평형·냉각방해 조건의 경고선행시간, 오경보, 데이터누락과 복구시간을 측정합니다.","caution":"공개 내용: 11~1,300 kW 사양, 자속·온도·진동, 자체발전, 엣지진단과 무선연결. 현장 확인: 측정편차, 오경보·미검출, 내장기능 정비와 국내 출시.","source_use":"11월 24일 ABB 공식발표와 제품페이지·리플릿을 중심으로 기존 Smart Sensor 기술자료와 한국 고객센터를 대조","sourceCount":5,"weekly":{"topic":"센서·진단 내장 모터","change":"외장센서와 배터리 대신 모터가 자체발전해 상태를 연속 진단합니다.","check":"측정편차·경고선행시간·오경보·통신복구를 함께 잽니다."}});
     reports.push({"id":"261127","date":"2026-11-27","title":"8코어·이중 필드버스·직결 I/O를 한 DIN레일 PC에 묶은 Beckhoff CX54x0","axis":"전기·제어","category":"DIN레일 멀티코어 제어기","tags":["PC제어","CX54x0","EtherCAT","제어반 축소","멀티코어"],"summary":"Beckhoff CX54x0은 최대 8코어·16기가바이트, 2.5기가비트/초 이더넷 2개, 필드버스 모듈 2개와 EtherCAT 단자 직결을 한 DIN레일 PC에 묶습니다.","discovery":"최대 8코어·16기가바이트, 이중 2.5기가비트 이더넷, 시스템·필드버스 모듈 2개와 EtherCAT·K-bus 단자 직결을 같은 계열 크기에 통합한 구조","why":"기존 CX52x0은 최대 4코어·8기가바이트·확장모듈 1개였습니다. CX54x0은 연산자원과 필드버스 확장을 함께 늘려 제어·화면·통신 통합범위를 바꿨습니다.","study":"멀티코어 태스크 분리, EtherCAT 직결, 이중 필드버스, 2.5기가비트 이더넷, 1초 UPS, CFast 교체복구, 제어주기 지터, 열부하","companies":"Beckhoff Automation Korea는 산업용 PC, TwinCAT, EtherCAT I/O와 모션 제품의 국내 영업·기술지원을 제공합니다.","poc":"1밀리초 태스크와 HMI·로그·통신 부하를 함께 실행해 1천만 주기의 지터·누락, 55도 열부하, 통신복구와 20회 정전저장을 기존 제어기와 비교합니다.","caution":"공개 내용: 하드웨어 사양, 직결 I/O, 코어분할과 지원 운영체제. 현장 확인: 실제 태스크주기, 온도, 장애영향범위와 예비본체 복구시간.","source_use":"11월 24일 Beckhoff 공식발표와 CX54x0 제품자료를 중심으로 CX52x0 사양, SPS 공개시연과 한국 기술지원 경로를 대조","sourceCount":6,"weekly":{"topic":"8코어 DIN레일 엣지 제어기","change":"제어·화면·통신을 한 팬리스 PC와 직결 I/O에 묶습니다.","check":"고부하에서 주기지터·온도·통신복구·데이터보존을 잽니다."}});
     reports.push({"id":"261128","date":"2026-11-28","title":"결정론 제어와 컨테이너 앱을 한 IPC에 합친 Rockwell LogixEdge","axis":"전기·제어","category":"소프트웨어 정의 엣지 제어기","tags":["PC제어","LogixEdge","컨테이너","EtherNet/IP","제어반 축소"],"summary":"Rockwell LogixEdge는 결정론 Logix 제어, HMI와 컨테이너 앱을 한 IPC에 실행하고 1기가비트/초 포트 2개를 제어 엔진과 워크로드에 각각 배정합니다.","discovery":"결정론 Logix 제어와 컨테이너형 HMI·분석 앱을 단일 IPC에 실행하고 제어 엔진과 워크로드에 전용 1기가비트/초 포트를 각각 배정한 구조","why":"최근 24시간에 더 큰 공식 구조변화는 없었습니다. 11월 24~26일 SPS 시연은 11월 12일 발표 구조를 실제 통합제어 전시로 이어 35개 EtherNet/IP 노드와 포트 분담까지 비교할 수 있게 했습니다.","study":"결정론 제어, 컨테이너 워크로드, 제어·앱 포트 분담, Logix 메모리, Linux 게스트, HMI, OPC UA, MQTT, EtherNet/IP, 부하격리와 장애복구","companies":"로크웰 오토메이션 코리아는 Logix 제어기, FactoryTalk 소프트웨어와 공인대리점 기술지원을 국내에서 제공합니다.","poc":"1밀리초 제어태스크와 35개 노드 조건에서 컨테이너 부하를 0·50·80·95%로 바꾸고 1천만 주기의 지터·누락, 앱 재시작 때 출력연속성과 복구시간을 기존 PLC·IPC 구성과 비교합니다.","caution":"공개 내용: 단일 IPC 구조, 지원 워크로드, 포트·노드·메모리 사양과 SPS 시연. 현장 확인: 제어주기, 자원경합, 앱 갱신 중 출력연속성과 단일장치 장애영향.","source_use":"11월 24~26일 SPS 공식시연을 최신 근거로 삼고 11월 12일 발표, 제품페이지·제품자료와 국내 공인대리점 경로를 대조","sourceCount":5,"weekly":{"topic":"제어·컨테이너 통합 IPC","change":"별도 PLC와 엣지 PC를 한 장치의 제어·앱 영역으로 묶습니다.","check":"앱 부하·재시작 때 주기지터와 출력연속성을 잽니다."}});
+    reports.push({"id":"261129","date":"2026-11-29","title":"로봇·서보·비전을 EtherCAT 한 축으로 묶는 Kawasaki–Beckhoff PC 제어 협업","axis":"전기·제어","category":"개방형 로봇 PC 제어","tags":["PC제어","산업용로봇","EtherCAT","TwinCAT","개방형제어"],"summary":"Kawasaki Heavy Industries와 Beckhoff는 로봇, 서보, 카메라와 I/O를 중앙 PC 제어기와 EtherCAT에 묶는 차세대 로봇 제어구조를 공동 검토합니다.","discovery":"중앙 PC 제어기에 실시간 모션·안전·시스템 통합기능을 두고 EtherCAT으로 로봇·서보·카메라·I/O·컨베이어를 연결하는 개방형 구조","why":"최근 24시간에 더 큰 공식 구조변화는 없었습니다. 11월 27일 Kawasaki 공식자료는 2025년 개념을 EtherCAT 적용, TwinCAT 검토와 SI 지원의 3개 공동과제로 구체화했습니다.","study":"개방형 로봇 제어, 중앙 PC 제어, EtherCAT 동기통신, TwinCAT 실시간 모션, 비전·I/O 통합, 안전정지, 시스템 통합과 장애격리","companies":"한국가와사키로보틱스는 산업용 로봇 공급·서비스를, Beckhoff Automation Korea는 IPC·EtherCAT·TwinCAT 기술지원을 제공합니다.","poc":"로봇 2대와 서보·카메라·I/O를 동일 EtherCAT 주기로 연결해 1천만 주기의 동기오차·지터, 비전응답, 안전정지시간과 통신복구를 기존 분리제어 구성과 비교합니다.","caution":"공개 내용: MOU, 통합구성도와 공동검토 3개 항목. 현장 확인: 지원 로봇·드라이브 목록, 주기·동기오차, 안전인증, 장애범위와 상용화 일정.","source_use":"11월 27일 Kawasaki 공식발표와 11월 26일 Beckhoff 공식발표를 중심으로 TwinCAT·로봇용 PC 제어자료와 국내 지원경로를 대조","sourceCount":5,"weekly":{"topic":"개방형 PC 로봇 제어","change":"로봇과 주변기기의 개별 연동을 PC·EtherCAT 통합구조로 바꿉니다.","check":"로봇·서보·비전 동기지연과 안전정지시간을 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -7535,7 +7673,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
