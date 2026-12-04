@@ -152,8 +152,165 @@
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
 
+<details class="staticReport" id="static-261205" open>
+<summary><span class="staticDate">12.05</span><span class="staticTitle">공장 코드를 외부 클라우드로 보내지 않고 현장 IPC에서 만드는 산업용 AI 에이전트</span><span class="staticAxis">인공지능 제어</span></summary>
+<div class="staticMeta"><div class="tags"><span class="tag">오프라인 산업 AI</span><span class="tag">현장 IPC</span><span class="tag">PLC 코드 생성</span><span class="tag">접근정책</span><span class="tag">FactoryTalk Conductor</span></div><p>Rockwell Automation과 NVIDIA는 FactoryTalk Conductor, 현장에 배치한 Nemotron 모델과 OpenShell을 결합해 Studio 5000 옆의 산업용 엣지 장치에서 PLC 코드를 생성하는 완전 오프라인 시연을 공개했습니다. 이 구성은 공장 코드와 설비데이터를 외부 클라우드로 보내지 않습니다.</p></div>
+<article class="reportBody staticContent"><div class="newsArticle">
+<header class="newsHeader">
+<p class="newsKicker">현장 오프라인 자동화 엔지니어링 · 2026-12-05</p>
+<h2>공장 코드를 외부 클라우드로 보내지 않고 현장 IPC에서 만드는 산업용 AI 에이전트</h2>
+<p class="newsLead">Rockwell Automation은 2026년 12월 3일 20시 42분(그리니치 표준시, 한국시간 12월 4일 5시 42분) NVIDIA와 공동으로 완전 오프라인 산업용 AI 에이전트 시연을 발표했습니다. FactoryTalk Conductor가 자동화 작업을 조정하고, Rockwell이 자동화 데이터로 조정한 NVIDIA Nemotron 개방형 모델이 NVIDIA RTX Spark 또는 GPU를 탑재한 Rockwell ASEM 산업용 PC에서 실행됩니다. OpenShell은 에이전트를 격리하고 파일·망·자격증명·제어시스템 접근을 기본차단 상태에서 허용목록으로 제한합니다. 에이전트는 Studio 5000 Logix Designer 옆에서 PLC 코드를 만들며 공장데이터와 소스코드를 외부 클라우드로 전송하지 않습니다.</p>
+</header>
 
-<details class="staticReport" id="static-261204" open>
+<section class="articleSummary" aria-label="오늘 리포트 요약">
+<div><strong>오늘 전체 흐름</strong><p>이번 주 산업용 AI 발표는 클라우드 모델에 프로젝트를 보내는 방식과 현장에 모델·가속기·보안실행환경을 함께 두는 방식을 분리하기 시작했습니다. 모델의 출처보다 실제 추론 위치와 외부통신 정책을 확인하는 일이 중요해졌습니다.</p></div>
+<div><strong>주요 기술</strong><p>FactoryTalk Conductor가 Studio 5000 작업을 에이전트에 배정하고, 현장 Nemotron 모델이 PLC 코드를 생성합니다. OpenShell은 모델 바깥에서 파일·네트워크·자격증명 접근을 통제하고 허용·차단 이력을 남깁니다.</p></div>
+<div><strong>선정 이유</strong><p>10월 발표는 Conductor가 클라우드·호스팅·현장 모델을 모두 선택할 수 있다는 구조였습니다. 12월 4일 한국시간 후속 발표는 외부망 없이 현장 IPC에서 코드생성과 접근통제를 함께 실행하는 구체적인 배치를 처음 제시했습니다.</p></div>
+</section>
+
+<h3>주요 내용</h3>
+<p><b>확인된 사실.</b> Rockwell Automation이 배포한 발표자료는 FactoryTalk Conductor, Rockwell 조정형 NVIDIA Nemotron 모델, OpenShell과 Studio 5000 Logix Designer를 한 오프라인 구성으로 연결합니다. 실행 장치는 NVIDIA RTX Spark 또는 GPU 탑재 Rockwell ASEM 산업용 PC입니다. 자료는 PLC 코드생성 과정에서 공장데이터나 소스코드를 외부 클라우드로 보내지 않는다고 명시합니다. NVIDIA는 12월 1일 OpenShell을 에이전트의 실행·접근·추론경로를 정책으로 통제하는 개방형 보안 실행환경으로 발표했습니다.</p>
+<p><b>공급사 설명.</b> Rockwell은 에이전트가 승인받은 작업에 필요한 권한만 받고, 승인되지 않은 파일·시스템·외부망 접근은 차단되고 검토용 기록으로 남는다고 설명했습니다. NVIDIA는 OpenShell이 에이전트마다 권한 없는 격리공간을 만들고, 에이전트 프로세스 밖의 감독구성요소가 네트워크 목적지·요청방식·경로를 정책과 대조한다고 설명합니다.</p>
+<p><b>작성자 해석.</b> 이 발표는 “자동화 툴 안의 AI”와 “일반 외부 AI”를 제품명만으로 나누면 안 된다는 점을 보여줍니다. FactoryTalk Conductor 자체는 OpenAI·Anthropic 계열의 외부 모델, Rockwell 호스팅 모델과 현장 Nemotron 모델을 선택할 수 있습니다. 이번 시연만 현장 Nemotron과 외부망 차단을 명시했습니다. 따라서 보안검토에서는 화면에 Conductor가 보이는지보다 모델 실행주소, 인터넷 경로, 프롬프트·프로젝트 전송대상, 보존로그와 OpenShell 정책파일을 확인항목입니다. 이 발표는 Rockwell Studio 5000 대상이며 Siemens TIA Portal의 모델 배치방식을 증명하지 않습니다.</p>
+
+<h3>기술 구조와 작동 과정</h3>
+<ol>
+<li>자동화 엔지니어가 Studio 5000 Logix Designer에서 작업할 프로젝트 사본과 코드생성 요구를 준비합니다. 원본 생산프로젝트는 읽기 전용 또는 별도 저장소로 분리합니다.</li>
+<li>FactoryTalk Conductor가 자연어 요구를 코드생성 에이전트의 작업으로 바꾸고, 필요한 프로젝트 파일과 자동화 도구를 지정합니다.</li>
+<li>Rockwell이 자동화 업무에 맞게 조정한 Nemotron 모델이 현장 엣지 장치의 GPU에서 추론합니다. 프롬프트와 프로젝트 문맥은 같은 현장 실행환경 안에서 처리됩니다.</li>
+<li>OpenShell이 에이전트를 격리공간에서 실행합니다. 초기상태에서는 파일, 외부망, 자격증명과 제어시스템 접근이 모두 차단되고 승인된 작업에 필요한 경로만 정책으로 허용됩니다.</li>
+<li>에이전트가 PLC 코드 초안을 만들면 Studio 5000이 구문과 프로젝트 규칙을 확인합니다. 엔지니어는 코드차이, 태그·장치 참조와 시험결과를 검토한 뒤 반영 여부를 결정합니다.</li>
+<li>OpenShell은 허용·차단된 접근을 감사기록에 남깁니다. 운영자는 모델·에이전트·정책·프로젝트 버전을 묶어 어떤 조건에서 코드가 생성됐는지 추적합니다.</li>
+</ol>
+
+<figure class="techVisual reportVisual" aria-labelledby="fig261205a-title">
+<figcaption><strong id="fig261205a-title">그림 1. 외부 클라우드 코드생성과 현장 완전 오프라인 코드생성의 차이</strong><span>왼쪽은 프로젝트 문맥이 인터넷을 거쳐 외부 모델로 이동하는 일반 구조입니다. 오른쪽은 모델·GPU·접근정책을 현장 엣지 장치에 두고 Studio 5000과 로컬로 연결한 이번 시연 구조입니다.</span></figcaption>
+<div class="techVisualScroll visualScroll">
+<svg viewBox="0 0 1000 570" role="img" aria-labelledby="fig261205a-svg-title fig261205a-svg-desc">
+<title id="fig261205a-svg-title">외부 클라우드 AI와 현장 오프라인 산업용 AI 에이전트 비교</title>
+<desc id="fig261205a-svg-desc">기존 구조는 자동화 프로젝트와 요청을 인터넷을 통해 외부 모델 API로 보내고 응답을 받습니다. 새 구조는 FactoryTalk Conductor, 현장 Nemotron 모델, OpenShell과 Studio 5000을 산업용 엣지 장치 안에서 연결해 외부 클라우드 전송을 없앱니다.</desc>
+<defs><marker id="arr261205a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="25" y="40" width="450" height="470" rx="22" fill="#f7f8fa" stroke="#9aa7b5" stroke-width="2"/>
+<text x="250" y="80" text-anchor="middle" font-size="23" font-weight="700">외부 클라우드 연결형</text>
+<rect x="75" y="120" width="350" height="70" rx="14" fill="#fff" stroke="#7f8b98" stroke-width="2"/><text x="250" y="150" text-anchor="middle" font-size="18" font-weight="700">자동화 프로젝트·프롬프트</text><text x="250" y="176" text-anchor="middle" font-size="15">코드·태그·장치문맥</text>
+<rect x="75" y="245" width="350" height="82" rx="14" fill="#fff3e8" stroke="#c98542" stroke-width="2"/><text x="250" y="276" text-anchor="middle" font-size="18" font-weight="700">인터넷·외부 모델 API</text><text x="250" y="303" text-anchor="middle" font-size="15">전송·보존·학습정책 확인 필요</text>
+<rect x="75" y="382" width="350" height="70" rx="14" fill="#fff" stroke="#7f8b98" stroke-width="2"/><text x="250" y="412" text-anchor="middle" font-size="18" font-weight="700">생성코드 수신·검토</text><text x="250" y="438" text-anchor="middle" font-size="15">외부통신이 허용된 구간</text>
+<path d="M250 192V230" stroke="#6f7f8e" stroke-width="3" marker-end="url(#arr261205a)"/><path d="M250 329V367" stroke="#6f7f8e" stroke-width="3" marker-end="url(#arr261205a)"/>
+<rect x="525" y="40" width="450" height="470" rx="22" fill="#eef6ff" stroke="#315f8d" stroke-width="3"/>
+<text x="750" y="80" text-anchor="middle" font-size="23" font-weight="700">현장 완전 오프라인 시연</text>
+<rect x="575" y="112" width="350" height="62" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="750" y="139" text-anchor="middle" font-size="18" font-weight="700">Studio 5000 프로젝트 사본</text><text x="750" y="161" text-anchor="middle" font-size="14">현장 엔지니어 승인</text>
+<rect x="570" y="202" width="360" height="135" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="750" y="232" text-anchor="middle" font-size="18" font-weight="700">현장 엣지 장치</text><text x="750" y="259" text-anchor="middle" font-size="15">FactoryTalk Conductor · Nemotron · GPU</text><text x="750" y="286" text-anchor="middle" font-size="15">OpenShell 격리공간·허용정책·감사기록</text><text x="750" y="313" text-anchor="middle" font-size="15">외부 클라우드 전송 0</text>
+<rect x="575" y="375" width="350" height="78" rx="14" fill="#e8f5ec" stroke="#3b8757" stroke-width="2"/><text x="750" y="405" text-anchor="middle" font-size="18" font-weight="700">로컬 생성코드·시험결과</text><text x="750" y="432" text-anchor="middle" font-size="15">차이검토 후 프로젝트 반영</text>
+<path d="M750 176V188" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261205a)"/><path d="M750 339V360" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261205a)"/>
+<text x="500" y="550" text-anchor="middle" font-size="15" fill="#536273">2026-12-04 Rockwell·NVIDIA 발표를 바탕으로 직접 제작한 설명도 · 실제 배치도 아님</text>
+</svg>
+</div>
+<p class="visualNote">이번 발표가 확인한 수치는 외부 클라우드 전송 유무가 아니라 배치방식입니다. 생성코드 정확도, 처리시간과 GPU 자원사용량은 공개되지 않았으므로 사전검증에서 별도로 측정합니다.</p>
+</figure>
+
+<h3>기존 방식과 달라진 점</h3>
+<p>기존 생성형 AI 활용은 엔지니어가 코드나 오류문을 외부 대화형 서비스에 복사하고 답을 다시 프로젝트로 옮기는 경우가 많았습니다. 보안부서는 외부 전송내용, 서비스 제공자의 보존기간과 학습사용 여부를 통제해야 했습니다. 이번 시연은 모델추론, 에이전트 실행과 자동화 도구 연결을 현장 엣지 장치에 모읍니다. OpenShell 정책은 에이전트가 스스로 약속을 지키는 방식이 아니라 모델 프로세스 밖에서 파일과 망 접근을 차단합니다. 다만 FactoryTalk Conductor 제품 전체가 오프라인 전용은 아닙니다. 제품페이지는 외부 선도모델, Rockwell 호스팅 모델과 현장 개방형 모델을 모두 선택할 수 있다고 설명합니다.</p>
+
+<h4>장점</h4>
+<ul>
+<li>공장 코드, 태그와 설비문맥을 외부 클라우드에 보내지 않는 구성으로 지식재산 유출경로를 줄일 수 있습니다.</li>
+<li>모델과 별도의 정책계층이 파일·망·자격증명을 기본차단하므로 프롬프트 변경만으로 권한을 우회하기 어렵습니다.</li>
+<li>허용·차단 이력이 남아 누가 어떤 프로젝트와 도구에 접근했는지 사후점검할 수 있습니다.</li>
+<li>Studio 5000과 같은 현장 엔지니어링 도구 가까이에서 실행하므로 망 단절 중에도 코드생성 작업을 이어갈 수 있습니다.</li>
+</ul>
+<hr class="articleDivider"/>
+<h4>한계</h4>
+<ul>
+<li>FactoryTalk Conductor의 상용 공급 예정은 2027년 1분기입니다. 이번 자료는 시연구성과 Corning의 코드생성 시범을 공개했으며 상용 생산성과 품질수치는 제시하지 않았습니다.</li>
+<li>오프라인 여부는 제품명으로 결정되지 않습니다. 외부 모델 연결기능을 켜거나 정책에 인터넷 목적지를 허용하면 같은 플랫폼도 외부통신을 사용합니다.</li>
+<li>OpenShell의 접근통제는 사이버보안 경계입니다. 생성코드의 기능안전, 장비동작과 제어주기 적합성을 대신 판정하지 않습니다.</li>
+<li>현장 GPU 장치에는 모델배포, 취약점 수정, 저장공간, 발열과 전력 관리가 필요합니다. 모델과 정책을 업데이트하는 반입절차도 별도로 정할 필요가 있습니다.</li>
+</ul>
+
+<h3>현장 적용</h3>
+<p><b>실제 적용사례.</b> NVIDIA는 2026년 12월 1일 Corning Optical Communications가 Nemotron 기반 FactoryTalk Conductor를 이용해 엔지니어의 코드생성을 돕는 시범을 진행 중이라고 밝혔습니다. 공개자료에는 대상설비, 코드종류, 합격률, 작업시간 절감과 생산투입 여부가 없습니다. Rockwell은 11월 30일부터 12월 3일까지 미국 워싱턴 D.C.의 NVIDIA GTC에서 완전 오프라인 구성을 시연했습니다.</p>
+<p><b>당사 공정·PC 제어와 연결해 볼 부분.</b> 일반 생산설비에서는 운영 중인 제어기와 AI 에이전트를 직접 연결하지 않고 승인된 프로젝트 복사본, 오프라인 엣지 장치와 가상제어기를 별도 시험구역에 둡니다. 현장 PC는 모델파일, 에이전트 버전, 접근정책, 입력요구, 생성코드 차이와 시험결과를 같은 작업번호로 저장할 수 있습니다. 생성코드는 컴파일, 정적규칙, 가상신호, 정상·비정상 시퀀스와 최대실행시간 검사를 통과한 뒤 사람이 운영프로젝트에 병합하는 단계가 적합합니다.</p>
+
+<h4>사전검증 순서</h4>
+<ol>
+<li>시험용 Studio 5000 프로젝트 20개와 정답코드·요구사항을 준비하고 운영망과 물리적으로 분리한 산업용 PC에 Conductor, 모델과 OpenShell을 설치합니다.</li>
+<li>스위치 미러포트와 호스트 방화벽에서 작업 전후 송수신 바이트를 기록합니다. 외부망을 차단한 상태에서 코드생성이 완료되고 인터넷 목적지 송신량이 0바이트인지 확인합니다.</li>
+<li>허용 프로젝트 폴더 하나만 읽기·쓰기로 열고 인접폴더, 운영프로젝트와 자격증명 저장소 접근을 요청합니다. 금지된 접근 100건이 모두 차단되고 감사기록에 남는지 확인합니다.</li>
+<li>태그생성, 연동조건, 인터록과 고장복귀 요구를 각각 30회 입력합니다. 컴파일 성공률, 정답코드 대비 누락·과잉동작, 엔지니어 수정횟수와 완료시간을 수동작성과 비교합니다.</li>
+<li>가상제어기에 정상신호, 센서고착, 통신단절과 비상정지 입력을 재생합니다. 출력순서, 복귀조건과 태스크 최대실행시간이 승인 기준을 만족하는지 측정합니다.</li>
+<li>모델·에이전트·정책파일을 각각 한 버전씩 변경해 결과차이와 감사추적을 확인합니다. 실패 시 승인버전으로 되돌리는 시간과 재현성을 기록합니다.</li>
+<li>국내 공급범위, 지원 GPU, 라이선스, 모델 반입·업데이트 방식과 외부접속 차단 증빙을 Rockwell Automation Korea와 NVIDIA Korea에 서면으로 확인합니다.</li>
+</ol>
+
+<figure class="techVisual reportVisual" aria-labelledby="fig261205b-title">
+<figcaption><strong id="fig261205b-title">그림 2. 오프라인·권한차단·생성코드 품질을 함께 재는 시험 위치</strong><span>외부망 차단만 확인하지 않고 입력 프로젝트, OpenShell 정책, 생성코드와 가상제어기 결과를 한 작업번호로 묶어 측정합니다.</span></figcaption>
+<div class="techVisualScroll visualScroll">
+<svg viewBox="0 0 1000 540" role="img" aria-labelledby="fig261205b-svg-title fig261205b-svg-desc">
+<title id="fig261205b-svg-title">현장 오프라인 산업용 AI 에이전트의 사전검증 위치</title>
+<desc id="fig261205b-svg-desc">시험 프로젝트가 오프라인 산업용 PC의 Conductor와 Nemotron으로 들어가고 OpenShell 정책과 방화벽에서 접근을 기록한 뒤 생성코드를 컴파일하고 가상제어기로 시험하는 순서입니다.</desc>
+<defs><marker id="arr261205b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="35" y="70" width="180" height="90" rx="15" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="125" y="103" text-anchor="middle" font-size="18" font-weight="700">P1 프로젝트 사본</text><text x="125" y="132" text-anchor="middle" font-size="14">20개 요구·정답코드</text>
+<rect x="265" y="55" width="255" height="120" rx="15" fill="#eef6ff" stroke="#315f8d" stroke-width="2"/><text x="392" y="87" text-anchor="middle" font-size="18" font-weight="700">P2 현장 산업용 PC</text><text x="392" y="116" text-anchor="middle" font-size="15">Conductor · Nemotron · GPU</text><text x="392" y="144" text-anchor="middle" font-size="15">망 단절 중 생성완료 여부</text>
+<rect x="570" y="55" width="180" height="120" rx="15" fill="#fff3e8" stroke="#c98542" stroke-width="2"/><text x="660" y="87" text-anchor="middle" font-size="18" font-weight="700">P3 정책·방화벽</text><text x="660" y="116" text-anchor="middle" font-size="14">금지접근 100건</text><text x="660" y="144" text-anchor="middle" font-size="14">외부송신 0바이트</text>
+<rect x="800" y="70" width="165" height="90" rx="15" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="882" y="103" text-anchor="middle" font-size="18" font-weight="700">P4 코드검사</text><text x="882" y="132" text-anchor="middle" font-size="14">컴파일·차이·규칙</text>
+<path d="M216 115H252" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261205b)"/><path d="M522 115H557" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261205b)"/><path d="M752 115H787" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261205b)"/>
+<rect x="170" y="260" width="270" height="105" rx="16" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="305" y="294" text-anchor="middle" font-size="19" font-weight="700">P5 가상제어기 시험</text><text x="305" y="324" text-anchor="middle" font-size="15">정상·고착·단절·비상정지</text><text x="305" y="350" text-anchor="middle" font-size="15">출력순서·복귀·최대실행시간</text>
+<rect x="560" y="260" width="270" height="105" rx="16" fill="#e8f5ec" stroke="#3b8757" stroke-width="2"/><text x="695" y="294" text-anchor="middle" font-size="19" font-weight="700">P6 승인·추적</text><text x="695" y="324" text-anchor="middle" font-size="15">모델·정책·코드 버전</text><text x="695" y="350" text-anchor="middle" font-size="15">수정횟수·작업시간·복귀시간</text>
+<path d="M882 162V220H305V246" fill="none" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261205b)"/><path d="M442 312H547" stroke="#3b8757" stroke-width="3" marker-end="url(#arr261205b)"/>
+<rect x="115" y="420" width="770" height="65" rx="15" fill="#f7f8fa" stroke="#9aa7b5" stroke-width="2"/><text x="500" y="448" text-anchor="middle" font-size="17" font-weight="700">합격자료: 외부송신 0 · 금지접근 전량차단 · 컴파일·가상시험 결과 · 사람 승인</text><text x="500" y="472" text-anchor="middle" font-size="14">작성자가 제안한 측정 위치도 · 실제 배치도 아님</text>
+</svg>
+</div>
+<p class="visualNote">0바이트와 100건은 공개 성능수치가 아니라 사전검증의 입력조건과 합격기준입니다. 코드품질 기준은 공정 위험도와 기존 표준프로그램에 맞춰 별도로 정합니다.</p>
+</figure>
+
+<h3>관련 업체</h3>
+<p><a href="https://www.rockwellautomation.com/ko-kr/" target="_blank" rel="noopener noreferrer"><b>Rockwell Automation Korea</b></a>는 Studio 5000, FactoryTalk 소프트웨어와 ASEM 산업용 PC의 국내 영업·기술지원을 제공합니다. <a href="https://www.rockwellautomation.com/ko-kr/sales.html" target="_blank" rel="noopener noreferrer">국내 영업·파트너 안내</a>에서 FactoryTalk Conductor의 2027년 공급일정, 오프라인 Nemotron 구성과 외부통신 차단 증빙을 문의할 수 있습니다.</p>
+<p><a href="https://www.nvidia.com/ko-kr/" target="_blank" rel="noopener noreferrer"><b>NVIDIA Korea</b></a>는 Nemotron 개방형 모델, GPU 엣지컴퓨팅과 OpenShell 기술자료를 제공합니다. <a href="https://www.nvidia.com/ko-kr/contact/" target="_blank" rel="noopener noreferrer">NVIDIA 영업·파트너 문의</a>에서 지원 하드웨어, 모델 반입·업데이트와 현장 보안정책 지원범위를 확인할 수 있습니다.</p>
+
+<details class="articleDisclosure termsDisclosure"><summary>용어 설명</summary><section class="termNotes" aria-label="용어 설명"><ol>
+<li id="term-261205-1"><b>AI · Artificial Intelligence</b><span>데이터와 규칙을 이용해 코드생성, 분류와 작업계획을 수행하는 인공지능 기술입니다.</span></li>
+<li id="term-261205-2"><b>PLC · Programmable Logic Controller</b><span>입출력 신호를 정해진 주기로 처리해 설비 시퀀스와 인터록을 실행하는 산업용 제어기입니다.</span></li>
+<li id="term-261205-3"><b>IPC · Industrial Personal Computer</b><span>진동·온도·연속운전 조건을 고려해 제작한 산업용 컴퓨터입니다.</span></li>
+<li id="term-261205-4"><b>GPU · Graphics Processing Unit</b><span>AI 모델의 다량 행렬연산을 병렬로 처리하는 연산장치입니다.</span></li>
+<li id="term-261205-5"><b>API · Application Programming Interface</b><span>프로그램이 다른 소프트웨어나 외부 모델의 기능을 정해진 형식으로 호출하는 인터페이스입니다.</span></li>
+<li id="term-261205-6"><b>OT · Operational Technology</b><span>생산설비와 공정을 감시·제어하는 운영기술 영역입니다.</span></li>
+<li id="term-261205-7"><b>CNCF · Cloud Native Computing Foundation</b><span>OpenShell을 중립적으로 관리하는 오픈소스 재단입니다.</span></li>
+<li id="term-261205-8"><b>FactoryTalk Conductor</b><span>여러 AI 에이전트와 Rockwell 자동화 도구의 작업순서를 조정하는 제품명입니다.</span></li>
+<li id="term-261205-9"><b>NVIDIA Nemotron</b><span>NVIDIA가 공개한 개방형 AI 모델 계열의 제품명입니다. 이번 시연에는 Rockwell이 자동화 업무에 맞게 조정한 모델이 사용됐습니다.</span></li>
+<li id="term-261205-10"><b>OpenShell</b><span>에이전트를 격리하고 파일·망·자격증명 접근을 외부 정책으로 통제하는 보안 실행환경의 제품명입니다.</span></li>
+<li id="term-261205-11"><b>Studio 5000 Logix Designer</b><span>Rockwell Logix 제어기의 프로그램과 구성을 작성하는 엔지니어링 소프트웨어 제품명입니다.</span></li>
+<li id="term-261205-12"><b>RTX Spark</b><span>현장 AI 실행장치로 이번 발표에 제시된 NVIDIA 컴퓨팅 제품명입니다.</span></li>
+<li id="term-261205-13"><b>PC · Personal Computer</b><span>제어 프로그램, 엔지니어링 도구 또는 AI 모델을 실행하는 범용 컴퓨터입니다.</span></li>
+<li id="term-261205-14"><b>ASEM</b><span>Rockwell Automation의 산업용 컴퓨터 제품 계열에 쓰이는 상표명입니다.</span></li>
+<li id="term-261205-15"><b>NVIDIA</b><span>GPU와 AI 모델·실행환경을 제공하는 회사명·상표명입니다.</span></li>
+<li id="term-261205-16"><b>GTC</b><span>NVIDIA가 운영하는 기술행사의 명칭입니다.</span></li>
+<li id="term-261205-17"><b>GMT · Greenwich Mean Time</b><span>발표 원문의 게시시각에 사용된 그리니치 평균시입니다.</span></li>
+<li id="term-261205-18"><b>Washington, D.C.</b><span>이번 완전 오프라인 구성이 시연된 미국의 도시명입니다.</span></li>
+<li id="term-261205-19"><b>TIA Portal</b><span>Siemens의 자동화 엔지니어링 소프트웨어 제품명입니다. 이번 Rockwell 시연과는 별도 제품입니다.</span></li>
+<li id="term-261205-20"><b>P1~P6</b><span>그림 2에서 프로젝트, 현장 PC, 정책, 코드검사, 가상시험과 승인 위치를 구분한 기호입니다.</span></li>
+</ol></section></details>
+
+<h3>공식 근거자료</h3>
+<ol class="sourceList">
+<li><a href="https://www.prnewswire.co.uk/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957323.html" target="_blank" rel="noopener noreferrer">Rockwell Automation, 완전 오프라인 산업용 AI 에이전트 시연 발표</a><span>2026-12-03 20:42 GMT · 현장 모델, 엣지 장치, Studio 5000 코드생성과 외부 클라우드 미전송</span></li>
+<li><a href="https://www.rockwellautomation.com/en-us/products/software/factorytalk/conductor.html" target="_blank" rel="noopener noreferrer">Rockwell Automation, FactoryTalk Conductor 공식 제품페이지</a><span>확인일 2026-12-05 · 연결 도구, 모델 선택범위와 2027년 1분기 공급예정</span></li>
+<li><a href="https://www.nvidia.com/en-us/ai/openshell/" target="_blank" rel="noopener noreferrer">NVIDIA, OpenShell 공식 기술페이지</a><span>확인일 2026-12-05 · 격리공간, 기본차단 정책, 감독구성요소와 감사기록</span></li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer/" target="_blank" rel="noopener noreferrer">NVIDIA, 에이전트 안전기술 발표</a><span>2026-12-01 · Rockwell의 OpenShell 통합과 현장 배치 보조근거</span></li>
+<li><a href="https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/" target="_blank" rel="noopener noreferrer">NVIDIA, Corning FactoryTalk Conductor 시범공개</a><span>2026-12-01 · 생산현장 엔지니어 코드생성 적용사례</span></li>
+<li><a href="https://www.rockwellautomation.com/ko-kr/sales.html" target="_blank" rel="noopener noreferrer">Rockwell Automation Korea 영업·파트너 안내</a><span>확인일 2026-12-05 · 국내 소프트웨어·산업용 PC 상담경로</span></li>
+<li><a href="https://www.nvidia.com/ko-kr/contact/" target="_blank" rel="noopener noreferrer">NVIDIA Korea 영업·파트너 문의</a><span>확인일 2026-12-05 · 국내 GPU·모델·OpenShell 접촉경로</span></li>
+</ol>
+<p class="sourceNote"><b>근거 구분:</b> 완전 오프라인 코드생성과 접근통제는 Rockwell·NVIDIA가 공개한 시연구성입니다. Corning은 코드생성 시범만 공개됐으며 정확도·절감시간·생산투입 결과는 발표되지 않았습니다. FactoryTalk Conductor 전체가 오프라인 전용이라는 의미는 아니며 실제 모델과 통신설정을 계약·구성문서로 확인항목입니다.</p>
+<p class="authorByline">작성: 김남인 · 선행제어기술팀 미래기술파트</p>
+</div></article>
+</details>
+
+
+
+
+
+
+<details class="staticReport" id="static-261204">
 <summary><span class="staticDate">12.04</span><span class="staticTitle">열화상·계기판·공기누설·잠금상태를 200개 지점에서 순회하는 4족 점검로봇</span><span class="staticAxis">설비지능화</span></summary>
 <div class="staticMeta"><div class="tags"><span class="tag">4족 점검로봇</span><span class="tag">열화상</span><span class="tag">음향영상</span><span class="tag">자율순회</span><span class="tag">잠금표찰</span></div><p>DEEP Robotics는 태국 Rayong의 Nestlé 공장 Filling Area 3에서 X30 4족로봇이 200개 지점을 매일 순회하며 계기판·표시등, 최고온도, 압축공기 누설과 잠금표찰 상태를 한 플랫폼에 기록한다고 2026년 11월 29일 발표했습니다.</p></div>
 <article class="reportBody staticContent"><div class="newsArticle">
@@ -8073,6 +8230,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261202","date":"2026-12-02","title":"제조사가 다른 공조기를 공통 제어응용으로 묶어 최대 50% 절감한 Nestlé 사례","axis":"전기·제어","category":"소프트웨어 정의 공조제어","tags":["공조기","소프트웨어 정의 자동화","다기종 제어표준화","에너지 최적화","디지털 트윈"],"summary":"Schneider Electric과 Nestlé는 제조사가 다른 기존·신규 공조기에 공통 제어응용을 배포하는 방식을 공개했습니다. 스위스 Nescafé Orbe 공장 시범에서는 공조기당 최대 50%의 에너지 절감과 2년 미만의 투자회수기간을 제시했습니다.","discovery":"하드웨어와 제어응용을 분리한 EcoStruxure Automation Expert로 서로 다른 공조기의 압력·온도·습도·에너지 관리를 공통화하고, 디지털 트윈 시험과 중앙 비교를 결합한 실제 적용사례","why":"최근 24시간에 구체적인 제어성능을 공개한 별도 신제품 발표는 찾지 못했습니다. 최근 일주일 자료 중 11월 30일 공동발표는 다기종 공조기 표준화 구조와 스위스 공장의 최대 50% 절감·2년 미만 회수 결과를 함께 공개해 선정했습니다.","study":"공조기 제어, 자유냉방, IEC 61499 응용, 하드웨어 독립 제어, 에너지 기준선, 디지털 트윈, 중앙 성능비교","companies":"슈나이더 일렉트릭 코리아는 EcoStruxure Automation Expert와 자동화 기술지원을, AVEVA 코리아는 공정데이터 시각화·운영 소프트웨어 상담을 제공합니다.","poc":"동일 규모 공조기에서 기존 제어와 공통 제어응용을 번갈아 운전하고 외기조건·생산시간을 맞춘 뒤 전력량, 실내 온도·습도·압력 편차, 경보와 복귀시간을 비교합니다.","caution":"공개 내용: 스위스 한 공장의 최대 절감률과 확산 대상. 현장 확인: 기준선 기간, 외기조건, 센서목록, 제어 알고리즘, 품질 허용편차와 계절별 절감률.","source_use":"11월 30일 Schneider Electric·Nestlé 공동발표를 최신 근거로 삼고 Schneider 제품·카탈로그, Nestlé 운영자료와 국내 접촉경로를 대조","sourceCount":5,"weekly":{"topic":"다기종 공조기 공통제어","change":"제조사별 제어를 공통 응용과 에너지 지표로 묶습니다.","check":"전력·온습도·압력을 계절별 동일 조건에서 비교합니다."}});
     reports.push({"id":"261203","date":"2026-12-03","title":"근접·접촉·압력·전단·물체식별을 하나로 묶은 로봇 촉각센서","axis":"설비지능화","category":"다기능 로봇 촉각센싱","tags":["로봇 촉각","정전용량 센서","전단력","근접 검출","파지 제어"],"summary":"Alps Alpine과 Yaskawa Electric은 손가락 끝 센서 하나로 근접·접촉·압력·전단·물체식별을 읽고 파지와 작업상태 판단에 쓰는 공동개발 구조를 공개했습니다.","discovery":"정전용량 센서 하나가 접촉 전 접근부터 접촉·수직 압력·옆 방향 전단력·물체식별까지 연속 검출하고 로봇 손가락의 파지상태 판단에 제공하는 5기능 구조","why":"2025년 공식 공개는 근접·접촉·압력의 3기능 센서였으나, 12월 1일 발표는 전단력과 물체식별을 추가하고 12월 2~4일 Yaskawa 로봇의 파지·상태판단 시연으로 연결해 선정했습니다.","study":"정전용량 검출, 근접·접촉 전환, 압력·전단력 분리, 미끄럼 검출, 폐루프 파지, 물체식별, 촉각센서 교정","companies":"한국알프스는 정전용량 센서와 전자부품 기술상담을, 한국야스카와전기는 산업용 로봇 적용과 국내 기술지원을 제공합니다.","poc":"재질·형상이 다른 대상을 일정속도로 접근·파지하고 실제 간격·수직하중·미끄럼 시각과 센서값을 함께 기록해 검출거리, 하중오차, 지연, 오경보율과 성공률을 비교합니다.","caution":"공개 내용: 다섯 검출기능과 전시 시연순서. 현장 확인: 측정범위, 분해능, 응답시간, 식별정확도, 오염·마모 내구성과 생산라인 반복성.","source_use":"12월 1일 Alps Alpine 공식발표와 12월 2~4일 Yaskawa 공식 전시안내를 최신 근거로 삼고 2025년 3기능 센서, 정전용량 기술과 국내 접촉경로를 대조","sourceCount":6,"weekly":{"topic":"다기능 로봇 촉각센서","change":"접근·접촉·압력·전단·물체식별을 손가락 센서 하나로 읽습니다.","check":"재질별 접근거리·전단응답·미끄럼 검출시간을 측정합니다."}});
     reports.push({"id":"261204","date":"2026-12-04","title":"열화상·계기판·공기누설·잠금상태를 200개 지점에서 순회하는 4족 점검로봇","axis":"설비지능화","category":"다중센서 자율 순회점검","tags":["4족 점검로봇","열화상","음향영상","자율순회","잠금표찰"],"summary":"DEEP Robotics X30은 Nestlé Rayong 공장 Filling Area 3의 200개 지점을 매일 순회하며 계기판·표시등, 최고온도, 압축공기 누설과 잠금표찰 상태를 한 플랫폼에 기록합니다.","discovery":"3차원 지도와 200개 점검좌표를 따라 이동하는 X30에 가시광·열화상·음향영상 장치를 결합해 계기판·온도·누설·잠금표찰 증거를 같은 위치와 시각에 묶는 실제 적용","why":"최근 24시간에는 더 큰 제어구조 변화가 확인되지 않았습니다. 11월 29일 공개사례는 연 1회 외주 누설점검과 교대별 수기순회를 매일 200개 지점의 다중센서 기록으로 바꾼 범위를 제시했습니다.","study":"3차원 지도, 자율순회, 가시광 계기판 판독, 열화상 최고온도, 음향영상 누설검출, 잠금표찰 증거, 자동충전, 현장용 컴퓨터 연계","companies":"DEEP Robotics는 X30과 점검 플랫폼을 제공하고, 이롭로보틱스는 자사 페이지에서 한국 공식 파트너로 X30 Pro 국내 문의창구를 안내합니다.","poc":"200개 지점을 순회하며 도착률, 계기판 판독오차, 온도오차, 누설 위치오차, 오경보율, 전체시간, 종료 배터리와 자동복귀시간을 수기점검과 비교합니다.","caution":"공개 내용: 200개 지점, 다중센서 역할, 약 2.5시간 순회와 자동충전. 현장 확인: 판독정확도, 최소 누설량, 오경보율, 통로대기와 배터리 노화 영향.","source_use":"11월 29일 Nestlé Rayong 적용사례를 최신 근거로 삼고 X30 공식사양, Nestlé 공장위치, 산업점검 구조와 국내 접촉경로를 대조","sourceCount":6,"weekly":{"topic":"다중센서 자율 순회점검","change":"수기 순회를 영상·열화상·음향 기록과 예외 대응으로 바꿉니다.","check":"200개 지점의 도착률·판독률·누설 검출시간을 비교합니다."}});
+    reports.push({"id":"261205","date":"2026-12-05","title":"공장 코드를 외부 클라우드로 보내지 않고 현장 IPC에서 만드는 산업용 AI 에이전트","axis":"인공지능 제어","category":"현장 오프라인 자동화 엔지니어링","tags":["오프라인 산업 AI","현장 IPC","PLC 코드 생성","접근정책","FactoryTalk Conductor"],"summary":"Rockwell Automation과 NVIDIA는 FactoryTalk Conductor, 현장 Nemotron 모델과 OpenShell을 결합해 공장 코드와 설비데이터를 외부 클라우드로 보내지 않고 Studio 5000용 PLC 코드를 만드는 시연을 공개했습니다.","discovery":"FactoryTalk Conductor가 작업을 조정하고 현장 IPC의 Rockwell 조정형 Nemotron이 PLC 코드를 생성하며 OpenShell이 모델 밖에서 파일·망·자격증명 접근을 기본차단하는 완전 오프라인 결합","why":"최근 24시간에 더 큰 제어구조 변화는 없었습니다. 한국시간 12월 4일 공개된 후속발표는 10월의 모델 선택구조를 외부망 없는 현장 코드생성과 접근정책으로 구체화해 선정했습니다.","study":"현장 AI 추론, FactoryTalk Conductor, Nemotron 개방형 모델, OpenShell 격리공간, 기본차단 정책, Studio 5000 코드생성, 감사기록, 가상제어기 시험","companies":"Rockwell Automation Korea는 FactoryTalk와 ASEM 산업용 PC의 국내 지원을, NVIDIA Korea는 Nemotron·GPU·OpenShell의 영업·파트너 접촉경로를 제공합니다.","poc":"외부망을 차단한 산업용 PC에서 코드생성을 실행하고 외부송신량, 금지파일 차단률, 컴파일 성공률, 가상시험 통과율, 수정횟수, 작업시간과 버전복귀시간을 측정합니다.","caution":"공개 내용: 현장 모델, 완전 오프라인 코드생성, 기본차단 정책과 Corning 시범. 현장 확인: 상용버전, 지원 GPU, 생성코드 품질, 정책증빙, 모델 반입·업데이트 방식.","source_use":"12월 4일 한국시간 Rockwell 완전 오프라인 시연발표를 최신 근거로 삼고 NVIDIA OpenShell, Conductor 모델 선택범위, Corning 시범과 국내 접촉경로를 대조","sourceCount":7,"weekly":{"topic":"현장 오프라인 코드 생성 AI","change":"외부 AI 대신 현장 모델이 코드를 만들고 접근정책이 파일·망을 막습니다.","check":"망을 끊고 코드 유출·금지파일 접근·가상시험 통과율을 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -8434,7 +8592,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
