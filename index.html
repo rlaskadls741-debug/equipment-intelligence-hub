@@ -151,7 +151,165 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261207" open>
+<details class="staticReport" id="static-261208" open>
+  <summary><span class="staticDate">12.08</span><span class="staticTitle">TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트</span><span class="staticAxis">인공지능 제어</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">Eigen Engineering Agent</span><span class="tag">TIA Portal</span><span class="tag">SaaS</span><span class="tag">TIA Openness</span><span class="tag">보안 경계</span></div><p>Eigen Engineering Agent는 TIA Portal 프로젝트 문맥을 로컬 연결부로 읽고 Siemens가 제공하는 AI 서비스와 클라우드 인프라를 이용해 PLC·HMI·드라이브 엔지니어링 작업을 계획·실행합니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">TIA 프로젝트 연결형 AI 엔지니어링 · 2026-12-08</p>
+      <h2>TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트</h2>
+      <p class="newsLead">Siemens가 2026년 12월부터 패키지 공급하는 TIA Portal V21.1은 하드웨어 구성을 기계 판독형 Simatic Source Documents로 내보내고 Eigen Engineering Agent와 연결합니다. Eigen은 TIA Portal에 내장된 완전 독립형 AI가 아니라 별도 설치, Industry Organization Account와 연간 SaaS 구독이 필요한 제품입니다. 로컬 PC의 TIA Openness가 프로젝트 문맥을 제공하고 Siemens 도메인의 인증·오케스트레이터와 문서 업로드 서비스가 외부 통신을 담당합니다. Siemens 공개문서는 입력·출력과 대화이력을 로컬에 저장하고 프로젝트 코드·프롬프트를 모델 학습이나 제3자 공유에 쓰지 않는다고 설명하지만, 사용 언어모델 공급사와 추론별 전송 필드는 공개하지 않았습니다.</p>
+    </header>
+    <section class="articleSummary" aria-label="오늘 리포트 요약">
+      <div><strong>오늘 전체 흐름</strong><p>최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일에는 TIA Portal V21.1의 12월 패키지 공급과 함께 프로젝트 정보를 구조화해 AI와 코드 생성기가 다룰 수 있게 만드는 변화가 반복해서 확인됐습니다.</p></div>
+      <div><strong>주요 기술</strong><p>Eigen Engineering Agent는 TIA Portal V19~V21, TIA Openness, 로컬 대화기록, Siemens 인증·오케스트레이터와 문서 저장 서비스를 결합해 PLC 코드, HMI 화면, 드라이브와 PROFINET 구성을 생성·수정·검사합니다.</p></div>
+      <div><strong>선정 이유</strong><p>범용 AI에 프로젝트 내용을 복사하는 방식과 달리 Siemens 제품이 프로젝트 블록·태그·장치관계를 직접 읽고 결과를 TIA Portal에 반영합니다. 동시에 SaaS와 외부 서비스 주소가 필수이므로 보안 승인 기준을 제품 홍보와 분리해 확인할 필요가 있습니다.</p></div>
+    </section>
+
+    <h3>주요 내용</h3>
+    <p><b>확인된 사실.</b> Siemens는 2026년 11월 24일 TIA Portal V21.1에서 Simatic Source Documents의 범위를 하드웨어 구성까지 넓혔고 12월에 패키지를 공급한다고 발표했습니다. 텍스트 기반 소스는 Git, 코드 생성기와 AI 시스템이 프로젝트 구성을 읽을 수 있게 합니다. Eigen Engineering Agent는 TIA Portal V19·V20·V21을 지원하며 PLC의 SCL·LAD 코드, WinCC Unified HMI의 JavaScript, 드라이브·모터·엔코더 매개변수, 하드웨어 목록과 PROFINET 토폴로지를 작업 대상으로 둡니다.</p>
+    <p><b>공급사 설명.</b> Siemens는 Eigen이 수동 작업보다 AI 작업흐름을 2~5배 빠르게 수행하고 최대 80% 높은 해결 품질과 최대 50%의 엔지니어링 효율 향상을 제공한다고 발표했습니다. 이 수치는 100개 이상 고객과 19개국의 시범운영을 바탕으로 제시됐습니다. Prism Systems는 SCL 코드를 생성·수정·가져오는 시간을 초 단위로 줄였고 자동차 라인 제작사는 신규 엔지니어의 프로젝트 파악기간을 수 주에서 수 일로 줄였다고 Siemens 발표에 설명했습니다.</p>
+    <p><b>작성자 해석.</b> 보안상 가장 중요한 결론은 ‘TIA Portal 안의 폐쇄형 자체 AI’로 분류하면 안 된다는 점입니다. Siemens 문서는 Eigen을 Siemens가 AI 서비스와 클라우드 인프라를 제공하는 SaaS로 정의합니다. 공개된 필수 주소에는 Siemens 인증, 계정·라이선스, 설정, Siemens 오케스트레이터와 Amazon S3 문서 업로드가 포함됩니다. 반면 공식문서에는 Gemini, GPT 또는 OpenAI 모델을 사용한다는 설명이 없습니다. 따라서 범용 모델 연동 여부를 추정하지 않고 Siemens에 모델 공급자, 추론 위치, 요청별 전송필드와 보존기간을 서면으로 확인하는 절차가 필요합니다.</p>
+
+    <h3>기술 구조와 작동 과정</h3>
+    <ol>
+      <li>엔지니어가 로컬 PC에 TIA Portal과 TIA Openness를 설치하고 Windows 사용자를 Siemens TIA Openness 그룹에 등록합니다.</li>
+      <li>별도 Eigen Engineering Agent 응용프로그램이 Industry Organization Account로 인증한 뒤 열린 TIA 프로젝트와 대화를 연결합니다.</li>
+      <li>로컬 연결부가 Function Block, User Defined Data Type, HMI 화면, 장치·네트워크 관계와 사용자가 선택한 문서를 작업문맥으로 구성합니다.</li>
+      <li>에이전트가 목표를 단계별 작업으로 나누고 Siemens 오케스트레이터를 통해 계획·생성·자체검사를 수행합니다. 생성 결과는 TIA Portal 프로젝트에 가져오거나 수정안으로 제시됩니다.</li>
+      <li>엔지니어가 컴파일 오류, 장치구성, 안전논리와 현장 기준을 검토한 뒤 승인된 결과만 실제 프로젝트와 설비에 반영합니다.</li>
+    </ol>
+
+    <figure class="techVisual" aria-labelledby="visual-261208-title">
+      <h4 id="visual-261208-title">그림 1. 범용 AI 복사 방식과 Eigen 연결형 구조 비교</h4>
+      <p>왼쪽은 엔지니어가 프로젝트 일부를 외부 챗봇에 직접 복사하는 흐름이고, 오른쪽은 TIA Openness가 프로젝트 문맥을 읽고 Siemens SaaS가 작업을 조정하는 공개 구조입니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261208-title svg-261208-desc">
+          <title id="svg-261208-title">기존 범용 AI와 Eigen Engineering Agent의 프로젝트 처리 구조 비교</title>
+          <desc id="svg-261208-desc">기존 방식은 사람이 TIA 프로젝트 내용을 일반 챗봇으로 복사하고 결과를 수동 반영합니다. Eigen 방식은 로컬 TIA Portal과 TIA Openness, 별도 에이전트 응용프로그램, Siemens 인증과 오케스트레이터를 연결하며 대화이력은 로컬에 저장합니다.</desc>
+          <defs><marker id="arr261208" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <rect x="20" y="28" width="500" height="450" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+          <text x="270" y="66" text-anchor="middle" font-size="22" font-weight="800">기존: 범용 AI에 사람이 복사</text>
+          <rect x="70" y="105" width="180" height="90" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="160" y="140" text-anchor="middle" font-size="18" font-weight="700">TIA 프로젝트</text><text x="160" y="168" text-anchor="middle" font-size="14">블록·태그 일부 선택</text>
+          <rect x="290" y="105" width="180" height="90" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="380" y="140" text-anchor="middle" font-size="18" font-weight="700">일반 챗봇</text><text x="380" y="168" text-anchor="middle" font-size="14">수동 붙여넣기</text>
+          <path d="M255 150H280" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208)"/>
+          <rect x="145" y="270" width="250" height="105" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="270" y="307" text-anchor="middle" font-size="18" font-weight="700">수동 변환·검사·반영</text><text x="270" y="336" text-anchor="middle" font-size="14">프로젝트 관계 재구성</text><text x="270" y="359" text-anchor="middle" font-size="14">전송범위는 사용자 판단</text>
+          <path d="M380 202V250H270V262" fill="none" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208)"/>
+          <rect x="560" y="28" width="500" height="450" rx="20" fill="#eef8f5" stroke="#298274" stroke-width="2"/>
+          <text x="810" y="66" text-anchor="middle" font-size="22" font-weight="800">새 방식: TIA 문맥 + Siemens SaaS</text>
+          <rect x="600" y="100" width="185" height="90" rx="14" fill="#fff" stroke="#298274" stroke-width="2"/><text x="692" y="135" text-anchor="middle" font-size="18" font-weight="700">TIA Portal</text><text x="692" y="163" text-anchor="middle" font-size="14">프로젝트 원본·Openness</text>
+          <rect x="835" y="100" width="185" height="90" rx="14" fill="#fff" stroke="#298274" stroke-width="2"/><text x="927" y="135" text-anchor="middle" font-size="18" font-weight="700">Eigen 앱</text><text x="927" y="163" text-anchor="middle" font-size="14">로컬 문맥·대화기록</text>
+          <path d="M790 145H825" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208)"/>
+          <rect x="685" y="245" width="250" height="105" rx="14" fill="#fff" stroke="#298274" stroke-width="2"/><text x="810" y="282" text-anchor="middle" font-size="18" font-weight="700">Siemens 클라우드 서비스</text><text x="810" y="311" text-anchor="middle" font-size="14">인증·라이선스·오케스트레이터</text><text x="810" y="334" text-anchor="middle" font-size="14">문서 업로드: Amazon S3</text>
+          <path d="M927 200V230H810V237" fill="none" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208)"/>
+          <rect x="645" y="390" width="330" height="58" rx="14" fill="#dff2ec" stroke="#298274" stroke-width="2"/><text x="810" y="425" text-anchor="middle" font-size="17" font-weight="700">PLC·HMI·드라이브 결과를 TIA에 반영</text>
+          <path d="M810 356V382" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208)"/>
+          <text x="540" y="505" text-anchor="middle" font-size="15" fill="#536273">공식 문서의 구성요소로 직접 제작한 설명도 · 실제 네트워크 배치도 아님</text>
+        </svg>
+      </div>
+      <figcaption>근거: Siemens TIA Portal V21.1 발표, Eigen V1.4.1 라이선스·데이터 보안·클라우드 서비스 문서. 공식문서는 언어모델 공급사와 요청별 전송필드를 공개하지 않았습니다.</figcaption>
+    </figure>
+
+    <h3>기존 방식과 달라진 점</h3>
+    <p>기존 범용 AI 방식은 사용자가 블록이나 매뉴얼을 선택해 외부 대화창에 붙이고 생성 결과를 프로젝트 형식으로 다시 옮겼습니다. 이 과정에서는 누락된 장치관계와 태그 참조를 엔지니어가 보완했습니다. Eigen은 TIA 프로젝트에서 블록, 사용자 정의 자료형, HMI 화면, 하드웨어와 네트워크 관계를 읽어 작업문맥을 구성하고 코드 생성부터 구성 변경과 검사까지 연속 실행합니다. V21.1은 하드웨어 구성도 텍스트 소스로 제공하므로 AI와 버전관리 도구가 소프트웨어 논리뿐 아니라 장치구성의 차이를 처리할 수 있습니다.</p>
+    <p>보안 경계도 달라집니다. 사용자는 일반 챗봇 계정을 직접 쓰지 않고 Siemens의 Industry Organization Account와 Eigen 구독을 사용합니다. Siemens는 대화이력과 입력·출력을 로컬에 저장하고 PLC 코드·프로젝트·프롬프트를 AI 학습이나 제3자 공유에 쓰지 않는다고 명시합니다. 그러나 제품은 인터넷 없이 완결되는 도구가 아니며 인증, 라이선스, 설정, 오케스트레이션과 문서 업로드를 위해 외부 주소를 사용합니다.</p>
+
+    <div class="advLimit" aria-label="장점과 한계">
+      <section><h4>장점</h4><ul>
+        <li>TIA 프로젝트의 블록·태그·화면·장치관계를 직접 읽으므로 엔지니어가 문맥을 다시 설명하는 작업을 줄일 수 있습니다.</li>
+        <li>PLC, HMI, 드라이브와 PROFINET 구성을 한 작업계획에서 다뤄 장치별 수동 전환을 줄일 수 있습니다.</li>
+        <li>조직의 스타일가이드와 기술문서를 연결하면 생성 코드와 구성안을 사내 규칙에 맞춰 검사할 수 있습니다.</li>
+        <li>대화이력과 입력·출력을 로컬에 두고 고객 데이터를 모델 학습에 사용하지 않는다는 공급사 정책을 보안검토 자료로 활용할 수 있습니다.</li>
+      </ul></section>
+      <section><h4>한계</h4><ul>
+        <li>SaaS 구독과 Siemens 클라우드 인프라가 필요하므로 인터넷 분리망에서는 외부통신 승인과 프록시 구성이 선행돼야 합니다.</li>
+        <li>공식문서는 기반 언어모델 공급사, 추론이 실행되는 세부 위치와 요청별 전송필드를 공개하지 않았습니다.</li>
+        <li>사용자가 별도로 올린 기술문서는 Amazon S3 업로드 경로와 사용자당 최대 10GB 저장공간을 사용하므로 프로젝트 자동문맥과 별도 정책이 필요합니다.</li>
+        <li>Siemens는 생성된 SCL·LAD 코드의 구문·의미 정확성을 완전히 보증하지 않으며 컴파일, 시뮬레이션과 엔지니어 승인이 계속 필요하다고 안내합니다.</li>
+      </ul></section>
+    </div>
+
+    <h3>현장 적용</h3>
+    <p><b>실제 적용사례.</b> 미국 시스템통합업체 Prism Systems는 Eigen을 사용해 SCL 코드를 생성·수정하고 TIA Portal로 가져오는 작업을 초 단위로 줄였다고 Siemens 발표에서 설명했습니다. 한 자동차 라인 제작사는 신규 엔지니어가 Station 3 제어 블록을 질의해 프로젝트 구조를 파악하도록 했고 온보딩 기간을 수 주에서 수 일로 단축했습니다. 두 사례는 공급사가 공개한 고객 시범운영 결과이며 국내 보안망 적용결과는 별도로 확인해야 합니다.</p>
+    <p><b>당사 공정·PC 제어와 연결해 볼 부분.</b> 일반 공정·PC 제어 환경에서는 실제 생산 프로젝트가 아닌 익명화한 시험 프로젝트를 별도 PC에 복제하고 TIA Portal, Eigen 앱과 네트워크 수집기를 설치합니다. 첫 단계는 SCL·LAD 코드 생성보다 읽기 전용 프로젝트 질의와 하드웨어 목록 비교로 제한합니다. 다음 단계에서 HMI 태그, 드라이브 매개변수와 PROFINET 토폴로지 변경안을 생성하되 실제 PLC 다운로드 권한은 부여하지 않습니다. 보안부서는 방화벽에서 Siemens가 공개한 도메인만 허용하고 패킷 메타데이터, 전송량, TLS 목적지와 문서 업로드 발생 여부를 기록할 수 있습니다.</p>
+
+    <h4>사전검증 순서</h4>
+    <ol>
+      <li>TIA Portal V21 시험 프로젝트에 PLC 블록 50개, HMI 화면 10개, 드라이브 4대와 PROFINET 장치 20대를 구성합니다. 비밀키, 실제 설비명과 생산조건은 넣지 않습니다.</li>
+      <li>방화벽에서 Siemens 공식문서의 인증·라이선스·설정·오케스트레이터 주소만 허용합니다. 허용목록 밖 외부접속은 0건을 합격기준으로 둡니다.</li>
+      <li>프로젝트 질의 30건을 실행해 정답 블록·태그·장치관계와 비교합니다. 정확도 95% 이상, 누락 0건, 다른 프로젝트 정보 노출 0건을 측정합니다.</li>
+      <li>SCL·LAD 생성, HMI JavaScript, 드라이브 매개변수와 PROFINET 구성 작업을 각 10건 실행합니다. 컴파일 성공률, 잘못된 참조 수, 변경 객체 수와 수동 수정시간을 기록합니다.</li>
+      <li>네트워크 수집기에서 질의별 목적지, 송수신 바이트와 문서 업로드를 구분합니다. 프로젝트 원본파일 업로드 0건과 승인하지 않은 문서 업로드 0건을 확인합니다.</li>
+      <li>인터넷 차단, 인증만료와 오케스트레이터 응답지연을 각각 재현합니다. TIA Portal 원본 손상 0건, 미완료 변경의 자동반영 0건과 로컬 대화기록 복구 여부를 확인합니다.</li>
+      <li>Siemens 한국 담당자에게 기반 모델 공급사, 추론 지역, 전송필드, 보존기간, 삭제시점, 하위처리자와 사고통지 절차를 서면 질의합니다. 답변이 사내 보안기준을 충족한 뒤 쓰기 권한과 실제 프로젝트 범위를 확대합니다.</li>
+    </ol>
+
+    <figure class="techVisual" aria-labelledby="visual-261208-test-title">
+      <h4 id="visual-261208-test-title">그림 2. 보안·정확도 사전검증 측정 위치</h4>
+      <p>프로젝트 원본, 로컬 연결부, 방화벽과 Siemens 서비스 사이에서 작업 정확도와 외부통신을 분리해 측정합니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 430" role="img" aria-labelledby="svg-261208-test-title svg-261208-test-desc">
+          <title id="svg-261208-test-title">Eigen Engineering Agent 사전검증 측정 위치</title>
+          <desc id="svg-261208-test-desc">시험 TIA 프로젝트에서 로컬 Eigen 앱과 방화벽을 거쳐 Siemens 서비스를 호출합니다. 프로젝트 객체 일치율, 컴파일 결과, 외부 목적지, 전송 바이트, 장애 시 원본 손상을 측정합니다.</desc>
+          <defs><marker id="arr261208b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <rect x="30" y="95" width="210" height="145" rx="16" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="135" y="130" text-anchor="middle" font-size="18" font-weight="700">P1 시험 프로젝트</text><text x="135" y="160" text-anchor="middle" font-size="14">블록 50·화면 10</text><text x="135" y="185" text-anchor="middle" font-size="14">드라이브 4·장치 20</text><text x="135" y="210" text-anchor="middle" font-size="14">원본 해시·변경 객체</text>
+          <rect x="300" y="95" width="210" height="145" rx="16" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="405" y="130" text-anchor="middle" font-size="18" font-weight="700">P2 로컬 Eigen 앱</text><text x="405" y="160" text-anchor="middle" font-size="14">질의 정답률·컴파일</text><text x="405" y="185" text-anchor="middle" font-size="14">대화기록 저장위치</text><text x="405" y="210" text-anchor="middle" font-size="14">업로드 동작 구분</text>
+          <rect x="570" y="95" width="210" height="145" rx="16" fill="#fff3e8" stroke="#c98542" stroke-width="2"/><text x="675" y="130" text-anchor="middle" font-size="18" font-weight="700">P3 방화벽·수집기</text><text x="675" y="160" text-anchor="middle" font-size="14">목적지·송수신 바이트</text><text x="675" y="185" text-anchor="middle" font-size="14">허용목록 밖 0건</text><text x="675" y="210" text-anchor="middle" font-size="14">차단·지연·인증만료</text>
+          <rect x="840" y="95" width="210" height="145" rx="16" fill="#eef8f5" stroke="#298274" stroke-width="2"/><text x="945" y="130" text-anchor="middle" font-size="18" font-weight="700">P4 Siemens 서비스</text><text x="945" y="160" text-anchor="middle" font-size="14">인증·라이선스</text><text x="945" y="185" text-anchor="middle" font-size="14">오케스트레이터</text><text x="945" y="210" text-anchor="middle" font-size="14">문서 업로드</text>
+          <path d="M245 167H288" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208b)"/><path d="M515 167H558" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208b)"/><path d="M785 167H828" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261208b)"/>
+          <rect x="225" y="305" width="630" height="72" rx="14" fill="#f4f7fa" stroke="#667085" stroke-width="2"/><text x="540" y="334" text-anchor="middle" font-size="17" font-weight="700">합격기준</text><text x="540" y="360" text-anchor="middle" font-size="14">정답률 ≥95% · 누락 0 · 비허용 접속 0 · 원본 손상 0 · 무승인 업로드 0</text>
+          <text x="540" y="414" text-anchor="middle" font-size="15" fill="#536273">공식 통신구조와 제안한 시험조건으로 직접 제작한 측정도 · 실제 배치도 아님</text>
+        </svg>
+      </div>
+      <figcaption>측정값은 프로젝트 객체 일치율, 컴파일 성공률, 잘못된 참조 수, 목적지·전송량, 장애 후 원본 해시와 미승인 변경 수입니다.</figcaption>
+    </figure>
+
+    <h3>관련 업체</h3>
+    <ul>
+      <li><a href="https://www.siemens.com/ko-kr" class="companyLink" target="_blank" rel="noopener noreferrer"><b>한국지멘스</b></a>는 TIA Portal과 산업자동화 제품의 국내 상담창구를 운영합니다. Eigen의 국내 판매 가능여부, 데이터 처리지역, 계약상 보안조건과 기술지원 범위를 문의할 수 있습니다.</li>
+      <li><a href="https://www.siemens.com/global/en/products/automation/industry-software/automation-software/tia-portal.html" class="companyLink" target="_blank" rel="noopener noreferrer"><b>Siemens TIA Portal</b></a> 공식 제품 페이지는 지원 버전, 엔지니어링 제품과 업데이트 정보를 제공합니다. V21.1 패키지와 Eigen 호환조건을 확인할 수 있습니다.</li>
+    </ul>
+
+    <details class="articleDisclosure termsDisclosure"><summary>용어 설명</summary><section class="termNotes" aria-label="용어 설명"><ol>
+      <li id="term-261208-1"><b>AI · Artificial Intelligence</b><span>데이터와 규칙을 이용해 분류, 생성과 작업계획을 수행하는 인공지능 기술입니다.</span></li>
+      <li id="term-261208-2"><b>SaaS · Software as a Service</b><span>공급사가 클라우드에서 기능과 라이선스를 운영하고 사용자가 구독해 이용하는 소프트웨어 제공방식입니다.</span></li>
+      <li id="term-261208-3"><b>TIA Portal · Totally Integrated Automation Portal</b><span>PLC, HMI, 드라이브와 산업통신을 구성하는 Siemens 통합 엔지니어링 제품명입니다.</span></li>
+      <li id="term-261208-4"><b>Eigen Engineering Agent</b><span>TIA Portal 프로젝트 문맥을 이용해 엔지니어링 작업을 계획·실행하는 Siemens 제품명입니다.</span></li>
+      <li id="term-261208-5"><b>TIA Openness</b><span>외부 응용프로그램이 TIA Portal 프로젝트 객체를 읽고 변경할 수 있게 하는 Siemens 제품 기능명입니다.</span></li>
+      <li id="term-261208-6"><b>PLC · Programmable Logic Controller</b><span>입출력 신호와 제어논리를 정해진 주기로 실행하는 산업용 제어기입니다.</span></li>
+      <li id="term-261208-7"><b>HMI · Human-Machine Interface</b><span>운전자가 설비상태, 경보와 설정값을 확인·조작하는 화면입니다.</span></li>
+      <li id="term-261208-8"><b>SCL · Structured Control Language</b><span>Siemens PLC에서 구조화된 텍스트 형태로 제어논리를 작성하는 언어입니다.</span></li>
+      <li id="term-261208-9"><b>LAD · Ladder Diagram</b><span>릴레이 회로 형태로 PLC 제어논리를 표현하는 그래픽 언어입니다.</span></li>
+      <li id="term-261208-10"><b>PROFINET</b><span>산업용 이더넷 통신을 위한 제품·표준 명칭입니다. 공식 명칭은 약어 확장 없이 PROFINET으로 사용됩니다.</span></li>
+      <li id="term-261208-11"><b>HMI JavaScript</b><span>WinCC Unified 화면의 동적 동작을 구현하는 스크립트입니다. JavaScript는 프로그래밍 언어 제품명입니다.</span></li>
+      <li id="term-261208-12"><b>Industry Organization Account</b><span>Siemens가 조직 사용자, 라이선스와 Eigen 구독을 관리하는 계정체계의 정식 명칭입니다.</span></li>
+      <li id="term-261208-13"><b>Simatic Source Documents</b><span>TIA Portal의 소프트웨어와 하드웨어 구성을 텍스트 기반 소스로 표현하는 Siemens 기능명입니다.</span></li>
+      <li id="term-261208-14"><b>Git</b><span>텍스트 파일의 변경이력을 관리하는 분산 버전관리 소프트웨어명입니다.</span></li>
+      <li id="term-261208-15"><b>Amazon S3 · Amazon Simple Storage Service</b><span>Eigen의 사용자 문서 업로드 주소에 사용되는 객체 저장 서비스입니다.</span></li>
+      <li id="term-261208-16"><b>TLS · Transport Layer Security</b><span>네트워크 구간의 데이터를 암호화하고 서버를 인증하는 보안통신 규약입니다.</span></li>
+      <li id="term-261208-17"><b>User Defined Data Type</b><span>프로젝트에서 여러 변수를 하나의 사용자 정의 구조로 묶는 자료형입니다.</span></li>
+      <li id="term-261208-18"><b>WinCC Unified</b><span>웹 기술 기반 HMI를 구성하는 Siemens 제품명입니다.</span></li>
+      <li id="term-261208-19"><b>GPT · Generative Pre-trained Transformer</b><span>OpenAI 등이 사용하는 생성형 언어모델 계열의 일반 명칭입니다. Eigen 공식문서는 GPT 사용 여부를 밝히지 않았습니다.</span></li>
+      <li id="term-261208-20"><b>Gemini</b><span>Google의 생성형 AI 모델 제품명입니다. Eigen 공식문서는 Gemini 사용 여부를 밝히지 않았습니다.</span></li>
+      <li id="term-261208-21"><b>P1~P4</b><span>그림 2에서 프로젝트, 로컬 앱, 방화벽과 클라우드 서비스의 측정 위치를 구분한 기호입니다.</span></li>
+    </ol></section></details>
+
+    <h3>공식 근거자료</h3>
+    <ol class="sourceList">
+      <li><a href="https://press.siemens.com/global/ro/node/7501" target="_blank" rel="noopener noreferrer">Siemens, Continuous access to new software: TIA Portal V21.1</a> · 2026-11-24. 하드웨어 구성의 텍스트 소스, AI 처리, 멀티코어와 12월 패키지 공급.</li>
+      <li><a href="https://press.siemens.com/global/en/pressrelease/siemens-launches-eigen-engineering-agent-bringing-purpose-built-ai-industrial" target="_blank" rel="noopener noreferrer">Siemens, Eigen Engineering Agent 출시 발표</a> · 2026-04-20. 100개 이상 고객, 19개국, 성능 주장과 고객사례.</li>
+      <li><a href="https://www.siemens.com/en-us/products/tia-portal/eigen-engineering-agent/" target="_blank" rel="noopener noreferrer">Siemens, Eigen Engineering Agent 제품 페이지</a> · 2026-12-07 열람. PLC·HMI·드라이브·하드웨어 기능과 구매조건.</li>
+      <li><a href="https://docs.tia.siemens.cloud/r/en-us/v1.4.1/eigen-engineering-agent/licensing-and-purchasing/licensing" target="_blank" rel="noopener noreferrer">Siemens Documentation V1.4.1, Licensing</a> · 2026-11 열람본. 연간 SaaS 구독과 Siemens AI 서비스·클라우드 인프라.</li>
+      <li><a href="https://docs.tia.siemens.cloud/r/en-us/v1.4.1/eigen-engineering-agent/eigen-engineering-agent/key-capabilities-of-the-eigen-engineering-agent/data-security" target="_blank" rel="noopener noreferrer">Siemens Documentation V1.4.1, Data security</a> · 2026-11 열람본. 로컬 입력·출력 저장과 비학습·비공유 정책.</li>
+      <li><a href="https://docs.tia.siemens.cloud/r/en-us/v1.3.2/eigen-engineering-agent/readme/security-information/gdpr-general-data-protection-regulations" target="_blank" rel="noopener noreferrer">Siemens Documentation V1.3.2, GDPR</a> · 2026-07. 고객 입력·출력의 클라우드 비영구저장과 로컬 대화이력.</li>
+      <li><a href="https://docs.tia.siemens.cloud/r/en-us/v1.4.1/eigen-engineering-agent/prerequisites/used-ports-and-cloud-services/used-cloud-services" target="_blank" rel="noopener noreferrer">Siemens Documentation V1.4.1, Used cloud services</a> · 2026-11 열람본. 인증, 라이선스, Amazon S3와 Siemens 오케스트레이터 주소.</li>
+      <li><a href="https://docs.tia.siemens.cloud/r/en-us/v01.00/eigen-engineering-agent/before-you-start/how-to-set-up-the-eigen-engineering-agent/how-to-set-up-tia-portal" target="_blank" rel="noopener noreferrer">Siemens Documentation V01.00, TIA Portal 설정</a> · 2026-04. TIA Openness 설치와 사용자 그룹 설정.</li>
+    </ol>
+    <footer class="articleFooter">김남인 · 선행제어기술팀 미래기술파트</footer>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261207">
   <summary><span class="staticDate">12.07</span><span class="staticTitle">전력·액체냉각·제어·GPU를 100MW 한 설계로 묶은 AI 데이터센터 블루프린트</span><span class="staticAxis">전기·제어</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">100MW AI 데이터센터</span><span class="tag">통합 제어</span><span class="tag">EPMS</span><span class="tag">액체 냉각</span><span class="tag">모듈 전력</span></div><p>Siemens·NVIDIA·STULZ는 100MW AI 데이터센터에서 중·저압 배전, 액체·공기 냉각, 누수·화재 감지, 자동화와 GPU 부하정보를 하나의 기준설계로 묶었습니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -8519,6 +8677,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261205","date":"2026-12-05","title":"공장 코드를 외부 클라우드로 보내지 않고 현장 IPC에서 만드는 산업용 AI 에이전트","axis":"인공지능 제어","category":"현장 오프라인 자동화 엔지니어링","tags":["오프라인 산업 AI","현장 IPC","PLC 코드 생성","접근정책","FactoryTalk Conductor"],"summary":"Rockwell Automation과 NVIDIA는 FactoryTalk Conductor, 현장 Nemotron 모델과 OpenShell을 결합해 공장 코드와 설비데이터를 외부 클라우드로 보내지 않고 Studio 5000용 PLC 코드를 만드는 시연을 공개했습니다.","discovery":"FactoryTalk Conductor가 작업을 조정하고 현장 IPC의 Rockwell 조정형 Nemotron이 PLC 코드를 생성하며 OpenShell이 모델 밖에서 파일·망·자격증명 접근을 기본차단하는 완전 오프라인 결합","why":"최근 24시간에 더 큰 제어구조 변화는 없었습니다. 한국시간 12월 4일 공개된 후속발표는 10월의 모델 선택구조를 외부망 없는 현장 코드생성과 접근정책으로 구체화해 선정했습니다.","study":"현장 AI 추론, FactoryTalk Conductor, Nemotron 개방형 모델, OpenShell 격리공간, 기본차단 정책, Studio 5000 코드생성, 감사기록, 가상제어기 시험","companies":"Rockwell Automation Korea는 FactoryTalk와 ASEM 산업용 PC의 국내 지원을, NVIDIA Korea는 Nemotron·GPU·OpenShell의 영업·파트너 접촉경로를 제공합니다.","poc":"외부망을 차단한 산업용 PC에서 코드생성을 실행하고 외부송신량, 금지파일 차단률, 컴파일 성공률, 가상시험 통과율, 수정횟수, 작업시간과 버전복귀시간을 측정합니다.","caution":"공개 내용: 현장 모델, 완전 오프라인 코드생성, 기본차단 정책과 Corning 시범. 현장 확인: 상용버전, 지원 GPU, 생성코드 품질, 정책증빙, 모델 반입·업데이트 방식.","source_use":"12월 4일 한국시간 Rockwell 완전 오프라인 시연발표를 최신 근거로 삼고 NVIDIA OpenShell, Conductor 모델 선택범위, Corning 시범과 국내 접촉경로를 대조","sourceCount":7,"weekly":{"topic":"현장 오프라인 코드 생성 AI","change":"외부 AI 대신 현장 모델이 코드를 만들고 접근정책이 파일·망을 막습니다.","check":"망을 끊고 코드 유출·금지파일 접근·가상시험 통과율을 잽니다."}});
     reports.push({"id":"261206","date":"2026-12-06","title":"대화형 AI가 HYSYS·정유계획 모델을 직접 실행하는 AspenTech AVA","axis":"인공지능 제어","category":"공정모델 실행형 산업 AI","tags":["AspenTech AVA","Aspen HYSYS","Unified PIMS","공정 시뮬레이션","에이전트 AI"],"summary":"Emerson은 AspenTech AVA가 자연어 요구를 받아 Aspen HYSYS 공정모델과 Aspen Unified PIMS 정유계획 모델의 계산 작업을 조정하고 결과를 설명하는 에이전트 기능을 공개했습니다.","discovery":"일반 대화형 답변이 아니라 AI 에이전트가 고객의 HYSYS·Unified PIMS 모델과 제품별 계산기능을 호출하고 추적 가능한 결과를 돌려주는 도구 실행형 결합","why":"최근 24시간에는 더 큰 제어구조 발표가 없었습니다. 최근 일주일 발표 중 언어모델이 공정 계산을 대신하지 않고 검증된 공정·계획 모델을 실행하도록 역할을 분리한 구조를 선정했습니다.","study":"AspenTech AVA, Aspen HYSYS, Aspen Unified PIMS, 대규모 언어모델, 1차 원리 모델, 에이전트 작업조정, 공정 수렴, 물성방법, 정유계획, 추적성","companies":"한국에머슨과 AspenTech는 공정 자동화·시뮬레이션·정유계획 소프트웨어 상담을 제공하며 AspenTech 공식 문의와 한국 지원 파트너 검색경로를 운영합니다.","poc":"시험용 HYSYS·Unified PIMS 모델에서 기준질문 30건을 실행해 모델 호출 성공률, 계산값 일치율, 제약위반, 처리시간, 감사기록 완전성과 외부 데이터 전송을 측정합니다.","caution":"공개 내용: HYSYS·Unified PIMS 작업조정, 자연어 분석, 거버넌스와 추적성. 현장 확인: 사용 언어모델, 실행 위치, 외부 전송, 보존정책, 제품별 권한과 계산결과 승인단계.","source_use":"12월 1일 Emerson 발표와 AspenTech 제품자료를 최신 근거로 삼고 Repsol의 기존 AVA 적용사례와 모델·배치 선택 관련 보조자료를 구분해 대조","sourceCount":8,"weekly":{"topic":"공정모델 실행형 AI 에이전트","change":"챗봇 답변 대신 AI가 공정·정유계획 모델을 실행해 결과를 설명합니다.","check":"모델 실행 성공률·계산값·처리시간·외부전송을 같은 조건에서 잽니다."}});
     reports.push({"id":"261207","date":"2026-12-07","title":"전력·액체냉각·제어·GPU를 100MW 한 설계로 묶은 AI 데이터센터 블루프린트","axis":"전기·제어","category":"100MW AI 인프라 통합제어","tags":["100MW AI 데이터센터","통합 제어","EPMS","액체 냉각","모듈 전력"],"summary":"Siemens·NVIDIA·STULZ는 100MW AI 데이터센터에서 중·저압 배전, 액체·공기 냉각, 누수·화재 감지, 자동화와 GPU 부하정보를 하나의 기준설계로 묶었습니다.","discovery":"네 개의 공장시험 전력모듈과 최대 네 개 연산포드를 최소 확장단위로 삼고 EPMS·IDCMS·S7 제어가 NVIDIA DSX Exchange와 연동해 전력·열·연산상태를 함께 다루는 100MW 통합구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료 중 전력·냉각·안전·연산을 제품 목록이 아니라 검증된 100MW 기준설계와 확장단위로 결합한 변화를 선정했습니다.","study":"100MW AI 데이터센터, 모듈 전력, EPMS, IDCMS, 액체냉각, 공기냉각, 누수감지, NVIDIA DSX Exchange, EN 50600 가용성 3등급, 동시정비","companies":"한국지멘스 스마트 인프라는 전력·건물·화재·자동화 통합상담을, STULZ는 한국 담당 파트너 연결을, NVIDIA Korea는 엔터프라이즈 연산 인프라 지원경로를 제공합니다.","poc":"시험부하를 25·50·75·100%로 바꾸며 전압편차, 전력품질, 냉각수 유량·온도·압력, 누수응답, 연산부하 수집지연, 이중화 절체와 열회복시간을 측정합니다.","caution":"공개 내용: 100MW 기준설계, 네 전력모듈·네 포드, 통합 제어계층, NVIDIA 설계검증. 현장 확인: 국내 계통조건, 실제 랙밀도, 냉각수 사양, 통신주기, 고장모드와 공급범위.","source_use":"12월 1일 Siemens 발표와 STULZ 구성자료를 최신 근거로 삼고 DCX·Greenergy의 실제 냉각·전력통합 사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"100MW AI 데이터센터 통합제어","change":"전력·냉각·누수·연산부하를 한 제어계층에서 함께 감시합니다.","check":"부하급변 때 전압·유량·온도·누수응답과 이중화 절체를 잽니다."}});
+    reports.push({"id":"261208","date":"2026-12-08","title":"TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트","axis":"인공지능 제어","category":"TIA 프로젝트 연결형 AI 엔지니어링","tags":["Eigen Engineering Agent","TIA Portal","SaaS","TIA Openness","보안 경계"],"summary":"Eigen Engineering Agent는 TIA Portal 프로젝트 문맥을 로컬 연결부로 읽고 Siemens가 제공하는 AI 서비스와 클라우드 인프라를 이용해 PLC·HMI·드라이브 엔지니어링 작업을 계획·실행합니다.","discovery":"TIA Portal V21.1이 하드웨어 구성까지 기계 판독형 소스로 만들고 별도 Eigen 앱이 로컬 TIA Openness, Siemens 인증·오케스트레이터와 문서 저장을 결합해 PLC·HMI·드라이브 작업을 실행하는 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료에서는 V21.1의 12월 공급과 AI 처리용 하드웨어 소스가 확인됐고, 보안검토에 필요한 Eigen의 로컬·클라우드 경계를 함께 특정할 수 있어 선정했습니다.","study":"TIA Portal V21.1, Eigen Engineering Agent, TIA Openness, Simatic Source Documents, SaaS, 로컬 대화기록, Siemens 오케스트레이터, 문서 업로드, 코드·구성 검증","companies":"한국지멘스는 TIA Portal과 산업자동화의 국내 상담을 제공하며 Eigen 판매, 데이터 처리지역, 계약상 보안조건과 지원범위를 연결합니다.","poc":"익명 시험 프로젝트의 질의 30건과 생성작업 40건에서 정답률·컴파일·잘못된 참조·목적지·송수신량·미승인 업로드·원본 해시를 측정합니다.","caution":"공개 내용: Siemens 제공 SaaS, 로컬 입력·출력·대화기록, 비학습·비공유 정책, 필수 클라우드 주소. 현장 확인: 기반 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 장애 시 원본보호.","source_use":"11월 24일 TIA Portal V21.1 발표와 11월 열람 V1.4.1 보안·라이선스·클라우드 문서를 최신 근거로 삼고 4월 출시발표의 고객사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"TIA 프로젝트 연결형 AI 에이전트","change":"범용 AI 복사 대신 TIA 문맥을 읽어 PLC·HMI·드라이브 작업을 수행합니다.","check":"차단망에서 외부통신·전송필드·로컬 저장·작업 정확도를 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -8880,7 +9039,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
