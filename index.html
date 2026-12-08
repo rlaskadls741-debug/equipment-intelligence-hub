@@ -151,7 +151,161 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261208" open>
+<details class="staticReport" id="static-261209" open>
+  <summary><span class="staticDate">12.09</span><span class="staticTitle">AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석</span><span class="staticAxis">설비 지능화</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">AOI·AXI 통합</span><span class="tag">NVIDIA Omniverse</span><span class="tag">VT-X</span><span class="tag">기판 휨</span><span class="tag">원인 분석</span></div><p>OMRON은 외관검사와 3D CT X선검사 데이터를 동일한 디지털 트윈에 정렬해 표면 이상, 내부 접합불량과 기판 휨의 관계를 분석하고 AI가 유사 불량 원인을 제시하는 검사구조를 공개했습니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">반도체 품질 데이터 통합 · 2026-12-09</p>
+      <h2>AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석</h2>
+      <p class="newsLead">OMRON은 2026년 12월 1일 공개한 기술사례에서 AOI가 촬영한 기판 표면과 AXI가 측정한 내부 납땜 단면을 NVIDIA Omniverse의 동일한 3D 좌표계에 겹쳐 표시하는 품질분석 구조를 설명했습니다. VT-X 계열의 3D CT 데이터로 기판과 부품의 휨을 재현하고 OMRON의 Visual Sensing System이 과거 불량영상과 품질지식을 대조해 원인 후보를 제시합니다. 최근 24시간에는 이보다 큰 설비 지능화 구조 발표가 없어 최근 일주일간 공개된 ‘검사 판정에서 원인분석·공정개선으로의 전환’을 선정했습니다. OMRON은 숙련자가 약 1시간 사용하던 사례의 분석시간을 수분 단위로 줄이는 것을 개발목표로 제시했습니다.</p>
+    </header>
+    <section class="articleSummary" aria-label="오늘 리포트 요약">
+      <div><strong>오늘 전체 흐름</strong><p>검사설비의 역할이 양품·불량 판정에서 벗어나 표면영상, 내부 CT, 형상과 과거 불량지식을 한 공간에서 비교해 제조조건·재료·설계의 원인 후보를 찾는 방향으로 바뀌고 있습니다.</p></div>
+      <div><strong>주요 기술</strong><p>AOI 표면영상과 AXI 3D CT 단면을 NVIDIA Omniverse에서 위치 정렬하고 VT-X 측정값으로 기판 휨을 재현합니다. Visual Sensing System은 유사사례를 검색해 원인과 검사방법 후보를 제시합니다.</p></div>
+      <div><strong>선정 이유</strong><p>기존 검사 데이터는 장비별 화면에서 따로 판정했습니다. 이번 공개내용은 표면·내부·형상 데이터를 같은 3D 좌표에 합치고 분석결과를 공정조건, 재료선정과 제품설계로 되돌리는 구체적인 결합방식을 제시했습니다.</p></div>
+    </section>
+
+    <h3>주요 내용</h3>
+    <p><b>확인된 사실.</b> OMRON은 2026년 11월 25일 일본어 기술사례와 12월 1일 글로벌 홈페이지 소개를 통해 AOI와 AXI 검사결과를 NVIDIA Omniverse에 통합하는 구조를 공개했습니다. AOI는 기판 표면의 부품 위치와 납땜 상태를 촬영하고 AXI는 X선 CT로 외부에서 보이지 않는 솔더 접합부를 3차원 측정합니다. 시스템은 두 데이터를 같은 공간에 배치해 표면 이상과 내부 결함의 위치관계를 보여주며 AXI·AOI 형상으로 기판 휨과 위치어긋남을 재현합니다.</p>
+    <p><b>공급사 설명.</b> OMRON은 숙련기술자가 검사결과와 과거자료를 대조하는 데 약 1시간이 걸린 사례를 AI와 디지털 트윈으로 수분 단위까지 줄이는 것을 목표로 제시했습니다. Visual Sensing System은 축적된 영상, 품질정보와 작업자 지식을 사용해 유사 불량을 찾고 원인 후보, 적합한 검사방법과 공정개선 단서를 제시합니다. 이 시간은 공급사의 개발목표이며 적용제품·불량종류·데이터량별 달성값은 현장시험으로 측정할 항목입니다.</p>
+    <p><b>작성자 해석.</b> 신기술성은 새로운 카메라나 X선 장치 한 대에 있지 않습니다. 각 장비가 독립적으로 내린 판정과 좌표를 하나의 3D 품질모델로 합쳐 결함의 공간적 관계를 보존하고, 그 결과를 과거사례 검색과 제조조건 분석에 넘기는 데이터 결합방식에 있습니다. 생산 PC는 설비제어 주기를 건드리지 않고 검사완료 이벤트, 제품 식별값, AOI 좌표, AXI 복셀과 공정이력을 묶는 상위 품질분석 노드로 구성할 수 있습니다.</p>
+
+    <h3>기술 구조와 작동 과정</h3>
+    <ol>
+      <li>AOI가 조명과 카메라로 부품 위치, 솔더 외관과 표면 이상을 촬영하고 제품 식별값과 2D 좌표를 저장합니다.</li>
+      <li>VT-X 계열 AXI가 평행 CT 방식으로 기판 내부를 촬영해 보이드, 오픈, 미젖음, 솔더 체적, 이물과 브리지를 3D 단면으로 판정합니다.</li>
+      <li>통합 소프트웨어가 AOI와 AXI의 기준마크를 사용해 2D 표면영상과 3D CT 좌표를 정합하고 NVIDIA Omniverse 장면에 겹쳐 표시합니다.</li>
+      <li>디지털 트윈이 기판과 부품의 휨, 위치어긋남과 내부 접합결함의 공간관계를 재현합니다.</li>
+      <li>Visual Sensing System이 동일 부품·공정·결함종류의 과거영상과 품질지식을 검색해 원인 후보와 추가 검사방법을 제시합니다.</li>
+      <li>품질담당자가 공정온도, 인쇄량, 실장위치, 재료로트와 설계치수를 대조해 원인을 확정하고 승인된 변경만 제조조건에 반영합니다.</li>
+    </ol>
+
+    <figure class="techVisual" aria-labelledby="visual-261209-title">
+      <h4 id="visual-261209-title">그림 1. 장비별 판정과 3D 통합 원인분석 비교</h4>
+      <p>왼쪽은 AOI와 AXI 결과를 각각 확인하는 방식이고, 오른쪽은 표면·내부·휨 데이터를 같은 3D 좌표에 겹쳐 원인 후보를 찾는 구조입니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261209-title svg-261209-desc">
+          <title id="svg-261209-title">기존 개별 검사와 OMRON 3D 통합 품질분석 비교</title>
+          <desc id="svg-261209-desc">기존 방식은 AOI 표면결과와 AXI 내부결과를 별도 화면에서 사람이 비교합니다. 새 방식은 두 결과와 기판 휨을 Omniverse 3D 공간에 정렬하고 Visual Sensing System이 과거 불량과 대조합니다.</desc>
+          <defs><marker id="arr261209" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <rect x="20" y="25" width="500" height="460" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+          <text x="270" y="65" text-anchor="middle" font-size="22" font-weight="800">기존: 장비별 판정 후 수동 대조</text>
+          <rect x="60" y="105" width="185" height="105" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="152" y="140" text-anchor="middle" font-size="18" font-weight="700">AOI 표면검사</text><text x="152" y="170" text-anchor="middle" font-size="14">부품·솔더 2D 좌표</text><text x="152" y="193" text-anchor="middle" font-size="14">독립 OK/NG 판정</text>
+          <rect x="295" y="105" width="185" height="105" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="387" y="140" text-anchor="middle" font-size="18" font-weight="700">AXI 내부검사</text><text x="387" y="170" text-anchor="middle" font-size="14">솔더 3D CT 단면</text><text x="387" y="193" text-anchor="middle" font-size="14">독립 OK/NG 판정</text>
+          <rect x="145" y="300" width="250" height="105" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="270" y="337" text-anchor="middle" font-size="18" font-weight="700">숙련자가 화면·이력 대조</text><text x="270" y="366" text-anchor="middle" font-size="14">공급사 사례 약 1시간</text><text x="270" y="389" text-anchor="middle" font-size="14">좌표관계는 수동 해석</text>
+          <path d="M152 218V270H270V290" fill="none" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261209)"/><path d="M387 218V270H270" fill="none" stroke="#315f8d" stroke-width="3"/>
+          <rect x="560" y="25" width="500" height="460" rx="20" fill="#eef8f5" stroke="#298274" stroke-width="2"/>
+          <text x="810" y="65" text-anchor="middle" font-size="22" font-weight="800">새 방식: 3D 좌표 통합 + AI 사례검색</text>
+          <rect x="595" y="100" width="175" height="100" rx="14" fill="#fff" stroke="#298274" stroke-width="2"/><text x="682" y="135" text-anchor="middle" font-size="18" font-weight="700">AOI</text><text x="682" y="164" text-anchor="middle" font-size="14">표면영상·좌표</text>
+          <rect x="850" y="100" width="175" height="100" rx="14" fill="#fff" stroke="#298274" stroke-width="2"/><text x="937" y="135" text-anchor="middle" font-size="18" font-weight="700">VT-X AXI</text><text x="937" y="164" text-anchor="middle" font-size="14">3D CT·휨·내부결함</text>
+          <rect x="685" y="245" width="250" height="105" rx="14" fill="#fff" stroke="#298274" stroke-width="2"/><text x="810" y="281" text-anchor="middle" font-size="18" font-weight="700">Omniverse 3D 품질모델</text><text x="810" y="310" text-anchor="middle" font-size="14">표면·내부·형상 위치정합</text><text x="810" y="333" text-anchor="middle" font-size="14">결함 공간관계 보존</text>
+          <path d="M682 208V225H810V237" fill="none" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261209)"/><path d="M937 208V225H810" fill="none" stroke="#315f8d" stroke-width="3"/>
+          <rect x="650" y="390" width="320" height="60" rx="14" fill="#dff2ec" stroke="#298274" stroke-width="2"/><text x="810" y="416" text-anchor="middle" font-size="17" font-weight="700">VSS가 유사사례·원인 후보 제시</text><text x="810" y="439" text-anchor="middle" font-size="14">목표: 수분 단위 분석</text>
+          <path d="M810 358V382" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261209)"/>
+          <text x="540" y="508" text-anchor="middle" font-size="15" fill="#536273">공식 구조와 공개 수치로 직접 제작한 설명도 · 실제 배치도 아님</text>
+        </svg>
+      </div>
+      <figcaption>수치 근거: OMRON 2026년 11월 25일 기술사례의 기존 약 1시간과 수분 단위 목표. AOI·AXI·Omniverse·VSS 연결관계는 같은 자료와 7월 16일 공식발표를 사용했습니다.</figcaption>
+    </figure>
+
+    <h3>기존 방식과 달라진 점</h3>
+    <p>기존 검사는 AOI 화면에서 표면 불량을 판정하고 AXI 화면에서 내부 솔더를 따로 판정했습니다. 품질담당자는 제품번호와 위치를 맞춰 두 결과를 비교하고 공정이력과 과거사례를 다시 조회했습니다. 새 구조는 검사결과를 동일한 3D 위치에 놓기 때문에 표면 이상, 내부 보이드와 기판 휨의 거리·방향을 한 장면에서 확인합니다. Visual Sensing System은 그 공간정보와 과거 불량지식을 함께 사용해 추가로 볼 공정조건과 검사방법을 제시합니다.</p>
+    <p>검사결과의 사용처도 달라집니다. 기존 OK/NG 값은 주로 선별과 추적에 사용됐습니다. 통합 품질모델은 제조온도·실장·재료 조건의 원인분석뿐 아니라 상류의 기판 설계와 재료선정에 피드백할 수 있는 형상·결함 데이터를 남깁니다.</p>
+
+    <div class="advLimit" aria-label="장점과 한계">
+      <section><h4>장점</h4><ul>
+        <li>표면과 내부 결함의 좌표관계를 3D로 보존해 장비별 화면을 사람이 맞추는 시간을 줄일 수 있습니다.</li>
+        <li>VT-X의 정량 CT 데이터와 AOI 영상을 함께 사용해 단일 영상모델보다 원인 후보의 근거를 구체적으로 제시할 수 있습니다.</li>
+        <li>과거 불량영상과 기술자 지식을 검색해 경험이 적은 담당자도 확인할 공정변수와 추가 검사를 좁힐 수 있습니다.</li>
+        <li>동일한 품질데이터를 생산조건, 재료와 제품설계 검토에 재사용해 검사 이후의 개선활동을 연결할 수 있습니다.</li>
+      </ul></section>
+      <section><h4>한계</h4><ul>
+        <li>약 1시간에서 수분 단위로의 단축은 공급사가 제시한 목표이며 결함종류별 실측 성공률과 오분류율은 공개되지 않았습니다.</li>
+        <li>AOI 2D 좌표와 AXI 3D 복셀의 기준마크가 어긋나면 서로 다른 위치의 결함을 연관된 것으로 해석할 수 있습니다.</li>
+        <li>X선 CT 촬영조건, 기판 휨 보정과 제품별 검사해상도 차이는 디지털 트윈의 형상 정확도에 직접 영향을 줍니다.</li>
+        <li>공개 범위는 기술구조와 개발목표입니다. 현장 확인 항목은 양산 적용범위, 처리주기, 데이터량, 서버사양과 공정조건 피드백 절차입니다.</li>
+      </ul></section>
+    </div>
+
+    <h3>현장 적용</h3>
+    <p><b>실제 적용사례.</b> OMRON 공식 제품자료는 VT-X750이 5G 모듈, 차량용 전장품, 전력반도체의 솔더 보이드와 관통홀 충전, 항공우주·산업장비와 반도체 검사에 사용된다고 설명합니다. M 크기 기판의 양면 3D 전수검사 예시는 반입·반출을 제외하고 약 20초이며 2,000~3,000핀 BGA 두 개와 SiP를 포함합니다. 2026년 11월 사례가 설명한 Omniverse·VSS 통합분석은 개발기술 범위이므로 기존 VT-X 양산실적과 구분해 평가합니다.</p>
+    <p><b>당사 공정·PC 제어와 연결해 볼 부분.</b> 일반 전자조립 공정에서는 AOI와 AXI가 생산제어기에 직접 보정값을 쓰지 않고 품질분석 PC가 제품 식별값, 기준마크, 검사좌표와 공정이력을 수집합니다. 분석 PC는 3D 위치정합 결과, 유사사례, 원인 후보와 담당자 판단을 저장합니다. 원인이 리플로 온도나 인쇄조건으로 확정되면 기존 변경관리 절차에서 새 설정을 승인하고 제한된 시험로트에만 적용합니다.</p>
+
+    <h4>사전검증 순서</h4>
+    <ol>
+      <li>정상 30개, 표면 위치어긋남 10개, 내부 보이드 10개, 기판 휨 10개와 복합결함 10개를 포함한 기준기판 70개를 준비합니다.</li>
+      <li>좌표측정기와 CT 기준시편으로 표면 기준마크와 내부 결함의 실제 위치를 측정합니다. 위치오차 50µm 이하를 시험 기준값으로 둡니다.</li>
+      <li>AOI와 AXI에서 동일 제품 식별값과 기준마크를 출력합니다. 누락 식별값 0건과 중복 제품번호 0건을 확인합니다.</li>
+      <li>3D 품질모델에서 AOI·AXI 좌표를 정합합니다. 표면·내부 결함의 위치오차, 휨 높이차와 정합 실패율을 기록합니다.</li>
+      <li>숙련자와 VSS가 같은 70개를 분석합니다. 원인 후보 상위 3개 적중률, 오분류, 분석시간과 추가검사 횟수를 비교합니다.</li>
+      <li>네트워크를 끊고 검사파일 지연·중복·순서역전을 각각 주입합니다. 잘못된 제품에 데이터가 결합된 건수 0건과 재처리시간을 측정합니다.</li>
+      <li>승인된 원인 5종을 시험로트에만 반영합니다. 변경 전후 불량률, CT 정량값과 공정능력지수를 비교하고 생산제어 자동쓰기 권한은 부여하지 않습니다.</li>
+    </ol>
+
+    <figure class="techVisual" aria-labelledby="visual-261209-test-title">
+      <h4 id="visual-261209-test-title">그림 2. 위치정합·원인분석 시험 측정도</h4>
+      <p>기준기판에서 AOI 좌표, AXI 복셀, 3D 정합과 AI 원인후보를 단계별로 측정해 오류가 생긴 구간을 분리합니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 430" role="img" aria-labelledby="svg-261209-test-title svg-261209-test-desc">
+          <title id="svg-261209-test-title">AOI·AXI 디지털 트윈 검증 측정 위치</title>
+          <desc id="svg-261209-test-desc">기준기판의 실제 결함 위치와 AOI 표면좌표, AXI 3D 복셀, Omniverse 정합결과, VSS 원인후보를 비교합니다.</desc>
+          <defs><marker id="arr261209b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <rect x="25" y="95" width="195" height="145" rx="16" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="122" y="130" text-anchor="middle" font-size="18" font-weight="700">P1 기준기판</text><text x="122" y="160" text-anchor="middle" font-size="14">70개·결함 4종</text><text x="122" y="185" text-anchor="middle" font-size="14">실제 좌표·휨</text><text x="122" y="210" text-anchor="middle" font-size="14">원인 정답</text>
+          <rect x="285" y="95" width="195" height="145" rx="16" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="382" y="130" text-anchor="middle" font-size="18" font-weight="700">P2 AOI·AXI</text><text x="382" y="160" text-anchor="middle" font-size="14">2D 좌표·3D 복셀</text><text x="382" y="185" text-anchor="middle" font-size="14">식별값·기준마크</text><text x="382" y="210" text-anchor="middle" font-size="14">판정값</text>
+          <rect x="545" y="95" width="195" height="145" rx="16" fill="#fff3e8" stroke="#c98542" stroke-width="2"/><text x="642" y="130" text-anchor="middle" font-size="18" font-weight="700">P3 3D 정합</text><text x="642" y="160" text-anchor="middle" font-size="14">위치오차·높이차</text><text x="642" y="185" text-anchor="middle" font-size="14">정합 실패율</text><text x="642" y="210" text-anchor="middle" font-size="14">중복·순서역전</text>
+          <rect x="805" y="95" width="250" height="145" rx="16" fill="#eef8f5" stroke="#298274" stroke-width="2"/><text x="930" y="130" text-anchor="middle" font-size="18" font-weight="700">P4 VSS·담당자</text><text x="930" y="160" text-anchor="middle" font-size="14">상위 3개 적중률</text><text x="930" y="185" text-anchor="middle" font-size="14">오분류·분석시간</text><text x="930" y="210" text-anchor="middle" font-size="14">추가검사 횟수</text>
+          <path d="M225 167H273" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261209b)"/><path d="M485 167H533" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261209b)"/><path d="M745 167H793" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261209b)"/>
+          <rect x="210" y="305" width="660" height="72" rx="14" fill="#f4f7fa" stroke="#667085" stroke-width="2"/><text x="540" y="334" text-anchor="middle" font-size="17" font-weight="700">우선 합격기준</text><text x="540" y="360" text-anchor="middle" font-size="14">식별 누락 0 · 오결합 0 · 위치오차 ≤50µm · 원인 상위 3개 적중률과 시간 비교</text>
+          <text x="540" y="414" text-anchor="middle" font-size="15" fill="#536273">공식 구조와 제안한 시험조건으로 직접 제작한 측정도 · 실제 배치도 아님</text>
+        </svg>
+      </div>
+      <figcaption>시험값은 실제 결함좌표, AOI·AXI 정합오차, 휨 높이차, 정합실패, 원인후보 적중률, 분석시간과 데이터 오결합 건수입니다.</figcaption>
+    </figure>
+
+    <h3>관련 업체</h3>
+    <ul>
+      <li><a href="https://www.ia.omron.co.kr/" class="companyLink" target="_blank" rel="noopener noreferrer"><b>한국오므론제어기기</b></a>는 VT-X 검사장비를 포함한 산업자동화 제품의 국내 판매·기술지원을 제공합니다. 도입·솔루션 문의에서 기판검사, 데이터 출력형식과 국내 검증장소를 요청할 수 있습니다.</li>
+      <li><a href="https://www.nvidia.com/ko-kr/support/enterprise/" class="companyLink" target="_blank" rel="noopener noreferrer"><b>NVIDIA Korea</b></a>는 Omniverse Enterprise와 산업용 AI 인프라의 국내 지원경로를 제공합니다. OpenUSD 장면구성, 서버·GPU 요구사항과 배포형태를 문의할 수 있습니다.</li>
+    </ul>
+
+    <details class="articleDisclosure termsDisclosure"><summary>용어 설명</summary><section class="termNotes" aria-label="용어 설명"><ol>
+      <li id="term-261209-1"><b>AI · Artificial Intelligence</b><span>검사영상과 과거사례에서 특징을 찾아 원인 후보와 판단정보를 제시하는 인공지능 기술입니다.</span></li>
+      <li id="term-261209-2"><b>AOI · Automated Optical Inspection</b><span>카메라와 조명으로 기판 표면의 부품·납땜 상태를 자동검사하는 방식입니다.</span></li>
+      <li id="term-261209-3"><b>AXI · Automated X-ray Inspection</b><span>X선으로 기판 내부의 납땜 접합과 보이드를 자동검사하는 방식입니다.</span></li>
+      <li id="term-261209-4"><b>CT · Computed Tomography</b><span>여러 방향의 X선 투영을 계산해 내부 단면과 3차원 형상을 재구성하는 기술입니다.</span></li>
+      <li id="term-261209-5"><b>3D · Three-Dimensional</b><span>가로·세로·높이 좌표로 형상과 위치관계를 표현하는 방식입니다.</span></li>
+      <li id="term-261209-6"><b>VSS · Visual Sensing System</b><span>검사영상과 품질지식을 연결해 유사사례와 원인 후보를 제시하는 OMRON 기술명입니다.</span></li>
+      <li id="term-261209-7"><b>NVIDIA Omniverse</b><span>3D 데이터와 시뮬레이션을 결합해 디지털 트윈 응용을 만드는 NVIDIA 제품명입니다.</span></li>
+      <li id="term-261209-8"><b>NVIDIA Metropolis</b><span>영상 AI 모델과 분석 응용을 개발·배포하는 NVIDIA 제품군의 명칭입니다.</span></li>
+      <li id="term-261209-9"><b>VT-X750</b><span>평행 CT 방식으로 기판 내부를 전수검사하는 OMRON X선 검사장비 제품명입니다.</span></li>
+      <li id="term-261209-10"><b>OpenUSD · Open Universal Scene Description</b><span>서로 다른 3D 자산과 데이터를 하나의 장면으로 구성하는 공개 기술체계입니다.</span></li>
+      <li id="term-261209-11"><b>OK/NG</b><span>검사결과를 합격과 불합격으로 구분하는 현장 표기입니다. 공식 약어 확장명은 없습니다.</span></li>
+      <li id="term-261209-12"><b>BGA · Ball Grid Array</b><span>패키지 아래의 솔더볼 배열로 기판과 접속하는 반도체 패키지 방식입니다.</span></li>
+      <li id="term-261209-13"><b>SiP · System in Package</b><span>여러 기능의 반도체와 부품을 하나의 패키지에 통합하는 방식입니다.</span></li>
+      <li id="term-261209-14"><b>PC · Personal Computer</b><span>검사데이터 수집, 3D 정합과 품질분석 응용을 실행하는 범용 컴퓨터입니다.</span></li>
+      <li id="term-261209-15"><b>P1~P4</b><span>그림 2에서 기준기판, 검사장비, 3D 정합과 원인분석의 측정 위치를 구분한 기호입니다.</span></li>
+      <li id="term-261209-16"><b>휨</b><span>가열·냉각이나 재료응력으로 기판 또는 부품이 평면에서 휘어지는 형상변화입니다.</span></li>
+      <li id="term-261209-17"><b>복셀</b><span>3차원 영상에서 위치와 값을 가진 가장 작은 부피단위입니다.</span></li>
+      <li id="term-261209-18"><b>공정능력지수</b><span>공정 산포가 규격 안에 안정적으로 들어오는 정도를 수치로 나타낸 지표입니다.</span></li>
+    </ol></section></details>
+
+    <h3>공식 근거자료</h3>
+    <ol class="sourceList">
+      <li><a href="https://www.omron.com/jp/ja/edge-link/news/777.html" target="_blank" rel="noopener noreferrer">OMRON, 검출검사에서 품질 내재화 검사로</a> · 2026-11-25. AOI·AXI 3D 통합, 휨 재현, VSS와 분석시간 목표.</li>
+      <li><a href="https://www.omron.com/global/en/" target="_blank" rel="noopener noreferrer">OMRON Global, 반도체 검사 디지털 트윈·AI 사례 소개</a> · 2026-12-01. 최근 일주일 공개 사실 확인.</li>
+      <li><a href="https://www.omron.com/global/en/news/2026/07/c0716-1.html" target="_blank" rel="noopener noreferrer">OMRON, Omniverse·Metropolis 검사기술 발표</a> · 2026-07-16. VT-X와 물리 기반 휨 시각화·AI 진단.</li>
+      <li><a href="https://www.omron.com/global/en/news/2025/03/c0319.html" target="_blank" rel="noopener noreferrer">OMRON, Sysmac Studio·Omniverse 디지털 트윈 협업</a> · 2025-03-18. 기존 구조 설명용 보조근거.</li>
+      <li><a href="https://www.ia.omron.com/products/family/3683/specification.html" target="_blank" rel="noopener noreferrer">OMRON Industrial Automation, VT-X750 사양</a> · 2025-10-27 갱신. 해상도, 검사대상, 전원과 안전사양.</li>
+      <li><a href="https://www.ia.omron.com/data_pdf/cat/vt-x750_q331-e1-07.pdf?id=3683" target="_blank" rel="noopener noreferrer">OMRON, VT-X750 카탈로그 Q331-E1-07</a> · 2025-10-27. 약 20초 검사예시와 적용분야.</li>
+      <li><a href="https://www.nvidia.com/en-us/use-cases/industrial-facility-digital-twins/" target="_blank" rel="noopener noreferrer">NVIDIA, Industrial Facility Digital Twins</a> · 2026-12-09 열람. Omniverse·Metropolis·OpenUSD의 데이터 통합구조.</li>
+      <li><a href="https://developer.nvidia.com/metropolis-for-factories" target="_blank" rel="noopener noreferrer">NVIDIA Developer, Metropolis for Factories</a> · 2026-12-09 열람. 검사 AI 학습·추론·배포 흐름.</li>
+    </ol>
+    <footer class="articleFooter">김남인 · 선행제어기술팀 미래기술파트</footer>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261208">
   <summary><span class="staticDate">12.08</span><span class="staticTitle">TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트</span><span class="staticAxis">인공지능 제어</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">Eigen Engineering Agent</span><span class="tag">TIA Portal</span><span class="tag">SaaS</span><span class="tag">TIA Openness</span><span class="tag">보안 경계</span></div><p>Eigen Engineering Agent는 TIA Portal 프로젝트 문맥을 로컬 연결부로 읽고 Siemens가 제공하는 AI 서비스와 클라우드 인프라를 이용해 PLC·HMI·드라이브 엔지니어링 작업을 계획·실행합니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -8678,6 +8832,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261206","date":"2026-12-06","title":"대화형 AI가 HYSYS·정유계획 모델을 직접 실행하는 AspenTech AVA","axis":"인공지능 제어","category":"공정모델 실행형 산업 AI","tags":["AspenTech AVA","Aspen HYSYS","Unified PIMS","공정 시뮬레이션","에이전트 AI"],"summary":"Emerson은 AspenTech AVA가 자연어 요구를 받아 Aspen HYSYS 공정모델과 Aspen Unified PIMS 정유계획 모델의 계산 작업을 조정하고 결과를 설명하는 에이전트 기능을 공개했습니다.","discovery":"일반 대화형 답변이 아니라 AI 에이전트가 고객의 HYSYS·Unified PIMS 모델과 제품별 계산기능을 호출하고 추적 가능한 결과를 돌려주는 도구 실행형 결합","why":"최근 24시간에는 더 큰 제어구조 발표가 없었습니다. 최근 일주일 발표 중 언어모델이 공정 계산을 대신하지 않고 검증된 공정·계획 모델을 실행하도록 역할을 분리한 구조를 선정했습니다.","study":"AspenTech AVA, Aspen HYSYS, Aspen Unified PIMS, 대규모 언어모델, 1차 원리 모델, 에이전트 작업조정, 공정 수렴, 물성방법, 정유계획, 추적성","companies":"한국에머슨과 AspenTech는 공정 자동화·시뮬레이션·정유계획 소프트웨어 상담을 제공하며 AspenTech 공식 문의와 한국 지원 파트너 검색경로를 운영합니다.","poc":"시험용 HYSYS·Unified PIMS 모델에서 기준질문 30건을 실행해 모델 호출 성공률, 계산값 일치율, 제약위반, 처리시간, 감사기록 완전성과 외부 데이터 전송을 측정합니다.","caution":"공개 내용: HYSYS·Unified PIMS 작업조정, 자연어 분석, 거버넌스와 추적성. 현장 확인: 사용 언어모델, 실행 위치, 외부 전송, 보존정책, 제품별 권한과 계산결과 승인단계.","source_use":"12월 1일 Emerson 발표와 AspenTech 제품자료를 최신 근거로 삼고 Repsol의 기존 AVA 적용사례와 모델·배치 선택 관련 보조자료를 구분해 대조","sourceCount":8,"weekly":{"topic":"공정모델 실행형 AI 에이전트","change":"챗봇 답변 대신 AI가 공정·정유계획 모델을 실행해 결과를 설명합니다.","check":"모델 실행 성공률·계산값·처리시간·외부전송을 같은 조건에서 잽니다."}});
     reports.push({"id":"261207","date":"2026-12-07","title":"전력·액체냉각·제어·GPU를 100MW 한 설계로 묶은 AI 데이터센터 블루프린트","axis":"전기·제어","category":"100MW AI 인프라 통합제어","tags":["100MW AI 데이터센터","통합 제어","EPMS","액체 냉각","모듈 전력"],"summary":"Siemens·NVIDIA·STULZ는 100MW AI 데이터센터에서 중·저압 배전, 액체·공기 냉각, 누수·화재 감지, 자동화와 GPU 부하정보를 하나의 기준설계로 묶었습니다.","discovery":"네 개의 공장시험 전력모듈과 최대 네 개 연산포드를 최소 확장단위로 삼고 EPMS·IDCMS·S7 제어가 NVIDIA DSX Exchange와 연동해 전력·열·연산상태를 함께 다루는 100MW 통합구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료 중 전력·냉각·안전·연산을 제품 목록이 아니라 검증된 100MW 기준설계와 확장단위로 결합한 변화를 선정했습니다.","study":"100MW AI 데이터센터, 모듈 전력, EPMS, IDCMS, 액체냉각, 공기냉각, 누수감지, NVIDIA DSX Exchange, EN 50600 가용성 3등급, 동시정비","companies":"한국지멘스 스마트 인프라는 전력·건물·화재·자동화 통합상담을, STULZ는 한국 담당 파트너 연결을, NVIDIA Korea는 엔터프라이즈 연산 인프라 지원경로를 제공합니다.","poc":"시험부하를 25·50·75·100%로 바꾸며 전압편차, 전력품질, 냉각수 유량·온도·압력, 누수응답, 연산부하 수집지연, 이중화 절체와 열회복시간을 측정합니다.","caution":"공개 내용: 100MW 기준설계, 네 전력모듈·네 포드, 통합 제어계층, NVIDIA 설계검증. 현장 확인: 국내 계통조건, 실제 랙밀도, 냉각수 사양, 통신주기, 고장모드와 공급범위.","source_use":"12월 1일 Siemens 발표와 STULZ 구성자료를 최신 근거로 삼고 DCX·Greenergy의 실제 냉각·전력통합 사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"100MW AI 데이터센터 통합제어","change":"전력·냉각·누수·연산부하를 한 제어계층에서 함께 감시합니다.","check":"부하급변 때 전압·유량·온도·누수응답과 이중화 절체를 잽니다."}});
     reports.push({"id":"261208","date":"2026-12-08","title":"TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트","axis":"인공지능 제어","category":"TIA 프로젝트 연결형 AI 엔지니어링","tags":["Eigen Engineering Agent","TIA Portal","SaaS","TIA Openness","보안 경계"],"summary":"Eigen Engineering Agent는 TIA Portal 프로젝트 문맥을 로컬 연결부로 읽고 Siemens가 제공하는 AI 서비스와 클라우드 인프라를 이용해 PLC·HMI·드라이브 엔지니어링 작업을 계획·실행합니다.","discovery":"TIA Portal V21.1이 하드웨어 구성까지 기계 판독형 소스로 만들고 별도 Eigen 앱이 로컬 TIA Openness, Siemens 인증·오케스트레이터와 문서 저장을 결합해 PLC·HMI·드라이브 작업을 실행하는 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료에서는 V21.1의 12월 공급과 AI 처리용 하드웨어 소스가 확인됐고, 보안검토에 필요한 Eigen의 로컬·클라우드 경계를 함께 특정할 수 있어 선정했습니다.","study":"TIA Portal V21.1, Eigen Engineering Agent, TIA Openness, Simatic Source Documents, SaaS, 로컬 대화기록, Siemens 오케스트레이터, 문서 업로드, 코드·구성 검증","companies":"한국지멘스는 TIA Portal과 산업자동화의 국내 상담을 제공하며 Eigen 판매, 데이터 처리지역, 계약상 보안조건과 지원범위를 연결합니다.","poc":"익명 시험 프로젝트의 질의 30건과 생성작업 40건에서 정답률·컴파일·잘못된 참조·목적지·송수신량·미승인 업로드·원본 해시를 측정합니다.","caution":"공개 내용: Siemens 제공 SaaS, 로컬 입력·출력·대화기록, 비학습·비공유 정책, 필수 클라우드 주소. 현장 확인: 기반 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 장애 시 원본보호.","source_use":"11월 24일 TIA Portal V21.1 발표와 11월 열람 V1.4.1 보안·라이선스·클라우드 문서를 최신 근거로 삼고 4월 출시발표의 고객사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"TIA 프로젝트 연결형 AI 에이전트","change":"범용 AI 복사 대신 TIA 문맥을 읽어 PLC·HMI·드라이브 작업을 수행합니다.","check":"차단망에서 외부통신·전송필드·로컬 저장·작업 정확도를 잽니다."}});
+    reports.push({"id":"261209","date":"2026-12-09","title":"AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석","axis":"설비 지능화","category":"반도체 품질 데이터 통합","tags":["AOI·AXI 통합","NVIDIA Omniverse","VT-X","기판 휨","원인 분석"],"summary":"OMRON은 외관검사와 3D CT X선검사 데이터를 동일한 디지털 트윈에 정렬해 표면 이상, 내부 접합불량과 기판 휨의 관계를 분석하고 AI가 유사 불량 원인을 제시하는 검사구조를 공개했습니다.","discovery":"AOI 표면영상, AXI 3D CT, 기판 휨과 과거 불량지식을 NVIDIA Omniverse의 동일 좌표에 결합하고 Visual Sensing System이 원인 후보와 추가 검사방법을 제시하는 품질분석 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 OMRON 공식자료는 장비별 OK·NG 판정을 넘어 표면·내부·형상 데이터를 3D로 합치고 공정·재료·설계 개선으로 되돌리는 변화를 구체화했습니다.","study":"AOI, AXI, 3D CT, NVIDIA Omniverse, NVIDIA Metropolis, OpenUSD, VT-X750, 기판 휨, 좌표정합, Visual Sensing System, 불량 원인분석","companies":"한국오므론제어기기는 VT-X 검사장비의 국내 판매·기술지원과 솔루션 문의를, NVIDIA Korea는 Omniverse Enterprise와 산업용 AI 인프라 지원경로를 제공합니다.","poc":"기준기판 70개에서 AOI·AXI 위치오차, 휨 높이차, 정합실패, 데이터 오결합, 원인 상위 3개 적중률, 분석시간과 추가검사 횟수를 측정합니다.","caution":"공개 내용: AOI·AXI 3D 통합, 휨 재현, VSS 원인후보, 기존 약 1시간과 수분 단위 목표. 현장 확인: 양산 처리주기, 결함별 정확도, 데이터량, 서버사양과 공정조건 피드백 절차.","source_use":"11월 25일 OMRON 기술사례와 12월 1일 글로벌 소개를 최신 근거로 삼고 7월 공식발표, VT-X 제품사양과 NVIDIA 기술문서를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"3D 통합 불량 원인분석","change":"표면·내부 검사와 기판 휨을 한 3D 좌표에서 함께 분석합니다.","check":"기준기판으로 위치오차·오결합·원인 적중률·분석시간을 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -9039,7 +9194,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
