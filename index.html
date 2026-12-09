@@ -151,7 +151,163 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261209" open>
+<details class="staticReport" id="static-261210" open>
+  <summary><span class="staticDate">12.10</span><span class="staticTitle">선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조</span><span class="staticAxis">인공지능 제어</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">Designcenter 2612</span><span class="tag">MCP</span><span class="tag">LLM 선택</span><span class="tag">Teamcenter</span><span class="tag">접근통제</span></div><p>Siemens는 Designcenter 2612에서 내장 Copilot과 별도로, 사용자가 선택한 지원 LLM을 Designcenter API에 통제된 방식으로 연결하는 MCP 서버 구조를 공개했습니다. 일반 AI에 설계파일을 복사하는 방식과 달리 엔지니어링 도구가 허용한 기능과 Teamcenter 문맥을 호출하도록 경계를 정할 수 있습니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">설계도구 연결형 산업 AI · 2026-12-10</p>
+      <h2>선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조</h2>
+      <p class="newsLead">Siemens는 2026년 12월 9일 Designcenter 2612를 공개하면서, 지원되는 AI 환경을 Designcenter MCP 서버를 통해 설계 API에 연결하는 구조를 발표했습니다. 공식 자료는 “사용자가 선택한 LLM”을 연결할 수 있다고 설명하고 공개 화면에는 Claude 사용 장면을 제시합니다. 따라서 이 구조는 Siemens 내부 전용 모델만 사용하는 폐쇄형 AI가 아닙니다. 내장 Copilot과 사용자가 구성하는 외부 AI 연결은 구분해서 보안 검토해야 하며, 모델 사업자·추론 위치·전송 필드·보존 정책은 실제 계약과 구성에서 확정할 항목입니다.</p>
+    </header>
+    <section class="articleSummary" aria-label="오늘 리포트 요약">
+      <div><strong>오늘 전체 흐름</strong><p>최근 공식 발표는 범용 AI 화면에 설계자료를 붙여 넣는 방식보다, 엔지니어링 소프트웨어가 제공하는 제한된 도구를 AI가 호출하고 제품 데이터는 PLM에서 관리하는 구조로 이동했습니다.</p></div>
+      <div><strong>주요 기술</strong><p>Designcenter MCP 서버가 지원 LLM과 Designcenter API 사이에서 자연어 요청을 설계 조회·검증·문서화 작업으로 연결합니다. Teamcenter는 승인된 제품구조와 개정이력을 AI 문맥으로 제공합니다.</p></div>
+      <div><strong>선정 이유</strong><p>12월 9일 발표는 AI 모델 자체가 아니라 “선택한 LLM+통제된 API+관리된 설계문맥”이라는 새 결합방식을 공개했습니다. 사내 설계정보를 일반 AI에 직접 입력할 수 없는 조직이 우선 확인할 보안 경계를 구체화했습니다.</p></div>
+    </section>
+
+    <h3>주요 내용</h3>
+    <p><b>확인된 사실.</b> Siemens의 12월 9일 공개 페이지는 Designcenter MCP가 지원되는 AI 환경을 Designcenter API에 “통제된 접근”으로 연결한다고 설명합니다. 11월 24일 공식 소개는 사용자가 선택한 LLM을 연결할 수 있다고 적었고, 2612 공개 화면은 Claude가 Designcenter에서 동작하는 예를 보여줍니다. 같은 제품군에는 Designcenter Copilot, Design Agent, Mold Wizard Agent와 Validation Agent가 별도 기능으로 포함됩니다.</p>
+    <p><b>공급사 설명.</b> Siemens는 25개가 넘는 AI 기능이 설계 생성, 개인 업무와 프로세스 업무를 지원한다고 밝힙니다. Designcenter MCP는 자연어로 설계를 조회·생성하고 참고 이미지를 매개변수형 3D 모델로 바꾸며 반복 엔지니어링 작업을 자동화합니다. Validation Agent는 사용자가 검사항목을 서술하면 부품·조립품·도면에 맞는 Check-Mate 검사를 실행합니다. 공식 성능자료에는 명령 예측 정확도 94%, 명령 접근 최대 3배 단축, 단일 하위조립품 2만 부품의 최소 로드 초기시간 35% 단축이 제시됐습니다.</p>
+    <p><b>작성자 해석.</b> 보안상의 차이는 “AI가 Siemens 제품 안에 보이는가”보다 어느 모델이 어디에서 추론하고, MCP 서버가 어떤 API와 데이터 범위를 허용하며, 요청·응답이 어디에 남는가에 있습니다. 내장 Copilot의 제공모델과 데이터 처리조건은 별도 계약문서에서 확인해야 합니다. 사용자가 외부 LLM을 연결하는 경우에는 그 사업자의 학습 제외, 저장기간, 처리지역과 하위처리자를 Siemens의 접근통제와 함께 검토해야 합니다.</p>
+
+    <h3>기술 구조와 작동 과정</h3>
+    <ol>
+      <li>엔지니어가 Designcenter에서 설계 조회, 형상 생성, 오류진단이나 검증 목적을 자연어로 입력합니다.</li>
+      <li>선택한 AI 환경은 사용자의 요청을 해석하고 Designcenter MCP 서버가 공개한 도구 가운데 필요한 호출을 선택합니다.</li>
+      <li>MCP 서버는 허용된 Designcenter API를 호출해 형상, 매개변수, 검사기능과 문서화 기능을 사용합니다.</li>
+      <li>Teamcenter를 함께 쓰는 구성에서는 제품구조, 개정상태와 관리 문서가 추적 가능한 엔지니어링 문맥을 제공합니다.</li>
+      <li>Design Agent는 모델의 생성순서와 주요 매개변수를 설명하고 형상 실패 원인을 찾습니다. Validation Agent는 지정된 Check-Mate 검사를 실행합니다.</li>
+      <li>엔지니어는 제안과 검사결과를 검토한 뒤 승인된 변경만 설계 개정에 반영하고 Teamcenter 이력으로 남깁니다.</li>
+    </ol>
+
+    <figure class="techVisual" aria-labelledby="visual-261210-title">
+      <h4 id="visual-261210-title">그림 1. 설계파일 직접 입력과 통제된 MCP 도구호출 비교</h4>
+      <p>왼쪽은 파일과 문맥을 일반 AI 대화창에 직접 전달하는 방식입니다. 오른쪽은 선택한 LLM이 MCP 서버에 등록된 Designcenter API만 호출하고 Teamcenter가 승인된 제품문맥을 제공하는 방식입니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261210-title svg-261210-desc">
+          <title id="svg-261210-title">기존 파일 복사 방식과 Designcenter MCP 방식 비교</title>
+          <desc id="svg-261210-desc">기존 방식은 엔지니어가 설계파일을 일반 AI 창으로 복사합니다. 새 방식은 선택한 LLM이 MCP 서버의 허용 도구를 거쳐 Designcenter API를 호출하고 Teamcenter의 관리된 문맥을 사용합니다.</desc>
+          <defs><marker id="arr261210" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <rect x="20" y="25" width="500" height="460" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+          <text x="270" y="64" text-anchor="middle" font-size="22" font-weight="800">기존: 파일·문맥 직접 전달</text>
+          <rect x="70" y="110" width="180" height="95" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="160" y="145" text-anchor="middle" font-size="18" font-weight="700">설계 PC</text><text x="160" y="174" text-anchor="middle" font-size="14">도면·파일 내보내기</text>
+          <line x1="250" y1="157" x2="330" y2="157" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261210)"/>
+          <rect x="340" y="110" width="140" height="95" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="410" y="145" text-anchor="middle" font-size="18" font-weight="700">일반 AI</text><text x="410" y="174" text-anchor="middle" font-size="14">전체 입력 수신</text>
+          <rect x="85" y="285" width="410" height="130" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="290" y="320" text-anchor="middle" font-size="17" font-weight="700">보안검토가 파일 단위로 반복</text><text x="290" y="352" text-anchor="middle" font-size="14">전송범위·모델·저장위치가 대화창 설정에 의존</text><text x="290" y="383" text-anchor="middle" font-size="14">설계 개정과 AI 답변의 추적을 별도로 관리</text>
+          <rect x="560" y="25" width="500" height="460" rx="20" fill="#eef7ff" stroke="#315f8d" stroke-width="2"/>
+          <text x="810" y="64" text-anchor="middle" font-size="22" font-weight="800">새 방식: MCP 허용 도구 호출</text>
+          <rect x="590" y="105" width="135" height="85" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="658" y="138" text-anchor="middle" font-size="17" font-weight="700">지원 LLM</text><text x="658" y="165" text-anchor="middle" font-size="13">조직이 선택</text>
+          <line x1="725" y1="147" x2="765" y2="147" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261210)"/>
+          <rect x="775" y="105" width="145" height="85" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="848" y="138" text-anchor="middle" font-size="17" font-weight="700">MCP 서버</text><text x="848" y="165" text-anchor="middle" font-size="13">통제된 접근</text>
+          <line x1="920" y1="147" x2="960" y2="147" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261210)"/>
+          <rect x="940" y="105" width="95" height="85" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="988" y="138" text-anchor="middle" font-size="16" font-weight="700">API</text><text x="988" y="165" text-anchor="middle" font-size="12">설계 도구</text>
+          <rect x="610" y="250" width="195" height="105" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="708" y="284" text-anchor="middle" font-size="17" font-weight="700">Designcenter</text><text x="708" y="313" text-anchor="middle" font-size="13">형상·검증·문서화</text><text x="708" y="337" text-anchor="middle" font-size="13">에이전트 기능</text>
+          <rect x="845" y="250" width="190" height="105" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="940" y="284" text-anchor="middle" font-size="17" font-weight="700">Teamcenter</text><text x="940" y="313" text-anchor="middle" font-size="13">제품구조·개정·문서</text><text x="940" y="337" text-anchor="middle" font-size="13">추적 가능한 문맥</text>
+          <line x1="848" y1="190" x2="732" y2="245" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261210)"/><line x1="880" y1="190" x2="930" y2="245" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261210)"/>
+          <rect x="610" y="390" width="425" height="62" rx="12" fill="#dff0ff" stroke="#315f8d"/><text x="822" y="417" text-anchor="middle" font-size="14" font-weight="700">확인 지점: 모델·추론지역·도구목록·전송필드·로그</text><text x="822" y="440" text-anchor="middle" font-size="13">조직 정책에 맞춰 계약과 구성으로 확정</text>
+        </svg>
+      </div>
+      <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 구조 근거: Siemens Designcenter 2612 공개자료의 지원 LLM, 통제된 API 접근, MCP 서버와 Teamcenter 관리문맥 설명.</figcaption>
+    </figure>
+
+    <h3>기존 방식과 달라진 점</h3>
+    <p>기존에는 사용자가 설계파일 일부를 대화창에 복사하거나, 소프트웨어가 제공하는 고정형 도움말 AI만 사용했습니다. Designcenter 2612는 지원 LLM을 선택할 수 있는 연결계층과 설계 API를 분리합니다. AI는 파일 전체를 임의로 다루는 대신 MCP 서버가 노출한 설계도구를 호출하며, 재사용 지시문에 사내 표준과 작업절차를 담을 수 있습니다. Teamcenter 2612는 부품표 비교, 요구사항 충돌검사, 시험항목 초안과 원가계산에도 AI를 적용하고, AI 모델 객체를 학습·시험·예측 데이터와 연결해 이력을 관리합니다.</p>
+    <p>다만 “통제된 접근”이 외부 전송을 자동으로 없애는 뜻은 아닙니다. Designcenter는 사내 설치, 공개 클라우드 스트리밍과 Designcenter X SaaS로 배포할 수 있고 MCP에는 조직이 선택한 모델이 연결됩니다. 같은 화면이라도 구성에 따라 데이터 처리자가 달라지므로 제품명만으로 보안등급을 판단할 수 없습니다.</p>
+
+    <section class="prosCons">
+      <div><h3>장점</h3><ul>
+        <li>AI가 호출할 기능을 API 도구 단위로 설계할 수 있어 파일 전체 복사보다 최소권한 검토가 쉽습니다.</li>
+        <li>형상, 부품표, 개정이력과 제조성 검사를 같은 설계문맥에서 처리해 답변과 원본의 연결을 유지할 수 있습니다.</li>
+        <li>내장 Copilot과 외부 LLM 연결을 목적별로 나누고 조직의 승인 모델을 선택할 수 있습니다.</li>
+        <li>검증·문서화·오류진단 결과를 설계자가 검토한 뒤 개정에 반영하는 승인절차를 유지할 수 있습니다.</li>
+      </ul></div>
+      <hr>
+      <div><h3>한계</h3><ul>
+        <li>공개 페이지는 지원 모델 목록, 프롬프트·형상 데이터의 정확한 전송 필드와 지역별 보존기간을 모두 제시하지 않습니다.</li>
+        <li>MCP 도구가 과도한 조회·수정 권한을 가지면 선택한 LLM과 무관하게 설계정보 노출범위가 커집니다.</li>
+        <li>94% 명령예측과 35% 로드시간 단축은 공급사 시험 수치이며 조직의 모델·도면·네트워크 조건으로 다시 측정해야 합니다.</li>
+        <li>생성 형상과 자동 검사결과는 설계규칙, 안전요건과 제조공차를 책임지는 엔지니어의 승인대상이 남습니다.</li>
+      </ul></div>
+    </section>
+
+    <h3>공개 적용 사례</h3>
+    <p>Designcenter 2612 공개 시연은 참고 이미지를 매개변수형 3D 모델로 바꾸고, Design Agent가 기존 모델의 생성순서와 주요 매개변수를 설명하며, Validation Agent가 자연어 요구에 맞는 Check-Mate 검사를 실행하는 작업을 제시했습니다. Mold Wizard Agent는 부품설계에서 생산용 금형 준비까지의 작업을 대화형으로 안내합니다. Teamcenter 2612는 서로 다른 부품표 개정을 비교하고 변경부품을 3D 모델에 표시하며, 요구사항 충돌과 중복을 찾아 시험항목 초안을 작성합니다.</p>
+    <p><b>공개 내용:</b> 제품 기능, 공개 시연 흐름, 2만 부품 로드 시험과 명령예측 수치. <b>현장 확인:</b> 고객 도면의 정답률, 수정권한 경계, 외부 전송량, 모델별 저장정책과 승인 이력의 완결성.</p>
+
+    <figure class="techVisual" aria-labelledby="visual-261210-flow-title">
+      <h4 id="visual-261210-flow-title">그림 2. 사전검증 흐름과 측정 위치</h4>
+      <p>시험용 설계 프로젝트에서 자연어 요청부터 MCP 호출, 설계검사와 승인 저장까지 각 구간의 요청내용과 결과를 분리해 기록합니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 300" role="img" aria-labelledby="svg-261210-flow-title svg-261210-flow-desc">
+          <title id="svg-261210-flow-title">Designcenter MCP 사전검증 흐름</title>
+          <desc id="svg-261210-flow-desc">시험 요청을 선택한 LLM이 처리하고 MCP 서버가 Designcenter API를 호출한 뒤 검증결과를 설계자가 승인합니다. 각 경계에서 전송필드, 도구권한, 실행결과와 개정이력을 측정합니다.</desc>
+          <defs><marker id="arr261210b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <g fill="#fff" stroke="#315f8d" stroke-width="2">
+            <rect x="25" y="55" width="170" height="90" rx="14"/><rect x="235" y="55" width="170" height="90" rx="14"/><rect x="445" y="55" width="170" height="90" rx="14"/><rect x="655" y="55" width="170" height="90" rx="14"/><rect x="865" y="55" width="185" height="90" rx="14"/>
+          </g>
+          <g font-size="16" text-anchor="middle" font-weight="700"><text x="110" y="90">시험 프로젝트</text><text x="110" y="118">요청 50건</text><text x="320" y="90">승인 LLM</text><text x="320" y="118">추론·도구선택</text><text x="530" y="90">MCP 서버</text><text x="530" y="118">권한·입력필드</text><text x="740" y="90">Designcenter</text><text x="740" y="118">조회·검증·생성</text><text x="958" y="90">엔지니어 승인</text><text x="958" y="118">개정·감사이력</text></g>
+          <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261210b)"><line x1="195" y1="100" x2="230" y2="100"/><line x1="405" y1="100" x2="440" y2="100"/><line x1="615" y1="100" x2="650" y2="100"/><line x1="825" y1="100" x2="860" y2="100"/></g>
+          <g font-size="13" text-anchor="middle"><text x="215" y="175">① 송수신량·목적지</text><text x="425" y="198">② 호출 도구·거부율</text><text x="635" y="221">③ 정답률·실행시간</text><text x="845" y="244">④ 변경해시·승인이력</text></g>
+        </svg>
+      </div>
+      <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 합격기준은 조직의 보안정책과 설계업무 기준에 맞춰 시험 전에 고정합니다.</figcaption>
+    </figure>
+
+    <h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+    <p>이 기술은 실시간 설비제어기를 대체하는 기능보다 기계·치구·배선·부품표와 검증문서를 다루는 설계 PC 업무에 먼저 적용하는 편이 적합합니다. 일반 공정에서는 승인된 설계 개정과 실제 제작도면의 일치검사, 간섭·제조성 검사, 반복 문서 작성과 대형 조립품 조회를 후보로 삼을 수 있습니다. 제어 프로그램이나 운전정보를 연결하려면 Designcenter MCP가 공식 지원하는 객체와 API 범위를 먼저 확인하고, 실시간 제어망과 AI 추론망은 분리한 상태에서 읽기 전용 시험부터 시작합니다.</p>
+
+    <h3>사전검증 순서</h3>
+    <ol>
+      <li>기밀이 제거된 시험 프로젝트를 만들고 3D 형상 조회 20건, 오류진단 10건, 검증 10건과 문서화 10건의 정답을 엔지니어가 미리 작성합니다.</li>
+      <li>내장 Copilot과 외부 LLM 연결을 구분해 모델명, 추론지역, 처리자, 학습사용 여부, 저장기간과 삭제절차를 계약문서로 확인합니다.</li>
+      <li>MCP 서버의 도구목록을 조회·검증·생성으로 나누고 사용자 역할마다 허용 API, 수정범위와 Teamcenter 접근객체를 기록합니다.</li>
+      <li>외부 통신장비에서 목적지, 요청크기와 전송시각을 수집하고 설계파일 원문·부품명·사용자정보가 승인범위를 넘어가는지 확인합니다.</li>
+      <li>50개 요청에서 도구선택 정확도, 실행성공률, 잘못된 형상변경, 평균·최대 응답시간과 권한거부율을 측정합니다.</li>
+      <li>승인 전후 설계파일 해시, Teamcenter 개정번호, 검사결과와 사용자 기록이 한 작업번호로 이어지는지 대조합니다.</li>
+      <li>모델 연결을 차단하고 MCP 서버 장애, 만료된 인증과 과도한 요청을 넣어 설계 원본이 유지되고 허용되지 않은 수정이 거부되는지 시험합니다.</li>
+    </ol>
+
+    <h3>관련 업체와 국내 접촉 경로</h3>
+    <ul>
+      <li><a href="https://www.siemens.com/ko-kr/products/designcenter/" target="_blank" rel="noopener noreferrer"><b>Siemens Digital Industries Software</b></a>는 Designcenter, Teamcenter, MCP 연결과 제품개발용 디지털 트윈을 제공합니다. 한국 제품 페이지의 문의 양식에서 Designcenter 2612, 지원 LLM, 사내 설치와 SaaS별 데이터 처리조건을 요청할 수 있습니다.</li>
+      <li><a href="https://www.siemens.com/ko-kr/contact/digital-industries-service-south-korea/" target="_blank" rel="noopener noreferrer"><b>한국지멘스 디지털 인더스트리</b></a>는 국내 기술지원과 제품별 담당 연결을 제공합니다. 공개 연락처는 02-3450-7000과 support.korea.automation@siemens.com이며, Designcenter 소프트웨어 담당과 보안·라이선스 상담 연결을 요청하는 경로로 사용합니다.</li>
+    </ul>
+
+    <details class="termBox"><summary>용어 설명</summary>
+      <dl>
+        <dt>AI · Artificial Intelligence</dt><dd>설계 문맥을 분석해 검색, 형상생성, 오류진단과 검증 작업을 보조하는 인공지능입니다.</dd>
+        <dt>MCP · Model Context Protocol</dt><dd>AI가 외부 도구와 데이터에 정해진 형식으로 접근하도록 연결하는 개방형 규약입니다.</dd>
+        <dt>API · Application Programming Interface</dt><dd>Designcenter의 조회, 형상처리와 검증기능을 다른 프로그램이 호출하는 공식 접점입니다.</dd>
+        <dt>LLM · Large Language Model</dt><dd>자연어 요청을 해석하고 사용할 MCP 도구와 작업순서를 선택하는 대규모 언어모델입니다.</dd>
+        <dt>PLM · Product Lifecycle Management</dt><dd>제품구조, 문서, 개정과 승인 이력을 제품 수명주기 전체에서 관리하는 체계입니다.</dd>
+        <dt>CAD · Computer-Aided Design</dt><dd>컴퓨터로 부품과 조립품의 형상·도면을 설계하는 기술입니다.</dd>
+        <dt>SaaS · Software as a Service</dt><dd>사용자가 서버를 직접 운영하지 않고 공급사가 제공하는 클라우드 소프트웨어를 구독하는 방식입니다.</dd>
+        <dt>BOM · Bill of Materials</dt><dd>제품을 구성하는 부품, 수량과 개정정보를 계층으로 정리한 부품표입니다.</dd>
+        <dt>DFM · Design for Manufacturability</dt><dd>가공·성형·조립 가능성과 비용을 설계단계에서 점검하는 제조성 설계입니다.</dd>
+        <dt>UI · User Interface</dt><dd>사용자가 명령을 입력하고 설계결과를 확인하는 화면과 조작체계입니다.</dd>
+        <dt>PC · Personal Computer</dt><dd>설계 소프트웨어와 시험도구를 실행하는 개인용 컴퓨터입니다.</dd>
+        <dt>3D · Three-Dimensional</dt><dd>가로·세로·높이를 가진 부품과 조립품 형상을 표현하는 3차원 방식입니다.</dd>
+        <dt>Designcenter·Teamcenter·Copilot·Claude</dt><dd>각각 Siemens의 설계 소프트웨어, 제품수명주기 관리 소프트웨어, AI 보조기능과 공개 화면에 표시된 AI 제품명입니다.</dd>
+        <dt>NX·Check-Mate·Mold Wizard</dt><dd>각각 Designcenter의 이전 제품명, 설계검사 기능과 금형설계 기능의 제품명입니다.</dd>
+      </dl>
+    </details>
+
+    <h3>공식 근거자료</h3>
+    <ol class="sources">
+      <li><a href="https://www.siemens.com/et-ee/products/designcenter/cad-software/latest-version/" target="_blank" rel="noopener noreferrer">Siemens, Designcenter 2612 release</a> · 2026-12-09 · MCP의 통제된 API 접근과 Claude 공개 화면.</li>
+      <li><a href="https://blogs.sw.siemens.com/designcenter/designcenter-2612-release-design-without-limits/" target="_blank" rel="noopener noreferrer">Siemens, Designcenter 2612 release: Design without limits</a> · 2026-12-03 · 에이전트 기능, 2만 부품 35% 로드 단축과 전기·기계 통합.</li>
+      <li><a href="https://blogs.sw.siemens.com/designcenter/designcenter-ai-powered-engineering-software-built-for-everyone/" target="_blank" rel="noopener noreferrer">Siemens, AI-powered engineering software built for everyone</a> · 2026-11-24 · 선택한 LLM 연결, 25개 이상 AI 기능과 94% 명령예측.</li>
+      <li><a href="https://blogs.sw.siemens.com/teamcenter/teamcenter-2612/" target="_blank" rel="noopener noreferrer">Siemens, Introducing Teamcenter 2612</a> · 2026-12-07 · 제품문맥, 요구사항검사, 원가계산 MCP와 AI 모델 이력.</li>
+      <li><a href="https://www.siemens.com/en-us/products/designcenter/cad-software/offerings/deployment-licensing-types/" target="_blank" rel="noopener noreferrer">Siemens, Designcenter deployment and bundle options</a> · 2026-12-10 열람 · 사내 설치, 공개 클라우드 스트리밍과 SaaS 배포방식.</li>
+      <li><a href="https://www.siemens.com/en-us/company/compliance/data-privacy/trust-center/data-privacy-management/" target="_blank" rel="noopener noreferrer">Siemens Trust Center, Data Privacy Management</a> · 2026-12-10 열람 · 처리자 계약과 설계단계 개인정보보호 원칙.</li>
+      <li><a href="https://www.siemens.com/ko-kr/contact/digital-industries-service-south-korea/" target="_blank" rel="noopener noreferrer">한국지멘스, 디지털 인더스트리 기술지원</a> · 2026-12-10 열람 · 국내 기술지원과 온라인 문의 경로.</li>
+    </ol>
+    <p class="author">작성 · 김남인, 선행제어기술팀 미래기술파트</p>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261209">
   <summary><span class="staticDate">12.09</span><span class="staticTitle">AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석</span><span class="staticAxis">설비 지능화</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">AOI·AXI 통합</span><span class="tag">NVIDIA Omniverse</span><span class="tag">VT-X</span><span class="tag">기판 휨</span><span class="tag">원인 분석</span></div><p>OMRON은 외관검사와 3D CT X선검사 데이터를 동일한 디지털 트윈에 정렬해 표면 이상, 내부 접합불량과 기판 휨의 관계를 분석하고 AI가 유사 불량 원인을 제시하는 검사구조를 공개했습니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -8833,6 +8989,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261207","date":"2026-12-07","title":"전력·액체냉각·제어·GPU를 100MW 한 설계로 묶은 AI 데이터센터 블루프린트","axis":"전기·제어","category":"100MW AI 인프라 통합제어","tags":["100MW AI 데이터센터","통합 제어","EPMS","액체 냉각","모듈 전력"],"summary":"Siemens·NVIDIA·STULZ는 100MW AI 데이터센터에서 중·저압 배전, 액체·공기 냉각, 누수·화재 감지, 자동화와 GPU 부하정보를 하나의 기준설계로 묶었습니다.","discovery":"네 개의 공장시험 전력모듈과 최대 네 개 연산포드를 최소 확장단위로 삼고 EPMS·IDCMS·S7 제어가 NVIDIA DSX Exchange와 연동해 전력·열·연산상태를 함께 다루는 100MW 통합구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료 중 전력·냉각·안전·연산을 제품 목록이 아니라 검증된 100MW 기준설계와 확장단위로 결합한 변화를 선정했습니다.","study":"100MW AI 데이터센터, 모듈 전력, EPMS, IDCMS, 액체냉각, 공기냉각, 누수감지, NVIDIA DSX Exchange, EN 50600 가용성 3등급, 동시정비","companies":"한국지멘스 스마트 인프라는 전력·건물·화재·자동화 통합상담을, STULZ는 한국 담당 파트너 연결을, NVIDIA Korea는 엔터프라이즈 연산 인프라 지원경로를 제공합니다.","poc":"시험부하를 25·50·75·100%로 바꾸며 전압편차, 전력품질, 냉각수 유량·온도·압력, 누수응답, 연산부하 수집지연, 이중화 절체와 열회복시간을 측정합니다.","caution":"공개 내용: 100MW 기준설계, 네 전력모듈·네 포드, 통합 제어계층, NVIDIA 설계검증. 현장 확인: 국내 계통조건, 실제 랙밀도, 냉각수 사양, 통신주기, 고장모드와 공급범위.","source_use":"12월 1일 Siemens 발표와 STULZ 구성자료를 최신 근거로 삼고 DCX·Greenergy의 실제 냉각·전력통합 사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"100MW AI 데이터센터 통합제어","change":"전력·냉각·누수·연산부하를 한 제어계층에서 함께 감시합니다.","check":"부하급변 때 전압·유량·온도·누수응답과 이중화 절체를 잽니다."}});
     reports.push({"id":"261208","date":"2026-12-08","title":"TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트","axis":"인공지능 제어","category":"TIA 프로젝트 연결형 AI 엔지니어링","tags":["Eigen Engineering Agent","TIA Portal","SaaS","TIA Openness","보안 경계"],"summary":"Eigen Engineering Agent는 TIA Portal 프로젝트 문맥을 로컬 연결부로 읽고 Siemens가 제공하는 AI 서비스와 클라우드 인프라를 이용해 PLC·HMI·드라이브 엔지니어링 작업을 계획·실행합니다.","discovery":"TIA Portal V21.1이 하드웨어 구성까지 기계 판독형 소스로 만들고 별도 Eigen 앱이 로컬 TIA Openness, Siemens 인증·오케스트레이터와 문서 저장을 결합해 PLC·HMI·드라이브 작업을 실행하는 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료에서는 V21.1의 12월 공급과 AI 처리용 하드웨어 소스가 확인됐고, 보안검토에 필요한 Eigen의 로컬·클라우드 경계를 함께 특정할 수 있어 선정했습니다.","study":"TIA Portal V21.1, Eigen Engineering Agent, TIA Openness, Simatic Source Documents, SaaS, 로컬 대화기록, Siemens 오케스트레이터, 문서 업로드, 코드·구성 검증","companies":"한국지멘스는 TIA Portal과 산업자동화의 국내 상담을 제공하며 Eigen 판매, 데이터 처리지역, 계약상 보안조건과 지원범위를 연결합니다.","poc":"익명 시험 프로젝트의 질의 30건과 생성작업 40건에서 정답률·컴파일·잘못된 참조·목적지·송수신량·미승인 업로드·원본 해시를 측정합니다.","caution":"공개 내용: Siemens 제공 SaaS, 로컬 입력·출력·대화기록, 비학습·비공유 정책, 필수 클라우드 주소. 현장 확인: 기반 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 장애 시 원본보호.","source_use":"11월 24일 TIA Portal V21.1 발표와 11월 열람 V1.4.1 보안·라이선스·클라우드 문서를 최신 근거로 삼고 4월 출시발표의 고객사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"TIA 프로젝트 연결형 AI 에이전트","change":"범용 AI 복사 대신 TIA 문맥을 읽어 PLC·HMI·드라이브 작업을 수행합니다.","check":"차단망에서 외부통신·전송필드·로컬 저장·작업 정확도를 잽니다."}});
     reports.push({"id":"261209","date":"2026-12-09","title":"AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석","axis":"설비 지능화","category":"반도체 품질 데이터 통합","tags":["AOI·AXI 통합","NVIDIA Omniverse","VT-X","기판 휨","원인 분석"],"summary":"OMRON은 외관검사와 3D CT X선검사 데이터를 동일한 디지털 트윈에 정렬해 표면 이상, 내부 접합불량과 기판 휨의 관계를 분석하고 AI가 유사 불량 원인을 제시하는 검사구조를 공개했습니다.","discovery":"AOI 표면영상, AXI 3D CT, 기판 휨과 과거 불량지식을 NVIDIA Omniverse의 동일 좌표에 결합하고 Visual Sensing System이 원인 후보와 추가 검사방법을 제시하는 품질분석 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 OMRON 공식자료는 장비별 OK·NG 판정을 넘어 표면·내부·형상 데이터를 3D로 합치고 공정·재료·설계 개선으로 되돌리는 변화를 구체화했습니다.","study":"AOI, AXI, 3D CT, NVIDIA Omniverse, NVIDIA Metropolis, OpenUSD, VT-X750, 기판 휨, 좌표정합, Visual Sensing System, 불량 원인분석","companies":"한국오므론제어기기는 VT-X 검사장비의 국내 판매·기술지원과 솔루션 문의를, NVIDIA Korea는 Omniverse Enterprise와 산업용 AI 인프라 지원경로를 제공합니다.","poc":"기준기판 70개에서 AOI·AXI 위치오차, 휨 높이차, 정합실패, 데이터 오결합, 원인 상위 3개 적중률, 분석시간과 추가검사 횟수를 측정합니다.","caution":"공개 내용: AOI·AXI 3D 통합, 휨 재현, VSS 원인후보, 기존 약 1시간과 수분 단위 목표. 현장 확인: 양산 처리주기, 결함별 정확도, 데이터량, 서버사양과 공정조건 피드백 절차.","source_use":"11월 25일 OMRON 기술사례와 12월 1일 글로벌 소개를 최신 근거로 삼고 7월 공식발표, VT-X 제품사양과 NVIDIA 기술문서를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"3D 통합 불량 원인분석","change":"표면·내부 검사와 기판 휨을 한 3D 좌표에서 함께 분석합니다.","check":"기준기판으로 위치오차·오결합·원인 적중률·분석시간을 잽니다."}});
+    reports.push({"id":"261210","date":"2026-12-10","title":"선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조","axis":"인공지능 제어","category":"설계도구 연결형 산업 AI","tags":["Designcenter 2612","MCP","LLM 선택","Teamcenter","접근통제"],"summary":"Siemens는 Designcenter 2612에서 내장 Copilot과 별도로, 사용자가 선택한 지원 LLM을 Designcenter API에 통제된 방식으로 연결하는 MCP 서버 구조를 공개했습니다.","discovery":"선택한 지원 LLM을 Designcenter MCP 서버의 허용 도구에 연결하고 Teamcenter가 제품구조·개정·문서를 추적 가능한 문맥으로 제공하는 설계 엔지니어링 구조","why":"12월 9일 공식발표는 모델 자체보다 선택한 LLM, 통제된 API와 관리된 설계문맥의 새 결합방식을 공개해 사내 설계정보의 외부 AI 연결경계를 구체화했습니다.","study":"Designcenter 2612, MCP, LLM, API 접근통제, Teamcenter, Copilot, Design Agent, Validation Agent, PLM, SaaS, 설계 개정이력","companies":"Siemens Digital Industries Software는 Designcenter와 Teamcenter를 제공하며 한국지멘스 문의창구에서 지원모델, 배포방식, 데이터 처리조건과 국내 기술지원을 연결합니다.","poc":"시험 프로젝트 요청 50건에서 목적지·송수신량·도구권한·정답률·실행시간·잘못된 형상변경·권한거부·개정이력을 측정합니다.","caution":"공개 내용: 지원 LLM의 MCP 연결, 통제된 API, Teamcenter 문맥과 에이전트 기능. 현장 확인: 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 수정권한.","source_use":"12월 9일 Designcenter 2612 공개와 12월 7일 Teamcenter 2612 자료를 최신 근거로 삼고 배포방식·개인정보·국내접촉 페이지를 보조근거로 구분","sourceCount":7,"weekly":{"topic":"설계도구 연결형 AI","change":"설계파일 복사 대신 허용된 API 도구만 AI가 호출합니다.","check":"모델·전송필드·도구권한·형상오류·개정이력을 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -9194,7 +9351,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
