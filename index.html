@@ -151,7 +151,166 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261210" open>
+<details class="staticReport" id="static-261211" open>
+  <summary><span class="staticDate">12.11</span><span class="staticTitle">물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조</span><span class="staticAxis">PC 제어</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">Simcenter Amesim</span><span class="tag">Twin Activate</span><span class="tag">Climatix</span><span class="tag">자동 코드생성</span><span class="tag">가상시운전</span></div><p>Siemens는 AI 데이터센터의 열·유체 디지털 트윈과 제어모델을 폐루프로 검증한 뒤 동일 모델에서 Structured Text 기능블록을 생성해 Climatix 제어기에 배포하는 엔지니어링 흐름을 공개했습니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">디지털 트윈 기반 제어개발 · 2026-12-11</p>
+      <h2>물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조</h2>
+      <p class="newsLead">Siemens는 2026년 12월 9일 Simcenter Amesim의 물리 디지털 트윈, Simcenter Twin Activate의 제어모델, Automation Connect의 입출력 게이트웨이와 Climatix 제어기를 한 흐름으로 묶은 AI 데이터센터 냉각제어 개발법을 공개했습니다. 공개 모델은 NVIDIA NVL72 GB200 랙 10대, 이중화 냉각분배장치 2대와 센서·밸브·펌프를 잇는 354개 가상 입출력을 포함합니다. 엔지니어는 제어모델을 가상설비에서 시험한 뒤 같은 모델에서 Structured Text 기능블록을 생성해 Climatix Project Studio에 통합합니다. 설계도구에서 만든 알고리즘을 현장 PLC용으로 다시 작성하던 단계를 줄인 것이 이번 결합의 기술적 차이입니다.</p>
+    </header>
+    <section class="articleSummary" aria-label="오늘 리포트 요약">
+      <div><strong>오늘 전체 흐름</strong><p>최근 일주일 공식자료는 디지털 트윈을 설비설계 검토에만 쓰지 않고 제어모델 검증, 자동 코드생성, 실제 제어기와의 가상시운전까지 이어 붙이는 흐름을 구체화했습니다.</p></div>
+      <div><strong>주요 기술</strong><p>Amesim이 냉각설비의 열·유체 거동을 계산하고 Twin Activate가 밸브·펌프·이중화 순서를 제어합니다. 검증된 모델은 ST 기능블록으로 변환돼 Climatix에서 실행됩니다.</p></div>
+      <div><strong>선정 이유</strong><p>12월 9일 자료는 10개 랙과 354개 입출력이라는 시험대상, FMI 3.0·OPC UA 통신, Climatix 배포형식을 함께 공개해 모델과 현장 제어기의 연결방식을 확인할 수 있습니다.</p></div>
+    </section>
+
+    <h3>주요 내용</h3>
+    <p><b>확인된 사실.</b> Siemens의 공개 모델은 냉각분배장치 2대, PG25 냉각수 공급·환수관, 랙 출구의 지능형 밸브, 차단밸브와 NVL72 GB200 랙 10대를 포함합니다. FMI 블록의 354개 입출력은 온도·유량·압력 센서와 밸브 위치·펌프 속도를 제어모델에 연결합니다. Twin Activate는 장비 기동순서, 설정값, 유량분배, 이중화, 고장복구와 에너지 최적화 로직을 블록도로 작성합니다.</p>
+    <p><b>공급사 설명.</b> Siemens는 검증된 제어모델에서 대부분의 Twin Activate 블록을 지원하는 배포코드를 만들고, Climatix Project Studio가 읽는 독립형 ST 기능블록으로 통합할 수 있다고 설명합니다. Automation Connect는 OPC UA로 가상 또는 실제 Climatix 제어기와 Amesim 모델을 실시간 연결합니다. 제어기는 실제 현장처럼 밸브 위치, 펌프 속도와 장비 기동명령을 보내고 디지털 트윈은 온도·유량·압력 응답을 돌려줍니다.</p>
+    <p><b>작성자 해석.</b> 이번 구조의 신기술성은 디지털 트윈 자체보다 “검증한 제어모델과 배포할 제어코드를 같은 원천에서 생성”하는 데 있습니다. 수동 재작성 과정이 줄어들면 가상시험에서 통과한 순서와 실제 제어기 로직 사이의 차이를 관리하기 쉬워집니다. 다만 자동 생성된 기능블록의 실행주기, 메모리, 예외처리와 대상 제어기의 지원 블록은 실제 하드웨어에서 측정해야 합니다.</p>
+
+    <h3>기술 구조와 작동 과정</h3>
+    <ol>
+      <li>Amesim이 랙의 열부하, 냉각수 배관, 열교환기, 냉각분배장치, 펌프와 밸브의 동적 거동을 물리식으로 계산합니다.</li>
+      <li>Twin Activate가 기동·정지 순서, 공급온도, 유량분배, 펌프 교대, 센서고장과 복구 로직을 블록도로 작성합니다.</li>
+      <li>FMI 3.0 인터페이스가 354개 센서·구동기 신호를 연결해 모델단계와 소프트웨어단계 폐루프 시험을 실행합니다.</li>
+      <li>부하급변, 랙 정지, 센서 단선, 밸브고착, 펌프고장과 냉각분배장치 절체 조건에서 온도·압력·유량 응답을 확인합니다.</li>
+      <li>검증을 마친 제어모델은 Climatix용 ST 기능블록으로 자동 생성되고 Climatix Project Studio 프로젝트에 통합됩니다.</li>
+      <li>Automation Connect가 OPC UA를 통해 가상 또는 실제 제어기와 디지털 트윈을 연결해 소프트웨어·하드웨어 가상시운전을 수행합니다.</li>
+      <li>현장 시운전에서는 같은 입출력 목록과 시험조건을 사용해 가상시험 결과와 실제 설비의 최대편차를 비교합니다.</li>
+    </ol>
+
+    <figure class="techVisual" aria-labelledby="visual-261211-title">
+      <h4 id="visual-261211-title">그림 1. 수동 재작성 방식과 모델 기반 자동 코드생성 비교</h4>
+      <p>왼쪽은 시뮬레이션 제어알고리즘을 PLC 프로그램으로 다시 작성하는 방식입니다. 오른쪽은 폐루프 시험을 통과한 Twin Activate 모델에서 Climatix용 ST 기능블록을 생성합니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261211-title svg-261211-desc">
+          <title id="svg-261211-title">기존 수동 재작성과 Simcenter-Climatix 자동 코드생성 비교</title>
+          <desc id="svg-261211-desc">기존 방식은 시뮬레이션 알고리즘을 PLC 언어로 다시 작성하고 재시험합니다. 새 방식은 354개 입출력으로 검증한 Twin Activate 제어모델에서 Climatix용 Structured Text 기능블록을 생성합니다.</desc>
+          <defs><marker id="arr261211" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <rect x="20" y="25" width="500" height="460" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+          <text x="270" y="64" text-anchor="middle" font-size="22" font-weight="800">기존: 제어알고리즘 수동 재작성</text>
+          <rect x="65" y="105" width="180" height="92" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="155" y="140" text-anchor="middle" font-size="17" font-weight="700">시뮬레이션 모델</text><text x="155" y="169" text-anchor="middle" font-size="13">열·유체 거동 확인</text>
+          <line x1="245" y1="151" x2="325" y2="151" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261211)"/>
+          <rect x="335" y="105" width="145" height="92" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="408" y="140" text-anchor="middle" font-size="17" font-weight="700">PLC 재작성</text><text x="408" y="169" text-anchor="middle" font-size="13">로직·변수 변환</text>
+          <rect x="85" y="270" width="410" height="145" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="290" y="306" text-anchor="middle" font-size="17" font-weight="700">추가 확인 지점</text><text x="290" y="340" text-anchor="middle" font-size="14">모델과 PLC의 순서·수식·단위 차이</text><text x="290" y="369" text-anchor="middle" font-size="14">변경 때마다 코드와 시험항목을 다시 동기화</text><text x="290" y="398" text-anchor="middle" font-size="14">현장 하드웨어 확보 뒤 통합시험</text>
+          <rect x="560" y="25" width="500" height="460" rx="20" fill="#eef7ff" stroke="#315f8d" stroke-width="2"/>
+          <text x="810" y="64" text-anchor="middle" font-size="22" font-weight="800">새 방식: 검증 모델에서 코드 생성</text>
+          <rect x="590" y="105" width="150" height="92" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="665" y="138" text-anchor="middle" font-size="16" font-weight="700">Amesim</text><text x="665" y="166" text-anchor="middle" font-size="13">물리 디지털 트윈</text>
+          <line x1="740" y1="151" x2="775" y2="151" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261211)"/>
+          <rect x="785" y="105" width="150" height="92" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="860" y="136" text-anchor="middle" font-size="16" font-weight="700">Twin Activate</text><text x="860" y="162" text-anchor="middle" font-size="13">354 I/O 폐루프 검증</text><text x="860" y="183" text-anchor="middle" font-size="12">FMI 3.0</text>
+          <line x1="860" y1="197" x2="860" y2="245" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261211)"/>
+          <rect x="710" y="255" width="300" height="95" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="860" y="288" text-anchor="middle" font-size="17" font-weight="700">Climatix용 ST 기능블록 생성</text><text x="860" y="318" text-anchor="middle" font-size="13">동일 제어모델을 배포 원천으로 사용</text>
+          <line x1="860" y1="350" x2="860" y2="390" stroke="#315f8d" stroke-width="3" marker-end="url(#arr261211)"/>
+          <rect x="650" y="400" width="420" height="58" rx="12" fill="#dff0ff" stroke="#315f8d"/><text x="860" y="424" text-anchor="middle" font-size="14" font-weight="700">가상·실제 Climatix + OPC UA + Automation Connect</text><text x="860" y="447" text-anchor="middle" font-size="13">소프트웨어·하드웨어 가상시운전</text>
+        </svg>
+      </div>
+      <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 수치 근거: Siemens가 2026년 12월 9일 공개한 랙 10대와 가상 입출력 354개 모델.</figcaption>
+    </figure>
+
+    <h3>기존 방식과 달라진 점</h3>
+    <p>기존 제어개발에서는 열·유체 해석 담당자가 만든 모델과 PLC 엔지니어의 구현물이 다른 도구와 표현을 사용했습니다. 제어알고리즘이 바뀌면 설계식, PLC 로직, 입출력 목록과 시험절차를 각각 수정했고 실제 장비가 설치된 뒤 통합오류가 드러났습니다. 새 방식은 Twin Activate의 이산·연속 제어블록을 Amesim 설비모델과 동시에 검증하고 그 제어블록을 Climatix용 코드로 변환합니다. Automation Connect는 같은 가상설비를 가상 PLC와 실제 PLC 시험에 재사용합니다.</p>
+    <p>12월 7일 리포트가 100MW 데이터센터의 전력·냉각·안전 통합 기준설계를 다뤘다면 이번 자료는 그 설비의 냉각 제어로직을 어떤 모델에서 만들고, 어떤 코드로 배포하며, 어느 신호에서 가상시운전할지까지 내려간 후속 구조입니다.</p>
+
+    <section class="prosCons">
+      <div><h3>장점</h3><ul>
+        <li>가상시험과 현장코드가 같은 제어모델을 사용해 수동 번역에서 생기는 수식·단위·순서 차이를 줄일 수 있습니다.</li>
+        <li>랙 열부하와 펌프·밸브 응답을 폐루프로 계산해 고장절체와 복구순서를 장비 설치 전에 반복 시험할 수 있습니다.</li>
+        <li>가상 PLC와 실제 제어기를 같은 입출력 목록으로 연결해 모델·소프트웨어·하드웨어 시험을 단계별로 비교할 수 있습니다.</li>
+        <li>ST 기능블록 형태로 생성하므로 Climatix Project Studio에서 주변 시퀀스와 설비별 인터록을 통합할 수 있습니다.</li>
+      </ul></div>
+      <hr>
+      <div><h3>한계</h3><ul>
+        <li>공개 자료는 354개 입출력의 전체 태그목록, 태스크 주기와 실제 제어기 CPU 사용률을 제시하지 않습니다.</li>
+        <li>물리모델의 펌프곡선, 배관저항, 열용량과 센서지연이 실제 설비와 다르면 가상시험 결과도 달라집니다.</li>
+        <li>자동 생성 블록 밖의 비상정지, 설비별 보호로직과 현장 운전규칙은 대상 프로젝트에서 별도로 통합해야 합니다.</li>
+        <li>OPC UA 공동시뮬레이션 지연과 시간동기 오차가 빠른 제어루프의 현장조건을 재현하는지 측정해야 합니다.</li>
+      </ul></div>
+    </section>
+
+    <h3>실제 적용 사례</h3>
+    <p>Siemens가 공개한 Practicon 사례에서 엔지니어는 반응기 냉각시스템의 Amesim 디지털 트윈을 만들고 S7-1500H 이중화 제어기와 연결해 공장인수시험 50개 시나리오를 모두 가상 검증했습니다. 현장 보호조건은 유량이 떨어진 뒤 300밀리초 안에 회복되지 않으면 반응기를 정지하는 것이었습니다. 세 대의 펌프 가운데 두 대만 운전하는 조건과 펌프 정비절체에서도 유량이 유지되는지 모델로 확인했습니다. 이 사례는 이번 Climatix 자동 코드생성 발표보다 앞선 자료이지만, 냉각계통 디지털 트윈을 실제 PLC 시험과 인수기준에 연결한 적용근거로 사용할 수 있습니다.</p>
+    <p><b>공개 내용:</b> AI 데이터센터 냉각모델의 랙 10대·354개 입출력, ST 코드생성, OPC UA 가상시운전과 반응기 냉각 50개 시험사례. <b>현장 확인:</b> 생성 블록 지원범위, 태스크 주기, 모델 오차, 통신지연과 실제 Climatix 자원사용량.</p>
+
+    <figure class="techVisual" aria-labelledby="visual-261211-flow-title">
+      <h4 id="visual-261211-flow-title">그림 2. 가상시운전 시험장비와 측정 위치</h4>
+      <p>부하 프로파일을 입력한 뒤 물리모델, 통신 게이트웨이와 실제 제어기에서 각각 응답을 기록해 같은 고장조건의 편차를 비교합니다.</p>
+      <div class="techVisualScroll">
+        <svg viewBox="0 0 1080 320" role="img" aria-labelledby="svg-261211-flow-title svg-261211-flow-desc">
+          <title id="svg-261211-flow-title">Climatix 가상시운전 측정 위치</title>
+          <desc id="svg-261211-flow-desc">랙 부하 발생기가 Amesim 냉각모델에 열부하를 넣고 Automation Connect와 OPC UA가 Climatix 제어기를 연결합니다. 온도·유량·압력, 통신지연, 태스크 주기와 절체시간을 측정합니다.</desc>
+          <defs><marker id="arr261211b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+          <g fill="#fff" stroke="#315f8d" stroke-width="2"><rect x="25" y="55" width="170" height="90" rx="14"/><rect x="235" y="55" width="210" height="90" rx="14"/><rect x="485" y="55" width="200" height="90" rx="14"/><rect x="725" y="55" width="170" height="90" rx="14"/><rect x="935" y="55" width="120" height="90" rx="14"/></g>
+          <g font-size="15" text-anchor="middle" font-weight="700"><text x="110" y="90">랙 부하 입력</text><text x="110" y="118">정상·급변·정지</text><text x="340" y="88">Amesim 물리모델</text><text x="340" y="116">10랙·2 CDU·354 I/O</text><text x="585" y="88">Automation Connect</text><text x="585" y="116">OPC UA 신호교환</text><text x="810" y="88">Climatix</text><text x="810" y="116">생성 ST 블록</text><text x="995" y="88">기록 PC</text><text x="995" y="116">시간대조</text></g>
+          <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261211b)"><line x1="195" y1="100" x2="230" y2="100"/><line x1="445" y1="100" x2="480" y2="100"/><line x1="685" y1="100" x2="720" y2="100"/><line x1="895" y1="100" x2="930" y2="100"/></g>
+          <g font-size="13" text-anchor="middle"><text x="340" y="190">① 온도·유량·압력·밸브위치</text><text x="585" y="220">② 평균·최대 통신지연·누락</text><text x="810" y="250">③ 태스크 주기·CPU·메모리·절체시간</text><text x="995" y="280">④ 가상·실제 편차</text></g>
+        </svg>
+      </div>
+      <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 시험 입력과 합격기준은 장비 열부하, 냉각수 사양과 보호조건을 기준으로 사전에 고정합니다.</figcaption>
+    </figure>
+
+    <h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+    <p>이 구조는 열·유체 응답과 PC 기반 제어로직을 함께 시험해야 하는 냉각수 순환, 진공, 가스공급, 온조와 유압설비에 적용할 수 있습니다. 설비용 PC에서 실제 제어주기를 바꾸기 전에 물리모델과 제어모델을 폐루프로 실행해 밸브고착, 펌프정지, 센서오프셋과 부하급변을 재현합니다. 대상 제어기가 자동 생성코드를 지원하지 않더라도 같은 디지털 트윈을 OPC UA나 별도 게이트웨이에 연결해 기존 제어기의 입출력·인터록·복구순서를 가상시운전하는 방식으로 활용할 수 있습니다.</p>
+
+    <h3>사전검증 순서</h3>
+    <ol>
+      <li>시험설비의 배관도, 펌프곡선, 밸브 유량계수, 열용량, 센서 범위와 실제 입출력 태그를 기준자료로 고정합니다.</li>
+      <li>Amesim 모델의 정상상태 온도·유량·압력을 실측값과 비교하고 운전점 10개에서 상대오차를 기록합니다.</li>
+      <li>Twin Activate에 기동, 정상, 부하급변, 펌프교대, 센서단선, 밸브고착과 비상정지 시퀀스를 작성합니다.</li>
+      <li>모델단계와 소프트웨어단계에서 같은 50개 시험을 실행해 설정값 도달시간, 최대온도, 최소유량과 복구시간을 비교합니다.</li>
+      <li>생성된 ST 블록의 지원되지 않는 명령, 변환경고, 코드량과 원본 모델 해시를 저장합니다.</li>
+      <li>Climatix 실제 하드웨어에서 10·50·100% 부하를 순차 입력하며 평균·최대 태스크 주기, CPU·메모리와 통신누락을 측정합니다.</li>
+      <li>OPC UA 지연을 10·50·100·250밀리초로 늘리고 패킷을 1·5·10% 누락시켜 안전상태 전환과 데이터 품질표시를 확인합니다.</li>
+      <li>가상·실제 결과의 온도, 유량, 압력, 밸브위치와 절체시간 편차가 합격범위 안인지 확인한 뒤 현장 시운전으로 전환합니다.</li>
+    </ol>
+
+    <h3>관련 업체와 국내 접촉 경로</h3>
+    <ul>
+      <li><a href="https://www.siemens.com/ko-kr/products/simcenter/systems-simulation/twin-activate/" target="_blank" rel="noopener noreferrer"><b>Siemens Digital Industries Software</b></a>는 Amesim, Twin Activate와 Automation Connect를 제공해 물리모델·제어모델·가상 PLC를 연결합니다. 국내 제품 페이지의 지원 및 견적 문의에서 코드생성 라이선스, 지원 블록과 실시간 시험구성을 요청할 수 있습니다.</li>
+      <li><a href="https://www.siemens.com/ko-kr/contact/smart-infrastructure-service-south-korea/" target="_blank" rel="noopener noreferrer"><b>한국지멘스 스마트 인프라</b></a>는 Climatix와 빌딩·냉난방공조 자동화 제품을 지원합니다. 공개 연락처 080-989-7119의 3번에서 Climatix 제어기, Project Studio와 국내 기술지원 범위를 문의할 수 있습니다.</li>
+    </ul>
+
+    <details class="termBox"><summary>용어 설명</summary><dl>
+      <dt>AI · Artificial Intelligence</dt><dd>데이터센터의 고밀도 연산장비와 이를 지원하는 지능형 시스템을 설명할 때 사용한 인공지능입니다.</dd>
+      <dt>PLC · Programmable Logic Controller</dt><dd>센서 신호를 읽고 밸브·펌프와 장비순서를 정해진 주기로 제어하는 산업용 제어기입니다.</dd>
+      <dt>HVAC · Heating, Ventilation and Air Conditioning</dt><dd>난방·환기·냉방과 공조설비를 통합해 부르는 용어입니다.</dd>
+      <dt>CDU · Coolant Distribution Unit</dt><dd>시설 냉각수와 랙 냉각수 사이에서 열을 교환하고 유량·압력을 조절하는 냉각분배장치입니다.</dd>
+      <dt>D2C · Direct-to-Chip</dt><dd>냉각수를 서버 칩의 콜드플레이트까지 직접 순환시키는 액체냉각 방식입니다.</dd>
+      <dt>PG25 · Propylene Glycol 25 Percent</dt><dd>프로필렌글리콜 25% 혼합 냉각수를 뜻하는 본 공개모델의 유체 조건입니다.</dd>
+      <dt>I/O · Input/Output</dt><dd>온도·유량·압력 센서 입력과 밸브위치·펌프속도 출력 신호입니다.</dd>
+      <dt>FMI · Functional Mock-up Interface</dt><dd>서로 다른 시뮬레이션 도구가 모델과 신호를 교환하는 표준 인터페이스입니다.</dd>
+      <dt>MiL · Model-in-the-Loop</dt><dd>설비모델과 제어모델을 모두 가상환경에서 연결해 시험하는 단계입니다.</dd>
+      <dt>SiL · Software-in-the-Loop</dt><dd>생성된 제어 소프트웨어를 가상설비에 연결해 실행하는 시험단계입니다.</dd>
+      <dt>HiL · Hardware-in-the-Loop</dt><dd>실제 제어기 하드웨어를 가상설비에 연결해 입출력과 실행주기를 시험하는 단계입니다.</dd>
+      <dt>OPC UA · Open Platform Communications Unified Architecture</dt><dd>제어기와 시뮬레이션 게이트웨이가 데이터와 상태를 교환하는 산업용 통신표준입니다.</dd>
+      <dt>ST · Structured Text</dt><dd>IEC 61131-3에서 정의한 텍스트형 PLC 프로그래밍 언어입니다.</dd>
+      <dt>CPU · Central Processing Unit</dt><dd>제어코드와 통신작업을 실행하는 제어기의 중앙처리장치입니다.</dd>
+      <dt>GPU · Graphics Processing Unit</dt><dd>AI 연산랙의 고밀도 계산을 담당해 큰 열부하를 만드는 그래픽처리장치입니다.</dd>
+      <dt>PUE · Power Usage Effectiveness</dt><dd>전체 데이터센터 전력을 IT 장비 전력으로 나눈 에너지효율 지표입니다.</dd>
+      <dt>IT · Information Technology</dt><dd>서버·저장장치·네트워크 등 정보처리 장비와 운영기술을 뜻합니다.</dd>
+      <dt>API · Application Programming Interface</dt><dd>Climatix와 외부 시스템이 정해진 형식으로 데이터와 기능을 연결하는 프로그램 접점입니다.</dd>
+      <dt>Amesim·Twin Activate·Automation Connect·Climatix</dt><dd>각각 Siemens의 물리 시스템 시뮬레이션, 제어모델 개발, 자동화 연결과 냉난방공조 제어 제품명입니다.</dd>
+      <dt>NVL72 GB200·Project Studio</dt><dd>각각 NVIDIA의 AI 연산랙 제품명과 Siemens의 Climatix 엔지니어링 도구 제품명입니다.</dd>
+    </dl></details>
+
+    <h3>공식 근거자료</h3>
+    <ol class="sources">
+      <li><a href="https://blogs.sw.siemens.com/simcenter/from-digital-twin-to-controller-bringing-ai-data-center-controls-into-operation/" target="_blank" rel="noopener noreferrer">Siemens, From digital twin to controller</a> · 2026-12-09 · 10개 랙, 354개 입출력, 자동 코드생성과 Climatix 가상시운전.</li>
+      <li><a href="https://blogs.sw.siemens.com/simcenter/ai-for-ai-factories-ai-powered-data-centers-with-system-digital-twins-and-intelligent-control/" target="_blank" rel="noopener noreferrer">Siemens, AI for AI factories</a> · 2026-11-24 · 물리 디지털 트윈과 강화학습 냉각제어의 결합.</li>
+      <li><a href="https://blogs.sw.siemens.com/simcenter/ai-data-center-liquid-cooling-simulation/" target="_blank" rel="noopener noreferrer">Siemens, AI data center liquid cooling simulation</a> · 2026-10-22 · 5.22MW 포드와 145kW 랙 36대 모델 조건.</li>
+      <li><a href="https://www.siemens.com/en-us/products/simcenter/simulation-test/system-simulation-platform/technologies/" target="_blank" rel="noopener noreferrer">Siemens, Simcenter technologies</a> · 2026-12-11 열람 · 모델·소프트웨어·하드웨어 시험과 Automation Connect.</li>
+      <li><a href="https://www.siemens.com/ko-kr/products/simcenter/systems-simulation/twin-activate/" target="_blank" rel="noopener noreferrer">Siemens, Simcenter Twin Activate</a> · 2026-12-11 열람 · 블록형 제어설계, 코드생성과 FMI 지원.</li>
+      <li><a href="https://www.siemens.com/en-us/products/hvac/climatix/" target="_blank" rel="noopener noreferrer">Siemens, Climatix HVAC control solution</a> · 2026-12-11 열람 · C400·C600 제어기와 개방형 연계.</li>
+      <li><a href="https://resources.sw.siemens.com/zh-CN/case-study-practicon/" target="_blank" rel="noopener noreferrer">Siemens, Practicon cooling system case study</a> · 2026-12-11 열람 · 50개 시험시나리오와 300밀리초 보호조건.</li>
+      <li><a href="https://www.siemens.com/ko-kr/contact/smart-infrastructure-service-south-korea/" target="_blank" rel="noopener noreferrer">한국지멘스, 스마트 인프라 고객지원</a> · 2026-12-11 열람 · Climatix와 냉난방공조 국내 문의 경로.</li>
+    </ol>
+    <p class="author">작성 · 김남인, 선행제어기술팀 미래기술파트</p>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261210">
   <summary><span class="staticDate">12.10</span><span class="staticTitle">선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조</span><span class="staticAxis">인공지능 제어</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">Designcenter 2612</span><span class="tag">MCP</span><span class="tag">LLM 선택</span><span class="tag">Teamcenter</span><span class="tag">접근통제</span></div><p>Siemens는 Designcenter 2612에서 내장 Copilot과 별도로, 사용자가 선택한 지원 LLM을 Designcenter API에 통제된 방식으로 연결하는 MCP 서버 구조를 공개했습니다. 일반 AI에 설계파일을 복사하는 방식과 달리 엔지니어링 도구가 허용한 기능과 Teamcenter 문맥을 호출하도록 경계를 정할 수 있습니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -8990,6 +9149,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261208","date":"2026-12-08","title":"TIA Portal 프로젝트를 읽고 Siemens SaaS가 작업을 조정하는 Eigen 엔지니어링 에이전트","axis":"인공지능 제어","category":"TIA 프로젝트 연결형 AI 엔지니어링","tags":["Eigen Engineering Agent","TIA Portal","SaaS","TIA Openness","보안 경계"],"summary":"Eigen Engineering Agent는 TIA Portal 프로젝트 문맥을 로컬 연결부로 읽고 Siemens가 제공하는 AI 서비스와 클라우드 인프라를 이용해 PLC·HMI·드라이브 엔지니어링 작업을 계획·실행합니다.","discovery":"TIA Portal V21.1이 하드웨어 구성까지 기계 판독형 소스로 만들고 별도 Eigen 앱이 로컬 TIA Openness, Siemens 인증·오케스트레이터와 문서 저장을 결합해 PLC·HMI·드라이브 작업을 실행하는 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 공식자료에서는 V21.1의 12월 공급과 AI 처리용 하드웨어 소스가 확인됐고, 보안검토에 필요한 Eigen의 로컬·클라우드 경계를 함께 특정할 수 있어 선정했습니다.","study":"TIA Portal V21.1, Eigen Engineering Agent, TIA Openness, Simatic Source Documents, SaaS, 로컬 대화기록, Siemens 오케스트레이터, 문서 업로드, 코드·구성 검증","companies":"한국지멘스는 TIA Portal과 산업자동화의 국내 상담을 제공하며 Eigen 판매, 데이터 처리지역, 계약상 보안조건과 지원범위를 연결합니다.","poc":"익명 시험 프로젝트의 질의 30건과 생성작업 40건에서 정답률·컴파일·잘못된 참조·목적지·송수신량·미승인 업로드·원본 해시를 측정합니다.","caution":"공개 내용: Siemens 제공 SaaS, 로컬 입력·출력·대화기록, 비학습·비공유 정책, 필수 클라우드 주소. 현장 확인: 기반 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 장애 시 원본보호.","source_use":"11월 24일 TIA Portal V21.1 발표와 11월 열람 V1.4.1 보안·라이선스·클라우드 문서를 최신 근거로 삼고 4월 출시발표의 고객사례를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"TIA 프로젝트 연결형 AI 에이전트","change":"범용 AI 복사 대신 TIA 문맥을 읽어 PLC·HMI·드라이브 작업을 수행합니다.","check":"차단망에서 외부통신·전송필드·로컬 저장·작업 정확도를 잽니다."}});
     reports.push({"id":"261209","date":"2026-12-09","title":"AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석","axis":"설비 지능화","category":"반도체 품질 데이터 통합","tags":["AOI·AXI 통합","NVIDIA Omniverse","VT-X","기판 휨","원인 분석"],"summary":"OMRON은 외관검사와 3D CT X선검사 데이터를 동일한 디지털 트윈에 정렬해 표면 이상, 내부 접합불량과 기판 휨의 관계를 분석하고 AI가 유사 불량 원인을 제시하는 검사구조를 공개했습니다.","discovery":"AOI 표면영상, AXI 3D CT, 기판 휨과 과거 불량지식을 NVIDIA Omniverse의 동일 좌표에 결합하고 Visual Sensing System이 원인 후보와 추가 검사방법을 제시하는 품질분석 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 OMRON 공식자료는 장비별 OK·NG 판정을 넘어 표면·내부·형상 데이터를 3D로 합치고 공정·재료·설계 개선으로 되돌리는 변화를 구체화했습니다.","study":"AOI, AXI, 3D CT, NVIDIA Omniverse, NVIDIA Metropolis, OpenUSD, VT-X750, 기판 휨, 좌표정합, Visual Sensing System, 불량 원인분석","companies":"한국오므론제어기기는 VT-X 검사장비의 국내 판매·기술지원과 솔루션 문의를, NVIDIA Korea는 Omniverse Enterprise와 산업용 AI 인프라 지원경로를 제공합니다.","poc":"기준기판 70개에서 AOI·AXI 위치오차, 휨 높이차, 정합실패, 데이터 오결합, 원인 상위 3개 적중률, 분석시간과 추가검사 횟수를 측정합니다.","caution":"공개 내용: AOI·AXI 3D 통합, 휨 재현, VSS 원인후보, 기존 약 1시간과 수분 단위 목표. 현장 확인: 양산 처리주기, 결함별 정확도, 데이터량, 서버사양과 공정조건 피드백 절차.","source_use":"11월 25일 OMRON 기술사례와 12월 1일 글로벌 소개를 최신 근거로 삼고 7월 공식발표, VT-X 제품사양과 NVIDIA 기술문서를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"3D 통합 불량 원인분석","change":"표면·내부 검사와 기판 휨을 한 3D 좌표에서 함께 분석합니다.","check":"기준기판으로 위치오차·오결합·원인 적중률·분석시간을 잽니다."}});
     reports.push({"id":"261210","date":"2026-12-10","title":"선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조","axis":"인공지능 제어","category":"설계도구 연결형 산업 AI","tags":["Designcenter 2612","MCP","LLM 선택","Teamcenter","접근통제"],"summary":"Siemens는 Designcenter 2612에서 내장 Copilot과 별도로, 사용자가 선택한 지원 LLM을 Designcenter API에 통제된 방식으로 연결하는 MCP 서버 구조를 공개했습니다.","discovery":"선택한 지원 LLM을 Designcenter MCP 서버의 허용 도구에 연결하고 Teamcenter가 제품구조·개정·문서를 추적 가능한 문맥으로 제공하는 설계 엔지니어링 구조","why":"12월 9일 공식발표는 모델 자체보다 선택한 LLM, 통제된 API와 관리된 설계문맥의 새 결합방식을 공개해 사내 설계정보의 외부 AI 연결경계를 구체화했습니다.","study":"Designcenter 2612, MCP, LLM, API 접근통제, Teamcenter, Copilot, Design Agent, Validation Agent, PLM, SaaS, 설계 개정이력","companies":"Siemens Digital Industries Software는 Designcenter와 Teamcenter를 제공하며 한국지멘스 문의창구에서 지원모델, 배포방식, 데이터 처리조건과 국내 기술지원을 연결합니다.","poc":"시험 프로젝트 요청 50건에서 목적지·송수신량·도구권한·정답률·실행시간·잘못된 형상변경·권한거부·개정이력을 측정합니다.","caution":"공개 내용: 지원 LLM의 MCP 연결, 통제된 API, Teamcenter 문맥과 에이전트 기능. 현장 확인: 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 수정권한.","source_use":"12월 9일 Designcenter 2612 공개와 12월 7일 Teamcenter 2612 자료를 최신 근거로 삼고 배포방식·개인정보·국내접촉 페이지를 보조근거로 구분","sourceCount":7,"weekly":{"topic":"설계도구 연결형 AI","change":"설계파일 복사 대신 허용된 API 도구만 AI가 호출합니다.","check":"모델·전송필드·도구권한·형상오류·개정이력을 잽니다."}});
+    reports.push({"id":"261211","date":"2026-12-11","title":"물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조","axis":"PC 제어","category":"디지털 트윈 기반 제어개발","tags":["Simcenter Amesim","Twin Activate","Climatix","자동 코드생성","가상시운전"],"summary":"Siemens는 AI 데이터센터의 열·유체 디지털 트윈과 제어모델을 폐루프로 검증한 뒤 동일 모델에서 ST 기능블록을 생성해 Climatix 제어기에 배포하는 흐름을 공개했습니다.","discovery":"10개 AI 연산랙과 354개 입출력의 물리 디지털 트윈에서 제어모델을 검증하고 같은 모델을 Climatix용 ST 기능블록으로 생성해 실제 제어기와 가상시운전하는 구조","why":"12월 9일 공식자료는 모델검토를 넘어 코드생성 형식, 대상 제어기, OPC UA 연결과 시험신호 수를 공개해 수동 PLC 재작성과 구분되는 제어개발 변화를 구체화했습니다.","study":"Simcenter Amesim, Twin Activate, Automation Connect, Climatix, FMI 3.0, OPC UA, ST 기능블록, 354개 입출력, MiL, SiL, HiL, 액체냉각","companies":"Siemens Digital Industries Software는 물리·제어모델과 자동화 연결도구를, 한국지멘스 스마트 인프라는 Climatix와 냉난방공조 자동화의 국내 상담·기술지원 경로를 제공합니다.","poc":"10·50·100% 열부하와 고장조건에서 온도·유량·압력, 통신지연, 태스크 주기, CPU·메모리, 절체시간과 가상·실제 편차를 측정합니다.","caution":"공개 내용: 랙 10대, 354개 입출력, ST 코드생성, OPC UA 가상시운전. 현장 확인: 지원 블록, 모델오차, 태스크 주기, 제어기 자원과 통신지연.","source_use":"12월 9일 Siemens 제어배포 흐름을 최신 근거로 삼고 11월 물리기반 AI, 10월 5.22MW 모델과 Practicon의 50개 현장시험을 구조·사례 보조근거로 구분","sourceCount":8,"weekly":{"topic":"디지털 트윈 제어코드 생성","change":"가상시험한 제어모델에서 현장용 기능블록을 바로 만듭니다.","check":"부하·고장별 모델편차와 제어주기·통신지연을 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -9351,7 +9511,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
