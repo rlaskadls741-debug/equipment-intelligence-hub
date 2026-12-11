@@ -151,7 +151,167 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261211" open>
+
+<details class="staticReport" id="static-261212" open>
+  <summary><span class="staticDate">12.12</span><span class="staticTitle">ABB 로봇과 청색 레이저 금속 적층을 한 셀에 묶어 현장에서 부품을 제작·보수하는 구조</span><span class="staticAxis">로봇·PC 제어</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">Meltio Robot Cell</span><span class="tag">ABB IRB 4600</span><span class="tag">Wire-LMD</span><span class="tag">현장 보수</span><span class="tag">로봇 적층제조</span></div><p>ABB Robotics가 12월 8일 공개한 셀은 산업용 로봇, 2축 포지셔너, 청색 레이저 금속 적층 헤드, 경로생성 소프트웨어와 레이저 차폐실을 하나의 설비로 표준화해 신규 부품 제작과 마모부 보수를 같은 장비에서 수행합니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">로봇 기반 금속 적층제조 · 2026-12-12</p>
+      <h2>ABB 로봇과 청색 레이저 금속 적층을 한 셀에 묶어 현장에서 부품을 제작·보수하는 구조</h2>
+      <p class="newsLead">ABB Robotics는 2026년 12월 8일 FORCE Automation, Meltio와 함께 미국 현장용 Meltio Robot Cell의 구성과 적용 목적을 공개했습니다. 셀은 ABB IRB 4600 6축 로봇, ABB 2축 포지셔너, Meltio Engine Blue 적층 헤드, Meltio Space 경로생성 소프트웨어와 레이저 차폐실을 한 장비로 묶습니다. 금속 와이어를 청색 레이저로 녹여 층별로 쌓으므로 신규 부품 제작, 마모면 복원과 기존 부품의 형상 추가를 같은 셀에서 처리합니다. 공급사는 많은 부품의 제작시간이 3일에서 최단 3시간으로 줄어든다고 밝혔습니다.</p>
+    </header>
+
+    <section class="newsSection">
+      <h3>오늘 전체 흐름과 선정 이유</h3>
+      <p>최근 24시간 안에 PC 제어, 인공지능 제어와 전기·제어 분야에서 구조가 바뀐 신규 공식 발표는 확인되지 않았습니다. 최근 일주일에는 설계 소프트웨어의 결과를 현장 장치가 직접 실행하는 흐름이 반복됐습니다. 12월 8일 ABB 자료는 그 흐름을 금속 부품 조달과 설비 보수까지 확장합니다. 이전의 로봇 적층 시스템은 로봇, 레이저 헤드, 경로 소프트웨어, 가스와 안전설비를 현장별로 통합하는 프로젝트 성격이 강했습니다. 이번 셀은 IRB 4600, 2축 포지셔너, Engine Blue, Meltio Space와 차폐실을 자립형 플랫폼에 고정하고 전원과 불활성가스 연결만 남긴 표준 장비로 제시됐습니다.</p>
+      <p><strong>확인된 사실:</strong> ABB의 12월 8일 자료는 장치 구성, 지원 금속군, 제작·보수 기능과 3일에서 최단 3시간으로 단축된 공급사 수치를 공개했습니다. Meltio의 9월 2일 원자료는 셀이 단일 전원과 단일 불활성가스 공급으로 가동되며, Ferrita가 스테인리스 배기관 네 개의 시간과 비용을 약 50% 줄였다고 설명합니다. <strong>공급사 주장:</strong> 3시간 제작과 사례별 절감률은 공개된 시험편 형상, 품질검사 조건과 후가공 시간을 모두 제시하지 않았습니다. <strong>작성자 해석:</strong> 이번 변화의 신기술성은 적층 원리 자체보다 로봇 제어, 위치변환, 용융풀 관찰, 안전 인터록과 공정 경로를 하나의 재현 가능한 설비 단위로 고정한 데 있습니다.</p>
+    </section>
+
+    <section class="newsSection">
+      <h3>주요 기술과 작동 과정</h3>
+      <ol>
+        <li><strong>형상과 공정 준비:</strong> 작업자는 신규 부품의 3차원 형상 또는 보수할 마모영역을 Meltio Space에 입력합니다. 소프트웨어는 적층 경로, 로봇 자세와 2축 포지셔너의 회전을 함께 계산합니다.</li>
+        <li><strong>와이어 공급과 용융:</strong> Engine Blue는 금속 와이어를 공급하고 450나노미터 직접 다이오드 레이저 9개가 만드는 최대 1,000와트 청색광으로 와이어와 모재 표면을 녹입니다. 청색광은 적외선보다 금속 흡수율이 높아 공급사가 공개한 호환 재료 범위를 넓힙니다.</li>
+        <li><strong>협조축 적층:</strong> IRB 4600이 적층 헤드를 이동하고 2축 포지셔너가 부품을 돌립니다. ABB 제어계와 Meltio Space가 경로를 동기화해 6축 로봇만으로 접근하기 어려운 면에도 비드를 이어 쌓습니다.</li>
+        <li><strong>공정 관찰과 안전:</strong> Engine Blue의 용융풀 카메라가 용융 상태를 관찰합니다. 레이저 차폐실, 집진·배기 설비, 불활성가스 공급과 문 인터록은 작업자를 레이저와 금속 분진으로부터 분리합니다.</li>
+        <li><strong>후공정과 판정:</strong> 적층이 끝난 부품은 형상에 따라 기계가공과 열처리를 거칩니다. 현장 적용 시 치수, 표면조도, 내부 결함, 경도와 인장 특성을 원소재·기존 보수품과 비교해 사용 여부를 결정합니다.</li>
+      </ol>
+
+      <figure class="techVisual" aria-labelledby="visual-261212-title">
+        <h4 id="visual-261212-title">그림 1. 현장별 통합 방식과 표준 로봇 적층 셀 비교</h4>
+        <p>왼쪽은 장치별 인터페이스와 안전설비를 현장에서 따로 통합하는 방식입니다. 오른쪽은 로봇, 포지셔너, 적층 헤드, 경로 소프트웨어와 차폐실을 자립형 셀에 고정하고 전원·불활성가스만 연결하는 구조입니다.</p>
+        <div class="techVisualScroll">
+          <svg viewBox="0 0 1080 500" role="img" aria-labelledby="svg-261212-title svg-261212-desc">
+            <title id="svg-261212-title">기존 현장별 통합과 Meltio Robot Cell의 구성 비교</title>
+            <desc id="svg-261212-desc">기존 방식은 로봇, 적층 헤드, 경로 소프트웨어와 안전설비를 개별 통합합니다. 새 셀은 ABB IRB 4600, 2축 포지셔너, Meltio Engine Blue, Meltio Space와 레이저 차폐실을 자립형 장비로 통합하고 전원과 불활성가스를 외부에서 연결합니다.</desc>
+            <defs><marker id="arr261212" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+            <rect x="20" y="25" width="500" height="440" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+            <rect x="560" y="25" width="500" height="440" rx="20" fill="#eef8f6" stroke="#168c80" stroke-width="2"/>
+            <text x="270" y="62" text-anchor="middle" font-size="21" font-weight="800">기존: 현장별 시스템 통합</text>
+            <text x="810" y="62" text-anchor="middle" font-size="21" font-weight="800">새 방식: 표준 자립형 로봇 셀</text>
+            <g fill="#fff" stroke="#c98542" stroke-width="2"><rect x="55" y="95" width="175" height="70" rx="12"/><rect x="310" y="95" width="175" height="70" rx="12"/><rect x="55" y="215" width="175" height="70" rx="12"/><rect x="310" y="215" width="175" height="70" rx="12"/></g>
+            <g font-size="16" text-anchor="middle"><text x="143" y="125">산업용 로봇</text><text x="143" y="148">제어기</text><text x="398" y="125">레이저 적층 헤드</text><text x="398" y="148">와이어 공급기</text><text x="143" y="245">경로 소프트웨어</text><text x="143" y="268">좌표 변환</text><text x="398" y="245">차폐실·가스·집진</text><text x="398" y="268">안전 인터록</text></g>
+            <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261212)"><line x1="230" y1="130" x2="305" y2="130"/><line x1="143" y1="165" x2="143" y2="210"/><line x1="398" y1="165" x2="398" y2="210"/></g>
+            <text x="270" y="340" text-anchor="middle" font-size="16" font-weight="700">장치 선정·좌표·안전 검증을 현장마다 수행</text>
+            <text x="270" y="380" text-anchor="middle" font-size="15">통합 공수와 책임 경계가 프로젝트마다 달라짐</text>
+            <rect x="600" y="90" width="420" height="265" rx="16" fill="#fff" stroke="#168c80" stroke-width="2"/>
+            <g fill="#eef8f6" stroke="#168c80" stroke-width="2"><rect x="630" y="120" width="165" height="72" rx="12"/><rect x="825" y="120" width="165" height="72" rx="12"/><rect x="630" y="225" width="165" height="72" rx="12"/><rect x="825" y="225" width="165" height="72" rx="12"/></g>
+            <g font-size="15" text-anchor="middle"><text x="713" y="150">ABB IRB 4600</text><text x="713" y="174">+ 2축 포지셔너</text><text x="908" y="150">Engine Blue</text><text x="908" y="174">1,000 W 청색 레이저</text><text x="713" y="255">Meltio Space</text><text x="713" y="279">로봇·협조축 경로</text><text x="908" y="255">레이저 차폐실</text><text x="908" y="279">감시·안전설비</text></g>
+            <text x="810" y="335" text-anchor="middle" font-size="14">자립형 플랫폼 안에서 장치·좌표·안전 경계 고정</text>
+            <text x="810" y="395" text-anchor="middle" font-size="16" font-weight="700">외부 연결: 전원 1계통 + 불활성가스 1계통</text>
+            <text x="810" y="428" text-anchor="middle" font-size="15">신규 제작 · 마모면 복원 · 형상 추가</text>
+          </svg>
+        </div>
+        <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 장치명과 연결조건은 ABB의 2026년 12월 8일 자료와 Meltio의 2026년 9월 2일 자료, 레이저 수치는 Meltio 제품 사양을 사용했습니다.</figcaption>
+      </figure>
+    </section>
+
+    <section class="newsSection">
+      <h3>기존 방식과 달라진 점</h3>
+      <p>기존 절삭가공은 소재 블록에서 금속을 제거하고, 수리용 육성용접은 숙련 작업자가 비드를 쌓은 뒤 가공합니다. 로봇 Wire-LMD는 와이어를 필요한 위치에 공급해 재료를 더합니다. 신규 부품은 형상 근접 상태로 적층한 뒤 정삭량을 줄일 수 있고, 보수품은 마모부만 복원할 수 있습니다. 이번 셀은 이 공정을 6축 로봇과 2축 포지셔너의 협조운동으로 실행해 수작업 용접의 속도·각도 편차를 프로그램 가능한 경로로 바꿉니다.</p>
+      <p>PC 제어의 역할도 바뀝니다. 상위 컴퓨터는 단순 작업지시 전송이 아니라 3차원 형상에서 경로를 생성하고, 로봇 자세와 포지셔너 각도를 계산하며, 적층 이력과 용융풀 영상을 부품 단위로 묶습니다. 현장 제어기는 레이저 출력, 와이어 공급, 로봇 속도, 가스와 안전신호를 시간축에 맞춰 실행합니다. 품질관리 시스템은 적층 후 치수·비파괴검사 결과를 제작 이력과 연결해야 합니다.</p>
+
+      <h4>장점</h4>
+      <ul>
+        <li>공급이 끊긴 부품을 현장 가까이에서 신규 제작하거나 마모부만 복원할 수 있어 조달 대기와 재고 의존도를 줄일 수 있습니다.</li>
+        <li>산업용 로봇과 포지셔너가 대형·곡면 부품의 자세를 바꾸므로 고정 챔버형 프린터보다 접근 가능한 작업영역을 넓힐 수 있습니다.</li>
+        <li>와이어 원료는 분말 취급 공정과 달리 비산 분말 관리 부담을 줄이며 재료 공급량을 연속 제어할 수 있습니다.</li>
+        <li>경로, 속도, 레이저 출력과 와이어 공급량을 작업파일로 남기므로 수작업 보수보다 반복조건을 기록하기 쉽습니다.</li>
+      </ul>
+      <hr>
+      <h4>한계</h4>
+      <ul>
+        <li>공급사가 제시한 3시간 수치는 부품 형상, 재료, 열처리, 정삭과 검사시간이 공개되지 않아 당사 대상품의 전체 납기 기준으로 바로 사용할 수 없습니다.</li>
+        <li>적층 중 열축적과 층간 온도 변화는 변형, 잔류응력과 기공에 영향을 줍니다. 로봇 위치정확도만으로 금속조직과 피로수명을 보장할 수 없습니다.</li>
+        <li>청색 레이저 차폐, 금속흄 배기, 불활성가스 질식위험과 화재 대응을 설비 안전평가에 포함해야 합니다.</li>
+        <li>적층 경로와 로봇 프로그램이 공급사 소프트웨어에 묶이면 재료·헤드·로봇 변경 때 데이터 이전과 재검증 비용이 발생합니다.</li>
+      </ul>
+    </section>
+
+    <section class="newsSection">
+      <h3>실제 적용 사례</h3>
+      <p>Meltio는 9월 2일 Ferrita가 Mercedes-Benz SLR McLaren용 스테인리스 배기관 네 개를 3차원 스캔, CAD 설계와 Wire-LMD로 제작해 전용 치구 없이 복잡한 대칭 형상을 만들고 시간과 비용을 약 50% 줄였다고 발표했습니다. Eurobearings는 이동식 갠트리의 대형 로봇에 Meltio Engine을 통합해 산업부품 제작·보수의 리드타임을 30~50% 줄였다고 밝혔습니다. Cavaletto Mario는 트리밍 금형과 펀치 보수를 수동 피복아크용접에서 로봇 적층으로 바꿔 기존 전극용접 대비 비용 67%, 금형 전체 재제작 대비 20%를 줄였다고 공개했습니다.</p>
+      <p>세 사례는 작업 대상이 서로 다릅니다. Ferrita는 신규 맞춤부품, Eurobearings는 대형 부품과 이동 작업영역, Cavaletto는 금형 보수입니다. 따라서 당사 후보 선정도 “3D 프린팅 도입”으로 묶지 않고 단종 예비품, 반복 마모부와 형상 추가 부품으로 나눠야 합니다. 각 후보는 원재료 인증, 적층 후 가공량, 검사비와 기존 조달 리드타임을 같은 범위로 비교해야 합니다.</p>
+    </section>
+
+    <section class="newsSection">
+      <h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+      <p>우선 대상은 도면과 재료성적서를 확보할 수 있고, 파손 시 생산정지 영향이 크며, 기존 조달기간이 긴 금속 부품입니다. 안전등급 부품과 압력경계 부품은 별도 인증경로가 필요하므로 첫 시험에서 제외합니다. PC 제어 측면에서는 Meltio Space가 생성한 작업번호를 로봇 프로그램, 와이어 로트, 레이저 출력, 로봇 속도, 가스 유량, 문 인터록과 용융풀 영상의 공통키로 사용합니다. 적층 종료 후 3차원 측정과 비파괴검사 결과를 같은 키에 붙이면 설비 이력과 품질판정을 한 부품 단위로 추적할 수 있습니다.</p>
+      <p>제어 성능 시험은 로봇 경로만 보지 않습니다. 직선·원호·경사면 시험편에서 로봇 TCP 속도, 포지셔너 각도, 레이저 출력과 와이어 공급 명령의 시각차를 기록합니다. 용융풀 영상의 프레임 시각과 제어 로그를 대조해 비드 폭 편차가 발생한 구간을 찾습니다. 안전시험은 문 개방, 가스압 저하, 집진 정지와 냉각수 이상을 각각 입력하고 레이저 차단시간, 로봇 정지시간과 재시작 조건을 측정합니다.</p>
+
+      <figure class="techVisual" aria-labelledby="visual-261212-flow-title">
+        <h4 id="visual-261212-flow-title">그림 2. 사전검증 신호 흐름과 측정 위치</h4>
+        <p>작업파일에서 적층·검사 결과까지 같은 작업번호를 유지합니다. ①~④ 위치에서 명령 시각, 실제 상태, 공정영상과 최종 품질을 함께 기록해야 제어 편차와 재료 결함을 구분할 수 있습니다.</p>
+        <div class="techVisualScroll">
+          <svg viewBox="0 0 1080 340" role="img" aria-labelledby="svg-261212-flow-title svg-261212-flow-desc">
+            <title id="svg-261212-flow-title">로봇 금속 적층 셀의 제어·품질 측정 위치</title>
+            <desc id="svg-261212-flow-desc">Meltio Space 작업파일이 ABB 로봇과 포지셔너, Engine Blue와 안전 제어로 전달됩니다. 공정 로그와 용융풀 영상을 수집하고, 적층 후 3차원 측정과 비파괴검사 결과를 비교합니다.</desc>
+            <defs><marker id="arr261212b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+            <g fill="#fff" stroke="#315f8d" stroke-width="2"><rect x="20" y="55" width="180" height="90" rx="14"/><rect x="240" y="55" width="190" height="90" rx="14"/><rect x="470" y="55" width="190" height="90" rx="14"/><rect x="700" y="55" width="160" height="90" rx="14"/><rect x="900" y="55" width="160" height="90" rx="14"/></g>
+            <g font-size="15" text-anchor="middle"><text x="110" y="88">Meltio Space</text><text x="110" y="116">경로·작업번호</text><text x="335" y="88">ABB 로봇</text><text x="335" y="116">6축 + 2축</text><text x="565" y="88">Engine Blue</text><text x="565" y="116">레이저·와이어·카메라</text><text x="780" y="88">공정 기록 PC</text><text x="780" y="116">신호·영상 정렬</text><text x="980" y="88">품질검사</text><text x="980" y="116">치수·결함·경도</text></g>
+            <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261212b)"><line x1="200" y1="100" x2="235" y2="100"/><line x1="430" y1="100" x2="465" y2="100"/><line x1="660" y1="100" x2="695" y2="100"/><line x1="860" y1="100" x2="895" y2="100"/></g>
+            <g font-size="13" text-anchor="middle"><text x="220" y="190">① 경로·자세·작업개정</text><text x="450" y="220">② TCP 속도·축각도·시각차</text><text x="680" y="250">③ 출력·공급량·용융풀 영상</text><text x="880" y="280">④ 치수·기공·경도·인장</text></g>
+            <path d="M565 145 V305 H335 V150" fill="none" stroke="#a86d16" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arr261212b)"/>
+            <text x="450" y="326" text-anchor="middle" font-size="13">안전 입력: 문·가스압·집진·냉각수 → 레이저 차단·로봇 정지시간</text>
+          </svg>
+        </div>
+        <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 합격값은 시험편 재료, 도면 공차와 안전위험성 평가를 기준으로 사내에서 정합니다.</figcaption>
+      </figure>
+
+      <h4>사전검증 순서</h4>
+      <ol>
+        <li><strong>대상 선별:</strong> 최근 2년의 조달지연과 고장기록에서 재료성적서·도면·원품을 확보한 비안전 부품 3종을 고릅니다. 기존 신품 조달과 보수 비용, 납기와 정지손실을 기준선으로 정합니다.</li>
+        <li><strong>재료 시험:</strong> 스테인리스강 또는 공구강 시험편을 동일 와이어 로트로 10개 제작합니다. 밀도, 기공률, 경도, 인장강도와 층간 방향 편차를 원소재 규격과 비교합니다.</li>
+        <li><strong>경로·열 시험:</strong> 직선, 원호, 경사면과 재시작 구간을 포함한 시험편에서 비드 폭·높이, 층간온도, 변형과 적층속도를 측정합니다. 로봇 속도와 포지셔너 각도를 바꿔 공정창을 정합니다.</li>
+        <li><strong>제어 동기 시험:</strong> 레이저 출력, 와이어 공급, TCP 속도, 포지셔너 각도와 용융풀 영상에 같은 시각을 부여합니다. 명령과 실제값의 평균·최대 지연, 누락 프레임과 경로 이탈을 기록합니다.</li>
+        <li><strong>안전 시험:</strong> 문 개방, 가스압 저하, 집진 정지와 냉각수 이상을 개별 입력합니다. 레이저 차단과 로봇 정지 시간을 측정하고 각 고장 뒤 수동 확인 없이는 자동 재시작하지 않는지 확인합니다.</li>
+        <li><strong>후공정 포함 비교:</strong> 적층, 열처리, 기계가공, 3차원 측정과 비파괴검사를 마친 총시간과 총비용을 신품 조달·기존 용접보수와 비교합니다. 품질 합격품만 납기 단축 계산에 포함합니다.</li>
+      </ol>
+    </section>
+
+    <section class="newsSection">
+      <h3>관련 업체와 국내 접촉 경로</h3>
+      <p><a href="https://www.abb.com/global/en/areas/robotics" target="_blank" rel="noopener noreferrer"><strong>ABB Robotics</strong></a>는 IRB 4600 산업용 로봇, 2축 포지셔너와 로봇 제어계를 제공합니다. 한국 문의는 공식 로보틱스 연락 페이지의 South Korea 창구인 kr-robotics.contact.center@abb.com과 무료전화 0079-814-800-0410을 이용할 수 있습니다.</p>
+      <p><a href="https://meltio3d.com/" target="_blank" rel="noopener noreferrer"><strong>Meltio</strong></a>는 Engine Blue, Meltio Space, 와이어 금속 적층 공정과 Robot Cell을 제공합니다. 국내 적용 시 공식 문의 양식에서 한국 내 판매·기술 파트너, 재료별 공정조건과 교육 범위를 먼저 확인하는 편이 적절합니다.</p>
+      <p><a href="https://www.forceautomationusa.com/" target="_blank" rel="noopener noreferrer"><strong>FORCE Automation</strong></a>은 미국형 셀을 조립하고 ABB 로봇과 Meltio 장치를 통합합니다. 국내 프로젝트의 직접 지원범위보다 셀 표준구성, 인수시험 항목과 설치조건을 확인하는 기술자료 창구로 활용할 수 있습니다.</p>
+    </section>
+
+    <details class="termBox">
+      <summary>용어 설명</summary>
+      <dl>
+        <dt>Wire-LMD · Wire Laser Metal Deposition</dt><dd>금속 와이어를 레이저로 녹여 모재나 이전 층 위에 쌓는 와이어 레이저 금속 적층 방식입니다.</dd>
+        <dt>DED · Directed Energy Deposition</dt><dd>집중 열원으로 공급 재료를 녹이며 원하는 위치에 적층하는 지향성 에너지 적층 공정입니다.</dd>
+        <dt>CAD · Computer-Aided Design</dt><dd>부품의 형상과 치수를 컴퓨터에서 작성·수정하는 설계 방식입니다.</dd>
+        <dt>TCP · Tool Center Point</dt><dd>로봇이 위치와 자세를 제어하는 공구 기준점입니다. 이 셀에서는 적층 헤드의 작업점을 뜻합니다.</dd>
+        <dt>PC · Personal Computer</dt><dd>경로 생성, 공정데이터 수집, 영상 정렬과 품질이력 연결에 사용하는 현장 컴퓨터입니다.</dd>
+        <dt>CNC · Computer Numerical Control</dt><dd>수치 명령으로 공작기계의 축과 가공을 제어하는 방식입니다. 적층 뒤 정삭가공에 사용될 수 있습니다.</dd>
+        <dt>3D · Three-Dimensional</dt><dd>가로·세로·높이의 세 축으로 표현한 형상 또는 측정데이터입니다.</dd>
+        <dt>IRB 4600</dt><dd>ABB의 6축 산업용 로봇 제품명입니다. 공식 포트폴리오의 가반하중은 20~60킬로그램, 도달거리는 2.05~2.55미터입니다.</dd>
+        <dt>Engine Blue</dt><dd>Meltio의 와이어 공급·청색 레이저·용융풀 카메라를 결합한 적층 헤드 제품명입니다.</dd>
+        <dt>Meltio Space</dt><dd>로봇과 포지셔너의 금속 적층 경로를 생성하는 Meltio 소프트웨어 제품명입니다.</dd>
+      </dl>
+    </details>
+
+    <section class="newsSection sourcesSection">
+      <h3>공식 근거자료</h3>
+      <ol>
+        <li><a href="https://www.abb.com/global/en/news/141010/cstmr-abb-robotics-and-meltio-help-u-s-manufacturers-take-parts-supply-into-their-own-hands" target="_blank" rel="noopener noreferrer">ABB Robotics, FORCE Automation &amp; Meltio help U.S. manufacturers take part supply into their own hands</a> · ABB · 2026-12-08</li>
+        <li><a href="https://meltio3d.com/meltio-releases-a-us-assembled-meltio-robot-cell-to-strengthen-support-for-industrial-customers-in-the-americas/" target="_blank" rel="noopener noreferrer">Meltio releases a US-Assembled Meltio Robot Cell</a> · Meltio · 2026-09-02</li>
+        <li><a href="https://meltio3d.com/metal-3d-printers/meltio-robot-cell-assembled-in-the-usa/" target="_blank" rel="noopener noreferrer">Meltio Robot Cell — Assembled in the USA</a> · Meltio · 2026</li>
+        <li><a href="https://meltio3d.com/metal-3d-printers/meltio-robot-cell/" target="_blank" rel="noopener noreferrer">Meltio Robot Cell technical specifications</a> · Meltio · 확인 2026-12-12</li>
+        <li><a href="https://meltio3d.com/wp-content/uploads/2025/03/Meltio_Robot-_Cell_Datasheet_Blue.pdf" target="_blank" rel="noopener noreferrer">Meltio Robot Cell Datasheet Blue</a> · Meltio · 2025</li>
+        <li><a href="https://meltio3d.com/wp-content/uploads/2025/03/Meltio-Engine-Blue-Robot-Requirements.pdf" target="_blank" rel="noopener noreferrer">Meltio Engine Blue Robot Requirements</a> · Meltio · 2025</li>
+        <li><a href="https://new.abb.com/products/robotics/nl/onze-robots/articulated-robots/irb-4600" target="_blank" rel="noopener noreferrer">IRB 4600 articulated robot</a> · ABB · 확인 2026-12-12</li>
+        <li><a href="https://www.abb.com/global/en/areas/robotics/contact-us" target="_blank" rel="noopener noreferrer">ABB Robotics contact us — South Korea</a> · ABB · 확인 2026-12-12</li>
+      </ol>
+    </section>
+
+    <footer class="newsFooter"><p>작성자 김남인 · 선행제어기술팀 미래기술파트</p></footer>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261211">
   <summary><span class="staticDate">12.11</span><span class="staticTitle">물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조</span><span class="staticAxis">PC 제어</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">Simcenter Amesim</span><span class="tag">Twin Activate</span><span class="tag">Climatix</span><span class="tag">자동 코드생성</span><span class="tag">가상시운전</span></div><p>Siemens는 AI 데이터센터의 열·유체 디지털 트윈과 제어모델을 폐루프로 검증한 뒤 동일 모델에서 Structured Text 기능블록을 생성해 Climatix 제어기에 배포하는 엔지니어링 흐름을 공개했습니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -9150,6 +9310,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261209","date":"2026-12-09","title":"AOI·AXI 검사결과를 3D 디지털 트윈에 겹쳐 불량 원인을 찾는 반도체 품질 분석","axis":"설비 지능화","category":"반도체 품질 데이터 통합","tags":["AOI·AXI 통합","NVIDIA Omniverse","VT-X","기판 휨","원인 분석"],"summary":"OMRON은 외관검사와 3D CT X선검사 데이터를 동일한 디지털 트윈에 정렬해 표면 이상, 내부 접합불량과 기판 휨의 관계를 분석하고 AI가 유사 불량 원인을 제시하는 검사구조를 공개했습니다.","discovery":"AOI 표면영상, AXI 3D CT, 기판 휨과 과거 불량지식을 NVIDIA Omniverse의 동일 좌표에 결합하고 Visual Sensing System이 원인 후보와 추가 검사방법을 제시하는 품질분석 구조","why":"최근 24시간에는 새로운 설비 제어구조 발표가 없었습니다. 최근 일주일 OMRON 공식자료는 장비별 OK·NG 판정을 넘어 표면·내부·형상 데이터를 3D로 합치고 공정·재료·설계 개선으로 되돌리는 변화를 구체화했습니다.","study":"AOI, AXI, 3D CT, NVIDIA Omniverse, NVIDIA Metropolis, OpenUSD, VT-X750, 기판 휨, 좌표정합, Visual Sensing System, 불량 원인분석","companies":"한국오므론제어기기는 VT-X 검사장비의 국내 판매·기술지원과 솔루션 문의를, NVIDIA Korea는 Omniverse Enterprise와 산업용 AI 인프라 지원경로를 제공합니다.","poc":"기준기판 70개에서 AOI·AXI 위치오차, 휨 높이차, 정합실패, 데이터 오결합, 원인 상위 3개 적중률, 분석시간과 추가검사 횟수를 측정합니다.","caution":"공개 내용: AOI·AXI 3D 통합, 휨 재현, VSS 원인후보, 기존 약 1시간과 수분 단위 목표. 현장 확인: 양산 처리주기, 결함별 정확도, 데이터량, 서버사양과 공정조건 피드백 절차.","source_use":"11월 25일 OMRON 기술사례와 12월 1일 글로벌 소개를 최신 근거로 삼고 7월 공식발표, VT-X 제품사양과 NVIDIA 기술문서를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"3D 통합 불량 원인분석","change":"표면·내부 검사와 기판 휨을 한 3D 좌표에서 함께 분석합니다.","check":"기준기판으로 위치오차·오결합·원인 적중률·분석시간을 잽니다."}});
     reports.push({"id":"261210","date":"2026-12-10","title":"선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조","axis":"인공지능 제어","category":"설계도구 연결형 산업 AI","tags":["Designcenter 2612","MCP","LLM 선택","Teamcenter","접근통제"],"summary":"Siemens는 Designcenter 2612에서 내장 Copilot과 별도로, 사용자가 선택한 지원 LLM을 Designcenter API에 통제된 방식으로 연결하는 MCP 서버 구조를 공개했습니다.","discovery":"선택한 지원 LLM을 Designcenter MCP 서버의 허용 도구에 연결하고 Teamcenter가 제품구조·개정·문서를 추적 가능한 문맥으로 제공하는 설계 엔지니어링 구조","why":"12월 9일 공식발표는 모델 자체보다 선택한 LLM, 통제된 API와 관리된 설계문맥의 새 결합방식을 공개해 사내 설계정보의 외부 AI 연결경계를 구체화했습니다.","study":"Designcenter 2612, MCP, LLM, API 접근통제, Teamcenter, Copilot, Design Agent, Validation Agent, PLM, SaaS, 설계 개정이력","companies":"Siemens Digital Industries Software는 Designcenter와 Teamcenter를 제공하며 한국지멘스 문의창구에서 지원모델, 배포방식, 데이터 처리조건과 국내 기술지원을 연결합니다.","poc":"시험 프로젝트 요청 50건에서 목적지·송수신량·도구권한·정답률·실행시간·잘못된 형상변경·권한거부·개정이력을 측정합니다.","caution":"공개 내용: 지원 LLM의 MCP 연결, 통제된 API, Teamcenter 문맥과 에이전트 기능. 현장 확인: 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 수정권한.","source_use":"12월 9일 Designcenter 2612 공개와 12월 7일 Teamcenter 2612 자료를 최신 근거로 삼고 배포방식·개인정보·국내접촉 페이지를 보조근거로 구분","sourceCount":7,"weekly":{"topic":"설계도구 연결형 AI","change":"설계파일 복사 대신 허용된 API 도구만 AI가 호출합니다.","check":"모델·전송필드·도구권한·형상오류·개정이력을 잽니다."}});
     reports.push({"id":"261211","date":"2026-12-11","title":"물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조","axis":"PC 제어","category":"디지털 트윈 기반 제어개발","tags":["Simcenter Amesim","Twin Activate","Climatix","자동 코드생성","가상시운전"],"summary":"Siemens는 AI 데이터센터의 열·유체 디지털 트윈과 제어모델을 폐루프로 검증한 뒤 동일 모델에서 ST 기능블록을 생성해 Climatix 제어기에 배포하는 흐름을 공개했습니다.","discovery":"10개 AI 연산랙과 354개 입출력의 물리 디지털 트윈에서 제어모델을 검증하고 같은 모델을 Climatix용 ST 기능블록으로 생성해 실제 제어기와 가상시운전하는 구조","why":"12월 9일 공식자료는 모델검토를 넘어 코드생성 형식, 대상 제어기, OPC UA 연결과 시험신호 수를 공개해 수동 PLC 재작성과 구분되는 제어개발 변화를 구체화했습니다.","study":"Simcenter Amesim, Twin Activate, Automation Connect, Climatix, FMI 3.0, OPC UA, ST 기능블록, 354개 입출력, MiL, SiL, HiL, 액체냉각","companies":"Siemens Digital Industries Software는 물리·제어모델과 자동화 연결도구를, 한국지멘스 스마트 인프라는 Climatix와 냉난방공조 자동화의 국내 상담·기술지원 경로를 제공합니다.","poc":"10·50·100% 열부하와 고장조건에서 온도·유량·압력, 통신지연, 태스크 주기, CPU·메모리, 절체시간과 가상·실제 편차를 측정합니다.","caution":"공개 내용: 랙 10대, 354개 입출력, ST 코드생성, OPC UA 가상시운전. 현장 확인: 지원 블록, 모델오차, 태스크 주기, 제어기 자원과 통신지연.","source_use":"12월 9일 Siemens 제어배포 흐름을 최신 근거로 삼고 11월 물리기반 AI, 10월 5.22MW 모델과 Practicon의 50개 현장시험을 구조·사례 보조근거로 구분","sourceCount":8,"weekly":{"topic":"디지털 트윈 제어코드 생성","change":"가상시험한 제어모델에서 현장용 기능블록을 바로 만듭니다.","check":"부하·고장별 모델편차와 제어주기·통신지연을 잽니다."}});
+        reports.push({"id":"261212","date":"2026-12-12","title":"ABB 로봇과 청색 레이저 금속 적층을 한 셀에 묶어 현장에서 부품을 제작·보수하는 구조","axis":"로봇·PC 제어","category":"로봇 기반 금속 적층제조","tags":["Meltio Robot Cell","ABB IRB 4600","Wire-LMD","현장 보수","로봇 적층제조"],"summary":"ABB Robotics와 Meltio는 산업용 로봇, 2축 포지셔너, 청색 레이저 적층 헤드, 경로 소프트웨어와 차폐실을 한 셀에 묶어 신규 부품 제작과 마모부 보수를 수행합니다.","discovery":"ABB IRB 4600, 2축 포지셔너, 1,000W 청색 레이저 적층 헤드, 경로 소프트웨어와 레이저 차폐실을 자립형 셀로 표준화해 신규 제작·보수·형상 추가를 한 장비에서 실행하는 구조","why":"12월 8일 ABB 공식자료는 로봇 적층의 개별 통합을 넘어 장치명, 제어 소프트웨어, 안전경계와 3일에서 최단 3시간으로 단축한 현장형 셀 구성을 공개했습니다.","study":"Wire-LMD, DED, ABB IRB 4600, 2축 포지셔너, Meltio Engine Blue, Meltio Space, 청색 레이저, 용융풀 관찰, 비파괴검사, 안전 인터록","companies":"ABB Robotics는 로봇·포지셔너와 제어계를, Meltio는 적층 헤드·경로 소프트웨어와 셀을, FORCE Automation은 미국형 턴키 셀 통합을 제공합니다.","poc":"직선·원호·경사면 시험편에서 비드 치수·기공·경도·인장, 명령과 실제 신호 지연, 용융풀 영상, 안전정지시간과 후공정 포함 총납기를 측정합니다.","caution":"공개 내용: 장치 구성, 지원 금속군, 신규 제작·보수 기능과 공급사 시간수치. 현장 확인: 부품별 총납기, 후가공, 재료품질, 제어동기와 안전정지시간.","source_use":"12월 8일 ABB 고객사례를 최신 근거로 삼고 9월 2일 Meltio 발표, 제품 사양, 적용사례와 한국 접촉경로를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"현장형 로봇 금속 적층","change":"개별 통합 대신 제작·보수 장치를 한 셀로 표준화합니다.","check":"비드 품질·신호지연·안전정지·총납기를 함께 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -9511,7 +9672,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
