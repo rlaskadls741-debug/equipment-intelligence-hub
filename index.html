@@ -152,7 +152,173 @@
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
 
-<details class="staticReport" id="static-261212" open>
+<details class="staticReport" id="static-261213" open>
+  <summary><span class="staticDate">12.13</span><span class="staticTitle">PSS E 전력망 모델에 PSCAD 마이크로초 해석을 더하는 전기 디지털 트윈 구조</span><span class="staticAxis">전기·제어</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">PSCAD</span><span class="tag">Gridscale X PSS E</span><span class="tag">EMT 해석</span><span class="tag">전력 디지털 트윈</span><span class="tag">인버터 계통연계</span></div><p>Siemens는 대규모 전력망의 안정도를 계산하는 Gridscale X PSS E에 PSCAD의 마이크로초급 전자기 과도해석을 더해, 인버터·변압기·보호장치의 빠른 현상과 전체 계통 영향을 한 전기 디지털 트윈에서 다루는 계획을 발표했습니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">다중시간축 전력 시뮬레이션 · 2026-12-13</p>
+      <h2>PSS E 전력망 모델에 PSCAD 마이크로초 해석을 더하는 전기 디지털 트윈 구조</h2>
+      <p class="newsLead">Siemens와 Manitoba Hydro International은 2026년 12월 9일 PSCAD 운영조직과 인력을 Siemens가 인수하는 계약을 발표했습니다. 거래가 2027년 상반기에 완료되면 Siemens는 대규모 송전망의 조류·고장·안정도를 계산하는 Gridscale X PSS E와, 인버터 스위칭·변압기 투입·차단기 동작을 마이크로초 단위로 계산하는 PSCAD를 같은 전력망 소프트웨어 포트폴리오에서 발전시킬 계획입니다. PSS E의 최대 20만 버스 계통모델과 PSCAD의 상세 전자기 과도모델을 연결하면 공장 수전계통, 대용량 전력변환설비와 데이터센터 부하가 계통에 미치는 빠른 전압·전류 변화를 전체 전력망 조건과 함께 시험할 수 있습니다.</p>
+    </header>
+
+    <section class="newsSection">
+      <h3>오늘 전체 흐름과 선정 이유</h3>
+      <p>최근 24시간 안에 설비 제어 구조가 바뀐 새 공식 발표는 확인되지 않았습니다. 최근 일주일 공식자료에서는 설계·운영 모델을 한 데이터 구조로 묶고, 기존 모델보다 짧은 시간축의 현상을 추가하는 발표가 반복됐습니다. 12월 9일 Siemens 발표는 전력망 계획모델에 마이크로초급 전자기 과도해석을 더한다는 구체적인 변화가 있어 오늘 주제로 선정했습니다. 이 결합은 일반적인 소프트웨어 인수보다 실제 설비 검증 방식에 영향을 줍니다. 전력전자 변환기가 많은 공장에서는 수초 범위의 주파수·전압 안정도와 수마이크로초~밀리초 범위의 스위칭·과전압을 서로 다른 모델로 계산해 왔기 때문입니다.</p>
+      <p><strong>확인된 사실:</strong> Siemens는 PSCAD가 변압기 같은 개별 구성요소와 빠른 전자기 현상을 마이크로초 해상도로 계산한다고 발표했습니다. PSS E 공식 사양은 최대 20만 버스 모델, 2,000개 이상의 공개 API, 조류·단락·동특성 해석을 지원합니다. 기존 E-Tran은 PSS E 계통모델을 PSCAD 모델로 변환하고, E-Tran Plus는 두 시뮬레이터가 각 시간단계에서 경계값을 주고받게 합니다. <strong>공급사 계획:</strong> 거래 완료 뒤 PSCAD를 Siemens 포트폴리오에 통합하고 개발을 확대하는 일정은 2027년 상반기 거래종결을 전제로 합니다. <strong>작성자 해석:</strong> 현장에 유용한 변화는 제품명이 한 회사로 합쳐지는 것이 아니라, 대규모 계통의 등가모델과 상세 인버터 모델 사이의 경계조건·버전·시험결과를 한 개발 흐름에서 관리할 가능성이 커진다는 점입니다.</p>
+    </section>
+
+    <section class="newsSection">
+      <h3>주요 기술과 작동 과정</h3>
+      <ol>
+        <li><strong>대규모 계통모델 작성:</strong> 전력 엔지니어는 PSS E에서 발전기, 송전선, 변압기, 부하와 보호조건을 버스 단위로 구성합니다. 조류계산으로 정상 운전점을 정하고 단락·상정고장과 과도안정도 조건을 고릅니다.</li>
+        <li><strong>상세구간 분리:</strong> 인버터, 정류기, 무효전력보상장치, 변압기 투입구간 또는 보호장치처럼 빠른 파형을 확인할 부분을 PSCAD 상세모델로 지정합니다. 나머지 전력망은 PSS E가 동적 등가망으로 계산합니다.</li>
+        <li><strong>모델 변환과 경계 연결:</strong> E-Tran이 PSS E 네트워크를 PSCAD용 고정밀 과도모델로 바꾸거나, E-Tran Plus가 두 프로그램을 동시에 실행해 경계점의 전압·전류·유효전력·무효전력을 시간단계마다 교환합니다.</li>
+        <li><strong>마이크로초급 계산:</strong> PSCAD의 EMTDC 엔진은 선로·변압기·스위치·전력전자 소자의 미분방정식을 시간영역에서 풀어 스위칭과 고주파 과도현상을 계산합니다. Siemens 발표는 PSCAD가 전기 디지털 트윈에 마이크로초 수준의 정밀도를 추가한다고 설명합니다.</li>
+        <li><strong>결과 정합성 판정:</strong> 엔지니어는 경계점의 전압·전류, 주파수, 위상, 유효·무효전력과 에너지 보존오차를 비교합니다. 상세모델에서 발견한 과전압·제어상호작용이 전체 계통의 보호·안정도 조건을 바꾸는지 확인합니다.</li>
+      </ol>
+
+      <figure class="techVisual" aria-labelledby="visual-261213-title">
+        <h4 id="visual-261213-title">그림 1. 분리 해석과 다중시간축 전기 디지털 트윈 비교</h4>
+        <p>왼쪽은 대규모 안정도 모델과 상세 전자기 과도모델을 별도로 작성해 결과를 수동 비교하는 방식입니다. 오른쪽은 PSS E가 전체 계통을 계산하고 PSCAD가 선택 설비를 마이크로초 단위로 계산하며 경계값을 시간단계마다 교환합니다.</p>
+        <div class="techVisualScroll">
+          <svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261213-title svg-261213-desc">
+            <title id="svg-261213-title">기존 분리 해석과 PSS E-PSCAD 연계 해석 비교</title>
+            <desc id="svg-261213-desc">기존 방식은 PSS E 대규모 계통모델과 PSCAD 상세설비 모델을 따로 실행한 뒤 파일과 결과를 수동 대조합니다. 연계 방식은 PSS E의 최대 20만 버스 계통과 PSCAD의 마이크로초급 인버터·변압기 모델이 E-Tran Plus를 통해 각 시간단계에서 경계값을 교환합니다.</desc>
+            <defs><marker id="arr261213" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+            <rect x="20" y="25" width="500" height="460" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+            <rect x="560" y="25" width="500" height="460" rx="20" fill="#eef8f6" stroke="#168c80" stroke-width="2"/>
+            <text x="270" y="62" text-anchor="middle" font-size="21" font-weight="800">기존: 모델·결과 분리</text>
+            <text x="810" y="62" text-anchor="middle" font-size="21" font-weight="800">연계: 다중시간축 동시 해석</text>
+            <g fill="#fff" stroke="#c98542" stroke-width="2"><rect x="55" y="105" width="180" height="110" rx="14"/><rect x="305" y="105" width="180" height="110" rx="14"/></g>
+            <g font-size="16" text-anchor="middle"><text x="145" y="140">PSS E</text><text x="145" y="168">대규모 계통 안정도</text><text x="145" y="194">수십 ms~초 범위</text><text x="395" y="140">PSCAD</text><text x="395" y="168">상세 전자기 과도</text><text x="395" y="194">마이크로초 범위</text></g>
+            <line x1="235" y1="160" x2="300" y2="160" stroke="#c98542" stroke-width="3" stroke-dasharray="7 6"/>
+            <text x="270" y="255" text-anchor="middle" font-size="15" font-weight="700">모델 변환·경계조건·결과를 수동 대조</text>
+            <rect x="90" y="300" width="360" height="92" rx="14" fill="#fff" stroke="#c98542" stroke-width="2"/>
+            <text x="270" y="336" text-anchor="middle" font-size="15">버전·초기값·고장시각 불일치 가능</text><text x="270" y="368" text-anchor="middle" font-size="15">전체망과 상세설비 원인분리가 늦음</text>
+            <rect x="595" y="105" width="175" height="125" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/>
+            <rect x="850" y="105" width="175" height="125" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/>
+            <rect x="735" y="285" width="150" height="82" rx="14" fill="#fff" stroke="#315f8d" stroke-width="2"/>
+            <g font-size="15" text-anchor="middle"><text x="683" y="138">PSS E</text><text x="683" y="165">최대 20만 버스</text><text x="683" y="191">조류·고장·안정도</text><text x="938" y="138">PSCAD</text><text x="938" y="165">인버터·변압기</text><text x="938" y="191">스위칭·과전압</text><text x="810" y="318">E-Tran Plus</text><text x="810" y="344">경계값 교환</text></g>
+            <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261213)"><path d="M683 230 V272 H785"/><path d="M938 230 V272 H835"/></g>
+            <path d="M780 380 H685 V235" fill="none" stroke="#168c80" stroke-width="3" marker-end="url(#arr261213)"/>
+            <path d="M840 380 H935 V235" fill="none" stroke="#168c80" stroke-width="3" marker-end="url(#arr261213)"/>
+            <text x="810" y="420" text-anchor="middle" font-size="15" font-weight="700">전압·전류·P·Q를 각 시간단계에서 교환</text>
+            <text x="810" y="453" text-anchor="middle" font-size="14">공통 고장시각·초기조건·모델개정 관리</text>
+          </svg>
+        </div>
+        <figcaption>직접 제작한 설명도 · 실제 계통도 아님. 최대 20만 버스와 2,000개 이상 API는 Siemens PSS E 사양, 마이크로초 정밀도는 Siemens의 2026년 12월 9일 발표, 시간단계 경계교환은 E-Tran Plus 설명을 사용했습니다.</figcaption>
+      </figure>
+    </section>
+
+    <section class="newsSection">
+      <h3>기존 방식과 달라진 점</h3>
+      <p>기존 전력계통 해석은 목적별로 도구와 모델을 나눴습니다. PSS E의 RMS 기반 동특성 해석은 대규모 계통의 주파수·전압 회복과 발전기 동요를 효율적으로 계산합니다. PSCAD의 EMT 해석은 스위칭, 변압기 여자돌입, 고조파, 보호동작과 인버터 제어상호작용을 짧은 시간간격으로 계산합니다. 같은 사고를 분석해도 초기조건, 계통 등가값과 제어파라미터를 각각 맞춰야 했습니다.</p>
+      <p>연계 구조에서는 전체 계통이 상세모델에 제공하는 전압·주파수 조건과 상세설비가 계통으로 내보내는 전류·전력을 실행 중에 교환합니다. 전체 20만 버스를 마이크로초 간격으로 모두 계산하지 않고, 빠른 현상이 필요한 설비만 PSCAD에 남겨 연산량을 줄입니다. Siemens의 이번 계약은 이미 존재하는 변환·공동시뮬레이션 기능을 한 포트폴리오에서 장기 개발하겠다는 변화입니다. 거래 완료 전에는 라이선스, 제품로드맵과 데이터 관리방식이 그대로 유지될 수 있으므로 현재 기능과 향후 통합계획을 구분해야 합니다.</p>
+
+      <h4>장점</h4>
+      <ul>
+        <li>대규모 전력망의 실제 운전점에서 인버터·변압기·차단기의 빠른 파형을 계산하므로 단독 시험모델보다 경계조건을 구체화할 수 있습니다.</li>
+        <li>상세구간만 마이크로초로 계산해 전체 계통을 같은 시간간격으로 푸는 방식보다 연산량을 줄일 수 있습니다.</li>
+        <li>동일 고장시각과 운전점을 두 해석기가 공유하면 주파수 안정도와 순간 과전압 사이의 원인관계를 추적하기 쉽습니다.</li>
+        <li>E-Tran 변환과 PSS E의 공개 API를 사용하면 반복 고장시험, 결과수집과 모델개정 검사를 자동화할 수 있습니다.</li>
+      </ul>
+      <hr>
+      <h4>한계</h4>
+      <ul>
+        <li>두 해석기의 시간간격과 수치해법이 다르므로 경계점의 지연, 보간과 등가망 오차가 결과에 영향을 줄 수 있습니다.</li>
+        <li>인버터 제조사의 상세 제어모델과 보호설정이 없으면 마이크로초 계산을 사용해도 실제 고장응답을 재현하기 어렵습니다.</li>
+        <li>모델이 상세해질수록 계산시간과 데이터량이 늘어나므로 모든 설비를 PSCAD로 옮기는 방식은 실무성이 낮습니다.</li>
+        <li>Siemens의 PSCAD 인수거래는 2027년 상반기 종결 예정이어서 통합 라이선스, 공통 데이터모델과 지원정책은 후속 발표를 확인해야 합니다.</li>
+      </ul>
+    </section>
+
+    <section class="newsSection">
+      <h3>실제 적용 사례</h3>
+      <p>Hydro Tasmania는 장기 전력안보와 재생에너지 확대계획을 검토하기 위해 PSS E-PSCAD 공동시뮬레이션과 E-Tran Plus를 도입했습니다. Siemens의 공식 고객사례는 PSS E의 과도안정도 모델과 PSCAD의 전자기 과도모델을 하이브리드 인터페이스로 연결해 기존 전력계통 연구방식을 자동화했다고 설명합니다. 이 사례는 한 프로그램으로 모든 현상을 계산한 것이 아니라, 전체 계통과 상세구간을 나누고 실행 중에 데이터를 교환한 적용입니다.</p>
+      <p>PSCAD 공식 자료는 100MVA 태양광 모델 두 대를 계통추종 또는 계통형성 인버터로 전환할 수 있는 EPRI 시험모델을 제공합니다. 사용자는 같은 고장조건에서 제어방식에 따른 전압·주파수 회복을 비교할 수 있습니다. 제조설비에 적용할 때는 태양광 발전기 대신 공장 수전변압기, 대용량 드라이브, 배터리 전력변환장치와 무정전전원장치를 상세구간으로 두고 상위 계통의 단락용량·부하변화를 경계조건으로 넣을 수 있습니다.</p>
+    </section>
+
+    <section class="newsSection">
+      <h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+      <p>적용 후보는 대용량 인버터, 정류기, 배터리 충방전설비와 무정전전원장치가 한 수전계통에 집중된 공정입니다. 설비 제어프로그램 자체를 PSCAD로 대체하는 용도가 아니라, 제어기가 전압강하·주파수변동·복전과 차단기 재투입을 받을 때 전력부품과 보호장치가 어떤 파형을 만드는지 사전에 계산하는 용도입니다. PC 제어팀은 시퀀스의 기동순서, DC 링크 충전, 접촉기·차단기 동작시각과 고장복귀 조건을 해석모델의 입력으로 정의할 수 있습니다.</p>
+      <p>모델 데이터는 설비 태그, 정격, 변압기 임피던스, 케이블 길이, 보호정정값, 인버터 제어모드와 소프트웨어 개정을 기준으로 관리합니다. 시험 자동화 PC는 PSS E API로 부하·고장 조합을 만들고, PSCAD 실행결과에서 최대 과전압, 돌입전류, 전압회복시간과 보호동작시각을 수집합니다. 실제 전력품질계측기의 파형과 시뮬레이션 파형을 같은 트리거 시각으로 정렬해야 모델오차와 제어지연을 분리할 수 있습니다.</p>
+
+      <figure class="techVisual" aria-labelledby="visual-261213-flow-title">
+        <h4 id="visual-261213-flow-title">그림 2. 공장 수전계통 사전검증 흐름과 측정 위치</h4>
+        <p>상위계통과 공장 배전망은 PSS E가 계산하고, 선택한 변압기·인버터·보호장치는 PSCAD가 상세 계산합니다. 실제 전력품질계측기 파형을 ④에서 대조해 모델의 최대값과 회복시간을 보정합니다.</p>
+        <div class="techVisualScroll">
+          <svg viewBox="0 0 1080 350" role="img" aria-labelledby="svg-261213-flow-title svg-261213-flow-desc">
+            <title id="svg-261213-flow-title">공장 전력계통 공동시뮬레이션 측정 위치</title>
+            <desc id="svg-261213-flow-desc">고장 시나리오가 PSS E 상위계통과 PSCAD 상세설비 모델에 입력됩니다. 경계점 전압·전류와 인버터 DC 링크, 보호동작을 기록하고 실제 전력품질계측기 파형과 비교합니다.</desc>
+            <defs><marker id="arr261213b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+            <g fill="#fff" stroke="#315f8d" stroke-width="2"><rect x="20" y="55" width="170" height="90" rx="14"/><rect x="230" y="55" width="190" height="90" rx="14"/><rect x="460" y="55" width="190" height="90" rx="14"/><rect x="690" y="55" width="170" height="90" rx="14"/><rect x="900" y="55" width="160" height="90" rx="14"/></g>
+            <g font-size="15" text-anchor="middle"><text x="105" y="88">시험 자동화 PC</text><text x="105" y="116">부하·고장 조합</text><text x="325" y="88">PSS E</text><text x="325" y="116">상위계통·배전망</text><text x="555" y="88">E-Tran Plus</text><text x="555" y="116">경계값·시각 동기</text><text x="775" y="88">PSCAD</text><text x="775" y="116">변압기·인버터·보호</text><text x="980" y="88">결과 저장소</text><text x="980" y="116">파형·모델개정</text></g>
+            <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261213b)"><line x1="190" y1="100" x2="225" y2="100"/><line x1="420" y1="100" x2="455" y2="100"/><line x1="650" y1="100" x2="685" y2="100"/><line x1="860" y1="100" x2="895" y2="100"/></g>
+            <g font-size="13" text-anchor="middle"><text x="215" y="195">① 고장시각·지속시간·단락용량</text><text x="445" y="225">② 경계 전압·전류·P·Q·위상</text><text x="675" y="255">③ 과전압·돌입·DC 링크·보호시각</text><text x="895" y="285">④ 실측파형·최대값·회복시간 비교</text></g>
+            <path d="M775 145 V315 H325 V150" fill="none" stroke="#a86d16" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arr261213b)"/>
+            <text x="550" y="338" text-anchor="middle" font-size="13">경계 오차가 기준을 넘으면 등가망·시간간격·초기조건을 수정하고 재실행</text>
+          </svg>
+        </div>
+        <figcaption>직접 제작한 설명도 · 실제 계통도 아님. 시험 위치와 합격기준은 대상 설비 정격, 보호협조 기준과 전력품질 요구사항에 맞춰 정합니다.</figcaption>
+      </figure>
+
+      <h4>사전검증 순서</h4>
+      <ol>
+        <li><strong>범위 선정:</strong> 최근 정전·순간전압강하 기록에서 생산영향이 큰 수전모선 하나와 대용량 변환설비 2~3대를 고릅니다. 단선도, 변압기 임피던스, 케이블, 부하와 보호정정값을 확보합니다.</li>
+        <li><strong>기준모델 작성:</strong> PSS E에서 정상 조류, 단락전류와 발전기·부하 동특성을 맞춥니다. 정상 전압, 유효·무효전력과 단락전류가 기존 계통검토서의 허용오차 안에 드는지 확인합니다.</li>
+        <li><strong>상세모델 연결:</strong> 선택한 변압기와 인버터를 PSCAD로 옮기고 경계모선을 E-Tran Plus로 연결합니다. 정상상태에서 두 모델의 전압크기, 위상, 유효·무효전력과 에너지 불일치를 측정합니다.</li>
+        <li><strong>고장시험:</strong> 3상·1선 지락, 전압강하, 변압기 투입, 부하차단과 복전 시나리오를 각각 실행합니다. 최대 과전압, 돌입전류, 주파수 최저값, 전압회복시간과 보호동작시각을 기록합니다.</li>
+        <li><strong>수치 민감도 시험:</strong> PSCAD 시간간격과 PSS E 경계교환 간격을 단계별로 줄입니다. 결과변화가 사내 기준 안으로 수렴하는 최소 간격과 계산시간을 정합니다.</li>
+        <li><strong>실측 대조:</strong> 실제 전력품질계측기의 안전한 과거 이벤트 파형을 같은 초기조건으로 재현합니다. 파형 최대값, 진동주파수, 감쇠와 회복시간의 편차를 산출하고 모델개정 이력에 남깁니다.</li>
+      </ol>
+    </section>
+
+    <section class="newsSection">
+      <h3>관련 업체와 국내 접촉 경로</h3>
+      <p><a href="https://www.siemens.com/ko-kr/products/gridscale-x/" target="_blank" rel="noopener noreferrer"><strong>한국지멘스</strong></a>는 Gridscale X와 PSS E 전력계통 계획·해석 소프트웨어의 국내 상담경로를 제공합니다. 공식 연락 페이지에서 Digital Industry 설치·기술지원은 02-3450-7000과 Siemens 지원요청으로 접수할 수 있으며, 전력망 소프트웨어의 국내 영업·라이선스 담당 연결을 요청할 수 있습니다.</p>
+      <p><a href="https://www.pscad.com/" target="_blank" rel="noopener noreferrer"><strong>PSCAD</strong></a> 조직은 PSCAD와 EMTDC 전자기 과도해석 엔진, 교육과 모델링 지원을 제공합니다. 2027년 상반기 거래종결 전에는 기존 PSCAD 문의창구에서 라이선스, 교육, E-Tran Plus 호환버전과 국내 파트너 유무를 확인하는 편이 적절합니다.</p>
+      <p><a href="https://www.siemens.com/en-us/products/pss-software/gridscale-x-pss-e/" target="_blank" rel="noopener noreferrer"><strong>Siemens Grid Software</strong></a>는 PSS E, E-Tran 데이터 변환과 PSS E-PSCAD 공동시뮬레이션 제품군을 제공합니다. 사전상담에서는 지원 PSS E·PSCAD 버전, 경계교환 변수, 병렬실행 구성과 API 자동화 범위를 함께 요청해야 합니다.</p>
+    </section>
+
+    <details class="termBox">
+      <summary>용어 설명</summary>
+      <dl>
+        <dt>PSCAD · Power Systems Computer Aided Design</dt><dd>전력계통 회로를 구성하고 EMTDC 엔진으로 전자기 과도현상을 계산·분석하는 소프트웨어 제품명입니다.</dd>
+        <dt>PSS E · Power System Simulator for Engineering</dt><dd>Siemens의 대규모 송전계통 계획·조류·고장·동특성 해석 소프트웨어 제품명입니다.</dd>
+        <dt>EMT · Electromagnetic Transient</dt><dd>스위칭, 낙뢰, 변압기 투입과 전력전자 제어처럼 매우 빠른 전압·전류 변화를 시간영역에서 계산하는 전자기 과도해석입니다.</dd>
+        <dt>RMS · Root Mean Square</dt><dd>교류 파형의 실효값입니다. 전력계통 동특성 해석에서는 기본파 실효값 중심의 모델을 뜻합니다.</dd>
+        <dt>EMTDC · Electromagnetic Transients including DC</dt><dd>PSCAD가 사용하는 전자기 과도해석 계산엔진의 정식 명칭입니다.</dd>
+        <dt>API · Application Programming Interface</dt><dd>시험 자동화 프로그램이 PSS E의 모델, 시나리오와 결과를 정해진 명령으로 읽고 실행하는 연결 규칙입니다.</dd>
+        <dt>HVDC · High Voltage Direct Current</dt><dd>고전압 직류 송전입니다. 변환기 제어와 빠른 과도현상 검토에 PSCAD가 사용됩니다.</dd>
+        <dt>DC · Direct Current</dt><dd>전류 방향이 일정한 직류입니다. 인버터의 DC 링크는 교류변환 전 에너지를 저장하는 직류구간입니다.</dd>
+        <dt>EPRI · Electric Power Research Institute</dt><dd>전력산업의 기술연구와 시험모델을 개발하는 미국 전력연구기관입니다.</dd>
+        <dt>PC · Personal Computer</dt><dd>해석 시나리오 생성, 두 시뮬레이터 실행, 파형 수집과 결과 비교를 자동화하는 컴퓨터입니다.</dd>
+        <dt>E-Tran / E-Tran Plus</dt><dd>PSS E 계통모델을 PSCAD로 변환하거나 두 프로그램을 실행 중 연결하는 Electranix의 제품명입니다.</dd>
+        <dt>전기 디지털 트윈</dt><dd>실제 전력망과 전기설비의 구성·정격·제어·보호조건을 모델로 재현해 운전과 고장 시나리오를 계산하는 디지털 모델입니다.</dd>
+      </dl>
+    </details>
+
+    <section class="newsSection sourcesSection">
+      <h3>공식 근거자료</h3>
+      <ol>
+        <li><a href="https://press.siemens.com/global/en/pressrelease/siemens-and-manitoba-hydro-take-electrical-digital-twin-next-level" target="_blank" rel="noopener noreferrer">Siemens and Manitoba Hydro take the electrical digital twin to the next level</a> · Siemens · 2026-12-09</li>
+        <li><a href="https://www.pscad.com/training-events/news/182/manitoba-hydro-announces-siemens-to-acquire-pscad-operations-from-manitoba-hydro-international" target="_blank" rel="noopener noreferrer">Manitoba Hydro announces Siemens to acquire PSCAD operations</a> · PSCAD/Manitoba Hydro · 2026-12-08</li>
+        <li><a href="https://www.siemens.com/en-us/products/pss-software/gridscale-x-pss-e/" target="_blank" rel="noopener noreferrer">Gridscale X PSS E technical capabilities</a> · Siemens · 확인 2026-12-13</li>
+        <li><a href="https://www.siemens.com/en-us/products/pss-software/psse-add-on-module/" target="_blank" rel="noopener noreferrer">PSS E add-on modules: E-Tran and E-Tran Plus</a> · Siemens · 확인 2026-12-13</li>
+        <li><a href="https://www.pscad.com/software/pscad/overview" target="_blank" rel="noopener noreferrer">PSCAD overview and version 5.1</a> · PSCAD · 확인 2026-12-13</li>
+        <li><a href="https://www.pscad.com/webhelp/PSCAD/Welcome_to_PSCAD/What_is_PSCAD_.htm" target="_blank" rel="noopener noreferrer">What is PSCAD?</a> · PSCAD · 확인 2026-12-13</li>
+        <li><a href="https://resources.sw.siemens.com/en-US/article-hydro-tasmania/" target="_blank" rel="noopener noreferrer">Hydro Tasmania: PSS E-PSCAD co-simulation</a> · Siemens · 확인 2026-12-13</li>
+        <li><a href="https://contact.siemens.com/en/kr/" target="_blank" rel="noopener noreferrer">Siemens contacts — Korea</a> · Siemens · 확인 2026-12-13</li>
+      </ol>
+    </section>
+
+    <footer class="newsFooter"><p>작성자 김남인 · 선행제어기술팀 미래기술파트</p></footer>
+  </div></article>
+</details>
+
+
+<details class="staticReport" id="static-261212">
   <summary><span class="staticDate">12.12</span><span class="staticTitle">ABB 로봇과 청색 레이저 금속 적층을 한 셀에 묶어 현장에서 부품을 제작·보수하는 구조</span><span class="staticAxis">로봇·PC 제어</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">Meltio Robot Cell</span><span class="tag">ABB IRB 4600</span><span class="tag">Wire-LMD</span><span class="tag">현장 보수</span><span class="tag">로봇 적층제조</span></div><p>ABB Robotics가 12월 8일 공개한 셀은 산업용 로봇, 2축 포지셔너, 청색 레이저 금속 적층 헤드, 경로생성 소프트웨어와 레이저 차폐실을 하나의 설비로 표준화해 신규 부품 제작과 마모부 보수를 같은 장비에서 수행합니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -9311,6 +9477,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261210","date":"2026-12-10","title":"선택한 LLM을 Designcenter API에 제한 연결하는 MCP 엔지니어링 구조","axis":"인공지능 제어","category":"설계도구 연결형 산업 AI","tags":["Designcenter 2612","MCP","LLM 선택","Teamcenter","접근통제"],"summary":"Siemens는 Designcenter 2612에서 내장 Copilot과 별도로, 사용자가 선택한 지원 LLM을 Designcenter API에 통제된 방식으로 연결하는 MCP 서버 구조를 공개했습니다.","discovery":"선택한 지원 LLM을 Designcenter MCP 서버의 허용 도구에 연결하고 Teamcenter가 제품구조·개정·문서를 추적 가능한 문맥으로 제공하는 설계 엔지니어링 구조","why":"12월 9일 공식발표는 모델 자체보다 선택한 LLM, 통제된 API와 관리된 설계문맥의 새 결합방식을 공개해 사내 설계정보의 외부 AI 연결경계를 구체화했습니다.","study":"Designcenter 2612, MCP, LLM, API 접근통제, Teamcenter, Copilot, Design Agent, Validation Agent, PLM, SaaS, 설계 개정이력","companies":"Siemens Digital Industries Software는 Designcenter와 Teamcenter를 제공하며 한국지멘스 문의창구에서 지원모델, 배포방식, 데이터 처리조건과 국내 기술지원을 연결합니다.","poc":"시험 프로젝트 요청 50건에서 목적지·송수신량·도구권한·정답률·실행시간·잘못된 형상변경·권한거부·개정이력을 측정합니다.","caution":"공개 내용: 지원 LLM의 MCP 연결, 통제된 API, Teamcenter 문맥과 에이전트 기능. 현장 확인: 모델, 추론지역, 전송필드, 보존기간, 하위처리자와 수정권한.","source_use":"12월 9일 Designcenter 2612 공개와 12월 7일 Teamcenter 2612 자료를 최신 근거로 삼고 배포방식·개인정보·국내접촉 페이지를 보조근거로 구분","sourceCount":7,"weekly":{"topic":"설계도구 연결형 AI","change":"설계파일 복사 대신 허용된 API 도구만 AI가 호출합니다.","check":"모델·전송필드·도구권한·형상오류·개정이력을 잽니다."}});
     reports.push({"id":"261211","date":"2026-12-11","title":"물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조","axis":"PC 제어","category":"디지털 트윈 기반 제어개발","tags":["Simcenter Amesim","Twin Activate","Climatix","자동 코드생성","가상시운전"],"summary":"Siemens는 AI 데이터센터의 열·유체 디지털 트윈과 제어모델을 폐루프로 검증한 뒤 동일 모델에서 ST 기능블록을 생성해 Climatix 제어기에 배포하는 흐름을 공개했습니다.","discovery":"10개 AI 연산랙과 354개 입출력의 물리 디지털 트윈에서 제어모델을 검증하고 같은 모델을 Climatix용 ST 기능블록으로 생성해 실제 제어기와 가상시운전하는 구조","why":"12월 9일 공식자료는 모델검토를 넘어 코드생성 형식, 대상 제어기, OPC UA 연결과 시험신호 수를 공개해 수동 PLC 재작성과 구분되는 제어개발 변화를 구체화했습니다.","study":"Simcenter Amesim, Twin Activate, Automation Connect, Climatix, FMI 3.0, OPC UA, ST 기능블록, 354개 입출력, MiL, SiL, HiL, 액체냉각","companies":"Siemens Digital Industries Software는 물리·제어모델과 자동화 연결도구를, 한국지멘스 스마트 인프라는 Climatix와 냉난방공조 자동화의 국내 상담·기술지원 경로를 제공합니다.","poc":"10·50·100% 열부하와 고장조건에서 온도·유량·압력, 통신지연, 태스크 주기, CPU·메모리, 절체시간과 가상·실제 편차를 측정합니다.","caution":"공개 내용: 랙 10대, 354개 입출력, ST 코드생성, OPC UA 가상시운전. 현장 확인: 지원 블록, 모델오차, 태스크 주기, 제어기 자원과 통신지연.","source_use":"12월 9일 Siemens 제어배포 흐름을 최신 근거로 삼고 11월 물리기반 AI, 10월 5.22MW 모델과 Practicon의 50개 현장시험을 구조·사례 보조근거로 구분","sourceCount":8,"weekly":{"topic":"디지털 트윈 제어코드 생성","change":"가상시험한 제어모델에서 현장용 기능블록을 바로 만듭니다.","check":"부하·고장별 모델편차와 제어주기·통신지연을 잽니다."}});
         reports.push({"id":"261212","date":"2026-12-12","title":"ABB 로봇과 청색 레이저 금속 적층을 한 셀에 묶어 현장에서 부품을 제작·보수하는 구조","axis":"로봇·PC 제어","category":"로봇 기반 금속 적층제조","tags":["Meltio Robot Cell","ABB IRB 4600","Wire-LMD","현장 보수","로봇 적층제조"],"summary":"ABB Robotics와 Meltio는 산업용 로봇, 2축 포지셔너, 청색 레이저 적층 헤드, 경로 소프트웨어와 차폐실을 한 셀에 묶어 신규 부품 제작과 마모부 보수를 수행합니다.","discovery":"ABB IRB 4600, 2축 포지셔너, 1,000W 청색 레이저 적층 헤드, 경로 소프트웨어와 레이저 차폐실을 자립형 셀로 표준화해 신규 제작·보수·형상 추가를 한 장비에서 실행하는 구조","why":"12월 8일 ABB 공식자료는 로봇 적층의 개별 통합을 넘어 장치명, 제어 소프트웨어, 안전경계와 3일에서 최단 3시간으로 단축한 현장형 셀 구성을 공개했습니다.","study":"Wire-LMD, DED, ABB IRB 4600, 2축 포지셔너, Meltio Engine Blue, Meltio Space, 청색 레이저, 용융풀 관찰, 비파괴검사, 안전 인터록","companies":"ABB Robotics는 로봇·포지셔너와 제어계를, Meltio는 적층 헤드·경로 소프트웨어와 셀을, FORCE Automation은 미국형 턴키 셀 통합을 제공합니다.","poc":"직선·원호·경사면 시험편에서 비드 치수·기공·경도·인장, 명령과 실제 신호 지연, 용융풀 영상, 안전정지시간과 후공정 포함 총납기를 측정합니다.","caution":"공개 내용: 장치 구성, 지원 금속군, 신규 제작·보수 기능과 공급사 시간수치. 현장 확인: 부품별 총납기, 후가공, 재료품질, 제어동기와 안전정지시간.","source_use":"12월 8일 ABB 고객사례를 최신 근거로 삼고 9월 2일 Meltio 발표, 제품 사양, 적용사례와 한국 접촉경로를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"현장형 로봇 금속 적층","change":"개별 통합 대신 제작·보수 장치를 한 셀로 표준화합니다.","check":"비드 품질·신호지연·안전정지·총납기를 함께 잽니다."}});
+        reports.push({"id":"261213","date":"2026-12-13","title":"PSS E 전력망 모델에 PSCAD 마이크로초 해석을 더하는 전기 디지털 트윈 구조","axis":"전기·제어","category":"다중시간축 전력 시뮬레이션","tags":["PSCAD","Gridscale X PSS E","EMT 해석","전력 디지털 트윈","인버터 계통연계"],"summary":"Siemens는 대규모 전력망의 안정도를 계산하는 PSS E에 PSCAD의 마이크로초급 전자기 과도해석을 더해 인버터·변압기·보호장치의 빠른 현상과 전체 계통 영향을 함께 다루는 계획을 발표했습니다.","discovery":"최대 20만 버스의 PSS E 계통모델과 PSCAD의 마이크로초급 인버터·변압기 모델이 E-Tran Plus를 통해 각 시간단계에서 경계 전압·전류·전력을 교환하는 다중시간축 전기 디지털 트윈","why":"12월 9일 Siemens 발표는 PSCAD 조직 인수와 2027년 상반기 통합계획을 공개해 기존 변환·공동시뮬레이션을 하나의 전력망 소프트웨어 포트폴리오에서 발전시키는 변화를 구체화했습니다.","study":"PSCAD, PSS E, EMT, RMS, EMTDC, E-Tran Plus, 조류계산, 과도안정도, 인버터 제어, 경계값 교환, 전력품질, 보호협조","companies":"한국지멘스와 Siemens Grid Software는 PSS E·E-Tran 제품군을, PSCAD 조직은 EMTDC 기반 전자기 과도모델과 교육·기술지원을 제공합니다.","poc":"동일 고장시각에서 경계 전압·전류·유효·무효전력, 최대 과전압, 돌입전류, 회복시간, 보호동작시각, 경계오차와 계산시간을 측정합니다.","caution":"공개 내용: PSCAD 인수계약, 마이크로초 정밀도, PSS E 사양과 기존 공동시뮬레이션. 현장 확인: 거래종결, 통합로드맵, 모델호환, 경계오차와 계산시간.","source_use":"12월 9일 Siemens 발표와 12월 8일 Manitoba Hydro 원자료를 최신 근거로 삼고 PSS E·PSCAD 사양, Hydro Tasmania 사례와 한국 접촉경로를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"다중시간축 전력 디지털 트윈","change":"대규모 계통해석에 변환기 과도현상을 마이크로초로 겹칩니다.","check":"동일 고장파형에서 경계오차·과전압·연산시간을 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -9672,7 +9839,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
