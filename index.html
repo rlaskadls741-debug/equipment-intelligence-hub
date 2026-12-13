@@ -152,7 +152,177 @@
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
 
-<details class="staticReport" id="static-261213" open>
+<details class="staticReport" id="static-261214" open>
+  <summary><span class="staticDate">12.14</span><span class="staticTitle">연관형 3D 모델을 설계·금형·생산문서에 재사용해 길이변형 시간을 80% 줄인 제조 디지털 스레드</span><span class="staticAxis">디지털 트윈·자율제조</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">Fischer Sports</span><span class="tag">연관형 3D 모델</span><span class="tag">Designcenter</span><span class="tag">Teamcenter</span><span class="tag">Simcenter 3D</span></div><p>Fischer Sports는 스키 길이마다 2D 윤곽을 다시 만들던 설계방식을 연관형 3D 기준모델로 바꾸고, 같은 모델을 금형 가공·조립문서·구조해석에 재사용해 후속 길이변형 설계시간을 최대 80% 줄였습니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader">
+      <p class="newsKicker">설계-생산 데이터 연계 · 2026-12-14</p>
+      <h2>연관형 3D 모델을 설계·금형·생산문서에 재사용해 길이변형 시간을 80% 줄인 제조 디지털 스레드</h2>
+      <p class="newsLead">Siemens와 Fischer Sports는 2026년 12월 10일 스키 제품의 설계, 금형 제조준비, 생산문서와 구조해석을 하나의 연관형 3D 모델에서 이어 쓰는 적용사례를 공개했습니다. Fischer Sports는 목재·유리섬유·탄소섬유·금속·플라스틱 층을 2D 윤곽으로 따로 관리하던 방식을 Designcenter의 매개변수형 3D 모델로 바꿨습니다. 길이와 형상을 바꾸면 영향받는 부품이 함께 갱신되고, 같은 모델이 금형용 CNC 프로그램, 가공 시뮬레이션, 조립지시서와 Simcenter 3D 해석으로 이어집니다. 회사는 후속 길이변형을 만드는 시간이 최대 80% 줄었고 Teamcenter 사용자 30명이 제품상태·작업상태·담당정보를 한 데이터 원본에서 확인한다고 밝혔습니다.</p>
+    </header>
+
+    <section class="newsSection">
+      <h3>오늘 전체 흐름과 선정 이유</h3>
+      <p>최근 24시간에는 PC 제어, 인공지능 제어와 전기·제어 분야에서 설비 구조를 바꾼 새 공식 발표가 확인되지 않았습니다. 최근 일주일 자료에서는 제품 설계모델을 시뮬레이션, 제조준비와 현장문서까지 재사용하는 사례가 이어졌습니다. 12월 10일 Fischer Sports 사례는 단순한 소프트웨어 교체가 아니라 크기별 2D 윤곽 재작성, 금형 데이터 작성, 문서 개정과 해석모델 준비를 하나의 연관형 3D 기준모델로 바꿨다는 점에서 선정했습니다. 기존 리포트가 디지털 트윈의 해석 범위와 현장 제어를 다뤘다면, 오늘 자료는 설계변경이 금형과 생산준비에 전달되는 데이터 경로를 실제 제조사 수치로 보여줍니다.</p>
+      <p><strong>확인된 사실:</strong> Fischer Sports는 새 스키와 구성부품을 3D CAD 모델로 만들고, Designcenter의 연관형 모델링과 매개변수형 스키 방법으로 후속 길이변형 시간을 최대 80% 줄였습니다. 같은 3D 모델은 금형·치공구 설계, CNC 프로그램 생성, 가공 시뮬레이션과 조립지시서 작성에 쓰입니다. Teamcenter는 CAD·CAM 데이터와 생산문서를 관리하며 30명이 사용합니다. <strong>공급사 설명:</strong> Siemens는 3D 모델에서 직접 Simcenter 3D 해석을 수행해 물리 시제품 수를 줄이고 설상시험의 효율을 높였다고 설명했습니다. 공개자료에는 기존 작업시간, 표본 수와 시제품 감소 건수는 제시되지 않았습니다. <strong>작성자 해석:</strong> 당사에 적용할 핵심은 특정 제품 도입보다 기준모델의 형상·재료·공정 매개변수가 금형경로, 작업문서와 해석조건에 같은 개정번호로 전달되는지 측정하는 것입니다.</p>
+    </section>
+
+    <section class="newsSection">
+      <h3>주요 기술과 작동 과정</h3>
+      <ol>
+        <li><strong>다층 기준모델 작성:</strong> 설계자는 목재 코어, 유리섬유, 탄소섬유, 금속과 플라스틱 부품의 3D 형상과 적층관계를 Designcenter에 작성합니다. 길이, 폭, 두께, 곡률과 구성층 위치를 매개변수와 연관관계로 묶습니다.</li>
+        <li><strong>길이변형 생성:</strong> 설계자가 목표 길이와 형상조건을 바꾸면 연관형 모델이 영향을 받는 구성부품을 갱신합니다. 기존 방식처럼 각 층의 2D 윤곽을 길이별로 다시 그리는 작업을 줄입니다.</li>
+        <li><strong>제조준비 재사용:</strong> 제조기술자는 같은 3D 데이터를 금형·치공구 설계와 CAM에 사용합니다. Designcenter의 CAM 기능은 스키 금형 가공데이터, CNC 프로그램과 가공 시뮬레이션을 준비합니다.</li>
+        <li><strong>제품정보 통제:</strong> Teamcenter는 CAD·CAM 파일, 조립지시서와 생산문서를 제품번호·개정·상태·담당자에 연결합니다. 설계자와 생산준비 담당자는 30명 규모의 공통 데이터 원본에서 승인상태를 확인합니다.</li>
+        <li><strong>해석과 실물 판정:</strong> Simcenter 3D는 설계 3D 모델에서 스키 전체의 기계적 특성과 거동을 계산합니다. 후보 변형을 먼저 비교한 뒤 실물 시제품과 설상시험으로 최종 성능을 판정합니다.</li>
+        <li><strong>생산 실행:</strong> 작업자는 갱신된 문서에 따라 각 재료층을 알루미늄 또는 강철 금형에 수작업으로 배치하고 온도와 압력을 가해 복합재로 접합합니다. 이 단계의 실제 치수와 물성은 디지털 기준모델로 되돌려 비교해야 합니다.</li>
+      </ol>
+
+      <figure class="techVisual" aria-labelledby="visual-261214-title">
+        <h4 id="visual-261214-title">그림 1. 길이별 2D 재작성과 연관형 3D 기준모델 재사용 비교</h4>
+        <p>왼쪽은 길이마다 구성층 윤곽, 금형자료, 문서와 해석모델을 다시 맞추는 구조입니다. 오른쪽은 한 3D 기준모델의 매개변수를 바꾸고 같은 개정 데이터를 금형·CAM·문서·해석에 전달합니다.</p>
+        <div class="techVisualScroll">
+          <svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261214-title svg-261214-desc">
+            <title id="svg-261214-title">기존 길이별 재작성과 연관형 3D 디지털 스레드 비교</title>
+            <desc id="svg-261214-desc">기존 방식은 2D 윤곽을 길이별로 복제한 뒤 금형, 문서와 해석 데이터를 따로 맞춥니다. 새 방식은 Designcenter의 연관형 3D 기준모델에서 길이변형을 만들고 Teamcenter로 개정을 통제하며 CAM, CNC, 생산문서와 Simcenter 3D 해석에 같은 데이터를 재사용합니다.</desc>
+            <defs><marker id="arr261214" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+            <rect x="20" y="24" width="500" height="460" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/>
+            <rect x="560" y="24" width="500" height="460" rx="20" fill="#eef8f6" stroke="#168c80" stroke-width="2"/>
+            <text x="270" y="62" text-anchor="middle" font-size="21" font-weight="800">기존: 길이마다 2D 윤곽 재작성</text>
+            <text x="810" y="62" text-anchor="middle" font-size="21" font-weight="800">새 방식: 한 연관형 3D 기준모델 재사용</text>
+            <g fill="#fff" stroke="#c98542" stroke-width="2">
+              <rect x="55" y="95" width="125" height="66" rx="12"/><rect x="198" y="95" width="125" height="66" rx="12"/><rect x="341" y="95" width="125" height="66" rx="12"/>
+              <rect x="55" y="245" width="125" height="66" rx="12"/><rect x="198" y="245" width="125" height="66" rx="12"/><rect x="341" y="245" width="125" height="66" rx="12"/>
+              <rect x="130" y="365" width="125" height="66" rx="12"/><rect x="275" y="365" width="125" height="66" rx="12"/>
+            </g>
+            <g font-size="14" text-anchor="middle"><text x="117" y="122">길이 A</text><text x="117" y="145">층별 2D</text><text x="260" y="122">길이 B</text><text x="260" y="145">층별 2D</text><text x="403" y="122">길이 C</text><text x="403" y="145">층별 2D</text><text x="117" y="273">금형자료</text><text x="117" y="295">수동 수정</text><text x="260" y="273">생산문서</text><text x="260" y="295">수동 개정</text><text x="403" y="273">해석모델</text><text x="403" y="295">다시 준비</text><text x="192" y="393">중복검사</text><text x="192" y="416">버전 대조</text><text x="337" y="393">변경누락</text><text x="337" y="416">위험</text></g>
+            <g stroke="#c98542" stroke-width="2" stroke-dasharray="7 5"><line x1="117" y1="161" x2="117" y2="245"/><line x1="260" y1="161" x2="260" y2="245"/><line x1="403" y1="161" x2="403" y2="245"/></g>
+
+            <rect x="675" y="88" width="270" height="90" rx="16" fill="#fff" stroke="#168c80" stroke-width="3"/>
+            <text x="810" y="118" text-anchor="middle" font-size="17" font-weight="800">Designcenter 3D 기준모델</text><text x="810" y="145" text-anchor="middle" font-size="14">길이·폭·두께·층 위치 매개변수</text><text x="810" y="165" text-anchor="middle" font-size="13">후속 길이변형 시간 최대 80% 감소</text>
+            <rect x="720" y="207" width="180" height="60" rx="12" fill="#fff" stroke="#315f8d" stroke-width="2"/><text x="810" y="233" text-anchor="middle" font-size="15" font-weight="700">Teamcenter</text><text x="810" y="254" text-anchor="middle" font-size="13">개정·상태·담당 통제</text>
+            <g fill="#fff" stroke="#315f8d" stroke-width="2"><rect x="585" y="345" width="140" height="72" rx="12"/><rect x="740" y="345" width="140" height="72" rx="12"/><rect x="895" y="345" width="140" height="72" rx="12"/></g>
+            <g font-size="13" text-anchor="middle"><text x="655" y="374">CAM·CNC</text><text x="655" y="398">금형 가공</text><text x="810" y="374">생산문서</text><text x="810" y="398">조립지시</text><text x="965" y="374">Simcenter 3D</text><text x="965" y="398">구조해석</text></g>
+            <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261214)"><line x1="810" y1="178" x2="810" y2="202"/><line x1="790" y1="267" x2="675" y2="340"/><line x1="810" y1="267" x2="810" y2="340"/><line x1="830" y1="267" x2="945" y2="340"/></g>
+          </svg>
+        </div>
+        <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 구성과 수치는 Siemens·Fischer Sports의 2026년 12월 10일 발표와 ACAM 공동사례를 근거로 했습니다.</figcaption>
+      </figure>
+    </section>
+
+    <section class="newsSection">
+      <h3>기존 방식과 달라진 점</h3>
+      <p>기존 설계는 스키의 여러 재료층을 선과 2D 윤곽으로 표현했습니다. 모델 길이가 바뀌면 설계자가 각 층의 윤곽과 연결조건을 다시 맞추고 금형데이터, 조립문서와 해석모델을 별도로 고쳤습니다. 제품형상은 같아 보여도 파일별 개정시점이 달라질 수 있어 생산준비 담당자가 최신본을 찾아 대조하는 시간이 필요했습니다.</p>
+      <p>새 구조는 길이·폭·두께·곡률과 층 위치를 연관관계로 묶은 3D 기준모델을 먼저 만듭니다. 치수가 바뀌면 참조하는 부품이 함께 갱신되고, 동일 모델이 금형·치공구 설계와 CAM 입력이 됩니다. Teamcenter는 형상파일, CNC 데이터, 조립지시서와 책임자를 같은 제품개정에 묶습니다. Simcenter 3D도 그 모델에서 해석형상을 가져오므로 설계와 해석 사이의 재작성 지점을 줄입니다.</p>
+
+      <h4>장점</h4>
+      <ul>
+        <li>후속 길이변형의 구성층을 다시 그리는 작업이 줄어 설계시간을 최대 80% 단축한 실제 적용수치가 있습니다.</li>
+        <li>금형·CNC·조립문서와 해석이 같은 3D 기준모델을 사용해 변경 누락과 최신본 검색을 줄일 수 있습니다.</li>
+        <li>제품개정, 작업상태와 담당자를 30명이 한 데이터 원본에서 확인해 설계와 생산준비 사이의 책임경계를 명확히 할 수 있습니다.</li>
+        <li>해석 후보를 실물 제작 전에 비교하므로 설상시험은 최종 성능 판정과 모델 보정에 집중할 수 있습니다.</li>
+      </ul>
+      <hr>
+      <h4>한계</h4>
+      <ul>
+        <li>공개된 최대 80% 수치에는 기존·신규 작업시간, 제품 수와 측정기간이 없어 동일 효과를 다른 제품군에 바로 적용할 수 없습니다.</li>
+        <li>연관관계를 과도하게 묶으면 작은 치수변경이 예상 밖 부품과 공정데이터를 바꿀 수 있어 영향분석과 승인규칙이 필요합니다.</li>
+        <li>수작업 적층, 온도·압력, 재료 편차는 3D 형상만으로 설명되지 않으므로 실제 제품의 두께·강성·접착상태를 별도로 측정해야 합니다.</li>
+        <li>CAD·CAM·PLM·해석 라이선스와 데이터 정비가 함께 필요하며 기존 파일명·폴더 중심 운영에서 품목·개정 중심 운영으로 전환하는 비용이 발생합니다.</li>
+      </ul>
+    </section>
+
+    <section class="newsSection">
+      <h3>실제 적용 사례</h3>
+      <p>Fischer Sports는 크로스컨트리, 스키점프와 알파인 스키를 설계·생산합니다. 각 스키는 목재, 유리섬유, 탄소섬유, 금속과 플라스틱 부품을 알루미늄 또는 강철 금형에 수작업으로 배치한 뒤 온도와 압력으로 접합합니다. 회사는 Designcenter에서 신제품과 구성부품의 3D 디지털 트윈을 만들고, 같은 모델로 금형 제조데이터와 CNC 프로그램을 생성합니다. Teamcenter는 CAD·CAM 데이터와 생산문서를 30명에게 제공하며, Simcenter 3D는 여러 설계변형의 기계적 특성과 거동을 비교합니다.</p>
+      <p>ACAM이 12월 9일 공개한 공동사례는 제품 디지털 트윈은 새 설계에서 이미 운용하지만 생산 디지털 트윈은 구축 중이라고 구분합니다. 기존 설비, 자체 제작 치공구와 공구의 데이터를 단계적으로 추가할 계획입니다. 따라서 확인된 성과는 제품 길이변형과 설계-제조준비 데이터 재사용이며, 설비 운전조건까지 완전하게 연결된 자율생산 성과로 넓혀 해석해서는 안 됩니다.</p>
+    </section>
+
+    <section class="newsSection">
+      <h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+      <p>적용 후보는 기본형상에서 길이·폭·두께와 부품배치가 반복적으로 바뀌고, 그 변경이 금형·치공구·가공경로·작업지시서에 연쇄 전달되는 제품군입니다. PC 제어팀은 설비 제어프로그램을 CAD로 대체하지 않고, 제품개정과 설비 레시피의 일치 여부를 확인하는 역할을 맡을 수 있습니다. PLM에서 승인된 제품개정이 바뀌면 생산준비 시스템이 해당 금형번호, 공구경로, 재료목록과 작업지시서를 선택하고, PC 제어화면은 실행 중인 레시피 개정과 승인 제품개정을 대조합니다.</p>
+      <p>첫 시험은 기존 제품 한 종류와 길이변형 세 종류로 제한합니다. 3D 기준모델에서 치수 하나를 바꾼 뒤 구성부품, 금형 CAM, CNC 프로그램, 조립문서와 해석조건이 같은 개정으로 갱신되는 시간을 측정합니다. 실제 제작품에서는 3차원 측정기 또는 스캔으로 길이·폭·두께를 재고, 적층 후 강성과 접착품질을 공정기준에 따라 비교합니다. 설계변경 전후의 작업시간, 수동수정 건수, 오래된 문서 사용 건수와 실물 편차를 기존 2D 방식과 같은 표본 수로 비교해야 합니다.</p>
+
+      <figure class="techVisual" aria-labelledby="visual-261214-flow-title">
+        <h4 id="visual-261214-flow-title">그림 2. 사전검증 순서와 측정 위치</h4>
+        <p>기준모델 변경부터 실제 제작품 측정까지 같은 제품개정을 추적합니다. ①~④에서 소요시간과 변경누락을 기록하고 ⑤에서 디지털 형상과 실물 편차를 비교합니다.</p>
+        <div class="techVisualScroll">
+          <svg viewBox="0 0 1080 360" role="img" aria-labelledby="svg-261214-flow-title svg-261214-flow-desc">
+            <title id="svg-261214-flow-title">연관형 3D 모델 사전검증 흐름과 측정 위치</title>
+            <desc id="svg-261214-flow-desc">설계 PC에서 기준모델의 길이를 바꾸고 Teamcenter 개정을 승인합니다. CAM과 문서를 갱신해 금형 가공과 적층·압착을 수행한 뒤 3차원 측정기로 실물 치수를 비교합니다.</desc>
+            <defs><marker id="arr261214b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+            <g fill="#fff" stroke="#315f8d" stroke-width="2"><rect x="20" y="60" width="175" height="88" rx="14"/><rect x="230" y="60" width="175" height="88" rx="14"/><rect x="440" y="60" width="175" height="88" rx="14"/><rect x="650" y="60" width="175" height="88" rx="14"/><rect x="860" y="60" width="195" height="88" rx="14"/></g>
+            <g font-size="14" text-anchor="middle"><text x="108" y="90">설계 PC</text><text x="108" y="115">3D 기준모델 변경</text><text x="318" y="90">Teamcenter</text><text x="318" y="115">개정·승인·책임</text><text x="528" y="90">CAM·CNC·문서</text><text x="528" y="115">자동갱신 확인</text><text x="738" y="90">금형·적층·압착</text><text x="738" y="115">실물 제작</text><text x="958" y="90">CMM·스캔·시험</text><text x="958" y="115">치수·강성·접착</text></g>
+            <g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261214b)"><line x1="195" y1="104" x2="225" y2="104"/><line x1="405" y1="104" x2="435" y2="104"/><line x1="615" y1="104" x2="645" y2="104"/><line x1="825" y1="104" x2="855" y2="104"/></g>
+            <g font-size="13" text-anchor="middle"><text x="210" y="198">① 모델 갱신시간</text><text x="420" y="228">② 승인·배포시간</text><text x="630" y="258">③ 수동수정·누락 건수</text><text x="840" y="288">④ 제작시간·재작업</text><text x="965" y="318">⑤ 형상편차·물성편차</text></g>
+            <path d="M958 148 V335 H108 V153" fill="none" stroke="#a86d16" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arr261214b)"/>
+          </svg>
+        </div>
+        <figcaption>직접 제작한 설명도 · 실제 배치도 아님. 합격기준은 대상 제품의 도면공차, 재료시험 기준과 생산설비 능력에 맞춰 정합니다.</figcaption>
+      </figure>
+
+      <h4>사전검증 순서</h4>
+      <ol>
+        <li><strong>기준선 확보:</strong> 기존 2D 방식으로 기본형과 길이변형 세 종류를 준비할 때 걸린 설계, 금형경로, 문서개정과 해석준비 시간을 작업로그에서 분리합니다.</li>
+        <li><strong>매개변수 정의:</strong> 길이, 폭, 두께, 곡률, 구성층 위치와 금형 여유를 입력값으로 정하고 각 값이 바꿀 부품과 문서를 영향목록으로 만듭니다.</li>
+        <li><strong>변형시험:</strong> 한 번에 매개변수 하나만 바꿔 3D 부품, 조립체, 금형 CAM, CNC와 조립지시서가 갱신되는 시간을 측정합니다. 영향목록과 실제 변경파일을 대조합니다.</li>
+        <li><strong>개정 차단시험:</strong> 승인 전 모델, 폐기된 CAM과 이전 조립문서를 생산 PC가 선택하지 못하는지 확인합니다. 승인 제품개정과 실행 레시피가 다르면 작업시작을 차단하고 기록하도록 시험합니다.</li>
+        <li><strong>해석 정합성 시험:</strong> 동일 재료값과 경계조건에서 기준형과 세 변형의 강성·변형량을 계산합니다. 설계형상 변경만 반영됐는지 해석 격자와 하중조건의 개정번호를 함께 검사합니다.</li>
+        <li><strong>실물 대조:</strong> 시험품을 같은 금형조건과 압착조건으로 제작합니다. CMM 또는 스캔으로 주요 치수를 재고 재료시험으로 강성과 접착상태를 측정해 기준모델과 비교합니다.</li>
+      </ol>
+    </section>
+
+    <section class="newsSection">
+      <h3>관련 업체와 국내 접촉 경로</h3>
+      <p><a href="https://contact.siemens.com/en/kr/" target="_blank" rel="noopener noreferrer"><strong>한국지멘스 디지털 인더스트리 소프트웨어</strong></a>는 Designcenter, Teamcenter와 Simcenter 제품군의 국내 상담경로를 제공합니다. 한국 공식 연락 페이지에서 02-3450-7000 또는 지원요청으로 제품설계, PLM, CAM과 시뮬레이션 담당 연결을 요청할 수 있습니다.</p>
+      <p><a href="https://acam.at/" target="_blank" rel="noopener noreferrer"><strong>ACAM Systemautomation</strong></a>은 Fischer Sports 사례에서 Designcenter, Teamcenter, NX CAM과 Simcenter의 도입·연계를 지원한 Siemens 파트너입니다. 국내 프로젝트에서는 한국지멘스에 동일한 설계-제조 연계 경험이 있는 국내 파트너와 기준모델 구축 범위를 문의하는 경로가 적절합니다.</p>
+      <p><a href="https://www.fischersports.com/" target="_blank" rel="noopener noreferrer"><strong>Fischer Sports</strong></a>는 이번 기술을 스키 설계와 생산준비에 적용한 제조사입니다. 공개사례는 제품 디지털 트윈과 길이변형 성과를 제공하며, 생산설비 디지털 트윈은 단계적으로 구축 중이라고 구분합니다.</p>
+    </section>
+
+    <details class="termBox">
+      <summary>용어 설명</summary>
+      <dl>
+        <dt>2D · Two-Dimensional</dt><dd>길이와 폭의 두 축으로 형상을 표현하는 2차원 방식입니다. 기존 스키 설계는 각 재료층의 윤곽을 2D 선으로 관리했습니다.</dd>
+        <dt>3D · Three-Dimensional</dt><dd>길이·폭·높이로 제품과 구성부품의 체적형상을 표현하는 3차원 방식입니다.</dd>
+        <dt>CAD · Computer-Aided Design</dt><dd>컴퓨터로 제품형상, 부품관계와 도면을 설계하는 기술입니다.</dd>
+        <dt>CAM · Computer-Aided Manufacturing</dt><dd>제품 3D 모델로 가공경로, 공구와 제조데이터를 준비하는 기술입니다.</dd>
+        <dt>CNC · Computer Numerical Control</dt><dd>수치명령으로 공작기계의 축과 공구를 제어하는 방식입니다.</dd>
+        <dt>PLM · Product Lifecycle Management</dt><dd>제품의 요구사항, 설계, 개정, 제조문서와 책임정보를 수명주기 전반에서 관리하는 체계입니다.</dd>
+        <dt>CMM · Coordinate Measuring Machine</dt><dd>측정 프로브로 실물의 3차원 좌표를 읽어 도면치수와 형상오차를 계산하는 장비입니다.</dd>
+        <dt>PC · Personal Computer</dt><dd>설계, 제품개정 확인, 생산 레시피 선택과 시험결과 수집에 사용하는 컴퓨터입니다.</dd>
+        <dt>Designcenter</dt><dd>기계·전기·시뮬레이션·제조 워크플로를 제품 디지털 트윈에 연결하는 Siemens의 제품공학 소프트웨어 제품명입니다.</dd>
+        <dt>NX</dt><dd>Siemens의 CAD·CAM 소프트웨어 제품명이며 공식 정식 명칭이 없는 상표명입니다. Fischer Sports 사례에서는 NX CAM이 금형 가공데이터와 CNC 프로그램 준비에 쓰였습니다.</dd>
+        <dt>ACAM Systemautomation</dt><dd>Fischer Sports의 Siemens 소프트웨어 도입과 설계-제조 데이터 연계를 지원한 오스트리아 기업명입니다. ACAM은 공식 정식 명칭이 별도로 제시되지 않은 회사명입니다.</dd>
+        <dt>Teamcenter</dt><dd>제품자료, 개정, 작업상태와 담당자를 관리하는 Siemens의 PLM 소프트웨어 제품명입니다.</dd>
+        <dt>Simcenter 3D</dt><dd>3D 설계모델을 이용해 구조와 기계적 거동을 계산하는 Siemens의 시뮬레이션 소프트웨어 제품명입니다.</dd>
+        <dt>연관형 모델링</dt><dd>한 형상이나 매개변수를 바꾸면 참조관계가 있는 부품과 제조자료가 함께 갱신되도록 설계의도를 연결하는 방식입니다.</dd>
+        <dt>디지털 스레드</dt><dd>제품 설계, 해석, 제조준비와 생산문서를 동일한 제품식별자와 개정으로 이어 추적하는 데이터 흐름입니다.</dd>
+        <dt>디지털 트윈</dt><dd>실제 제품의 형상, 재료와 거동을 디지털 모델로 표현해 설계변형과 성능을 계산하는 모델입니다.</dd>
+      </dl>
+    </details>
+
+    <section class="newsSection">
+      <h3>공식 근거자료</h3>
+      <ol>
+        <li><a href="https://press.siemens.com/global/en/pressrelease/fischer-sports-cuts-ski-variant-design-time-80-percent-siemens-technology" target="_blank" rel="noopener noreferrer">Fischer Sports cuts ski variant design time by up to 80 percent</a> · Siemens · 2026-12-10</li>
+        <li><a href="https://news.siemens.com/en-us/siemens-xcelerator-fischer-sports/" target="_blank" rel="noopener noreferrer">Fischer Sports: Designcenter, Teamcenter, NX CAM and Simcenter 3D workflow</a> · Siemens · 2026-12-10</li>
+        <li><a href="https://acam.at/success-story-fischer-sports/" target="_blank" rel="noopener noreferrer">Success Story: Fischer Sports</a> · ACAM · 2026-12-09</li>
+        <li><a href="https://www.siemens.com/en-us/products/designcenter/" target="_blank" rel="noopener noreferrer">Designcenter product engineering suite</a> · Siemens · 확인 2026-12-14</li>
+        <li><a href="https://www.siemens.com/en-us/products/teamcenter/" target="_blank" rel="noopener noreferrer">Teamcenter PLM software</a> · Siemens · 확인 2026-12-14</li>
+        <li><a href="https://www.siemens.com/en-us/products/simcenter/offerings/" target="_blank" rel="noopener noreferrer">Simcenter product offerings</a> · Siemens · 확인 2026-12-14</li>
+        <li><a href="https://www.fischersports.com/" target="_blank" rel="noopener noreferrer">Fischer Sports official website</a> · Fischer Sports · 확인 2026-12-14</li>
+        <li><a href="https://contact.siemens.com/en/kr/" target="_blank" rel="noopener noreferrer">Siemens contacts — Korea</a> · Siemens · 확인 2026-12-14</li>
+      </ol>
+    </section>
+
+    <footer class="newsFooter"><p>작성자 김남인 · 선행제어기술팀 미래기술파트</p></footer>
+  </div></article>
+</details>
+
+
+
+<details class="staticReport" id="static-261213">
   <summary><span class="staticDate">12.13</span><span class="staticTitle">PSS E 전력망 모델에 PSCAD 마이크로초 해석을 더하는 전기 디지털 트윈 구조</span><span class="staticAxis">전기·제어</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">PSCAD</span><span class="tag">Gridscale X PSS E</span><span class="tag">EMT 해석</span><span class="tag">전력 디지털 트윈</span><span class="tag">인버터 계통연계</span></div><p>Siemens는 대규모 전력망의 안정도를 계산하는 Gridscale X PSS E에 PSCAD의 마이크로초급 전자기 과도해석을 더해, 인버터·변압기·보호장치의 빠른 현상과 전체 계통 영향을 한 전기 디지털 트윈에서 다루는 계획을 발표했습니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -9478,7 +9648,8 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
     reports.push({"id":"261211","date":"2026-12-11","title":"물리 디지털 트윈에서 Climatix 제어코드를 자동 생성해 냉각설비를 가상시운전하는 구조","axis":"PC 제어","category":"디지털 트윈 기반 제어개발","tags":["Simcenter Amesim","Twin Activate","Climatix","자동 코드생성","가상시운전"],"summary":"Siemens는 AI 데이터센터의 열·유체 디지털 트윈과 제어모델을 폐루프로 검증한 뒤 동일 모델에서 ST 기능블록을 생성해 Climatix 제어기에 배포하는 흐름을 공개했습니다.","discovery":"10개 AI 연산랙과 354개 입출력의 물리 디지털 트윈에서 제어모델을 검증하고 같은 모델을 Climatix용 ST 기능블록으로 생성해 실제 제어기와 가상시운전하는 구조","why":"12월 9일 공식자료는 모델검토를 넘어 코드생성 형식, 대상 제어기, OPC UA 연결과 시험신호 수를 공개해 수동 PLC 재작성과 구분되는 제어개발 변화를 구체화했습니다.","study":"Simcenter Amesim, Twin Activate, Automation Connect, Climatix, FMI 3.0, OPC UA, ST 기능블록, 354개 입출력, MiL, SiL, HiL, 액체냉각","companies":"Siemens Digital Industries Software는 물리·제어모델과 자동화 연결도구를, 한국지멘스 스마트 인프라는 Climatix와 냉난방공조 자동화의 국내 상담·기술지원 경로를 제공합니다.","poc":"10·50·100% 열부하와 고장조건에서 온도·유량·압력, 통신지연, 태스크 주기, CPU·메모리, 절체시간과 가상·실제 편차를 측정합니다.","caution":"공개 내용: 랙 10대, 354개 입출력, ST 코드생성, OPC UA 가상시운전. 현장 확인: 지원 블록, 모델오차, 태스크 주기, 제어기 자원과 통신지연.","source_use":"12월 9일 Siemens 제어배포 흐름을 최신 근거로 삼고 11월 물리기반 AI, 10월 5.22MW 모델과 Practicon의 50개 현장시험을 구조·사례 보조근거로 구분","sourceCount":8,"weekly":{"topic":"디지털 트윈 제어코드 생성","change":"가상시험한 제어모델에서 현장용 기능블록을 바로 만듭니다.","check":"부하·고장별 모델편차와 제어주기·통신지연을 잽니다."}});
         reports.push({"id":"261212","date":"2026-12-12","title":"ABB 로봇과 청색 레이저 금속 적층을 한 셀에 묶어 현장에서 부품을 제작·보수하는 구조","axis":"로봇·PC 제어","category":"로봇 기반 금속 적층제조","tags":["Meltio Robot Cell","ABB IRB 4600","Wire-LMD","현장 보수","로봇 적층제조"],"summary":"ABB Robotics와 Meltio는 산업용 로봇, 2축 포지셔너, 청색 레이저 적층 헤드, 경로 소프트웨어와 차폐실을 한 셀에 묶어 신규 부품 제작과 마모부 보수를 수행합니다.","discovery":"ABB IRB 4600, 2축 포지셔너, 1,000W 청색 레이저 적층 헤드, 경로 소프트웨어와 레이저 차폐실을 자립형 셀로 표준화해 신규 제작·보수·형상 추가를 한 장비에서 실행하는 구조","why":"12월 8일 ABB 공식자료는 로봇 적층의 개별 통합을 넘어 장치명, 제어 소프트웨어, 안전경계와 3일에서 최단 3시간으로 단축한 현장형 셀 구성을 공개했습니다.","study":"Wire-LMD, DED, ABB IRB 4600, 2축 포지셔너, Meltio Engine Blue, Meltio Space, 청색 레이저, 용융풀 관찰, 비파괴검사, 안전 인터록","companies":"ABB Robotics는 로봇·포지셔너와 제어계를, Meltio는 적층 헤드·경로 소프트웨어와 셀을, FORCE Automation은 미국형 턴키 셀 통합을 제공합니다.","poc":"직선·원호·경사면 시험편에서 비드 치수·기공·경도·인장, 명령과 실제 신호 지연, 용융풀 영상, 안전정지시간과 후공정 포함 총납기를 측정합니다.","caution":"공개 내용: 장치 구성, 지원 금속군, 신규 제작·보수 기능과 공급사 시간수치. 현장 확인: 부품별 총납기, 후가공, 재료품질, 제어동기와 안전정지시간.","source_use":"12월 8일 ABB 고객사례를 최신 근거로 삼고 9월 2일 Meltio 발표, 제품 사양, 적용사례와 한국 접촉경로를 구조·수치 보조근거로 구분","sourceCount":8,"weekly":{"topic":"현장형 로봇 금속 적층","change":"개별 통합 대신 제작·보수 장치를 한 셀로 표준화합니다.","check":"비드 품질·신호지연·안전정지·총납기를 함께 잽니다."}});
         reports.push({"id":"261213","date":"2026-12-13","title":"PSS E 전력망 모델에 PSCAD 마이크로초 해석을 더하는 전기 디지털 트윈 구조","axis":"전기·제어","category":"다중시간축 전력 시뮬레이션","tags":["PSCAD","Gridscale X PSS E","EMT 해석","전력 디지털 트윈","인버터 계통연계"],"summary":"Siemens는 대규모 전력망의 안정도를 계산하는 PSS E에 PSCAD의 마이크로초급 전자기 과도해석을 더해 인버터·변압기·보호장치의 빠른 현상과 전체 계통 영향을 함께 다루는 계획을 발표했습니다.","discovery":"최대 20만 버스의 PSS E 계통모델과 PSCAD의 마이크로초급 인버터·변압기 모델이 E-Tran Plus를 통해 각 시간단계에서 경계 전압·전류·전력을 교환하는 다중시간축 전기 디지털 트윈","why":"12월 9일 Siemens 발표는 PSCAD 조직 인수와 2027년 상반기 통합계획을 공개해 기존 변환·공동시뮬레이션을 하나의 전력망 소프트웨어 포트폴리오에서 발전시키는 변화를 구체화했습니다.","study":"PSCAD, PSS E, EMT, RMS, EMTDC, E-Tran Plus, 조류계산, 과도안정도, 인버터 제어, 경계값 교환, 전력품질, 보호협조","companies":"한국지멘스와 Siemens Grid Software는 PSS E·E-Tran 제품군을, PSCAD 조직은 EMTDC 기반 전자기 과도모델과 교육·기술지원을 제공합니다.","poc":"동일 고장시각에서 경계 전압·전류·유효·무효전력, 최대 과전압, 돌입전류, 회복시간, 보호동작시각, 경계오차와 계산시간을 측정합니다.","caution":"공개 내용: PSCAD 인수계약, 마이크로초 정밀도, PSS E 사양과 기존 공동시뮬레이션. 현장 확인: 거래종결, 통합로드맵, 모델호환, 경계오차와 계산시간.","source_use":"12월 9일 Siemens 발표와 12월 8일 Manitoba Hydro 원자료를 최신 근거로 삼고 PSS E·PSCAD 사양, Hydro Tasmania 사례와 한국 접촉경로를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"다중시간축 전력 디지털 트윈","change":"대규모 계통해석에 변환기 과도현상을 마이크로초로 겹칩니다.","check":"동일 고장파형에서 경계오차·과전압·연산시간을 잽니다."}});
-    reports.sort((a,b)=>a.date.localeCompare(b.date));
+reports.push({"id":"261214","date":"2026-12-14","title":"연관형 3D 모델을 설계·금형·생산문서에 재사용해 길이변형 시간을 80% 줄인 제조 디지털 스레드","axis":"디지털 트윈·자율제조","category":"설계-생산 데이터 연계","tags":["Fischer Sports","연관형 3D 모델","Designcenter","Teamcenter","Simcenter 3D"],"summary":"Fischer Sports는 스키 길이마다 2D 윤곽을 다시 만들던 설계를 연관형 3D 기준모델로 바꾸고 같은 모델을 금형 가공·조립문서·구조해석에 재사용해 후속 길이변형 설계시간을 최대 80% 줄였습니다.","discovery":"한 연관형 3D 기준모델의 길이·폭·두께와 구성층 매개변수를 바꾸고 같은 개정 데이터를 금형 CAM, CNC, 생산문서와 Simcenter 3D 해석에 재사용하는 제조 디지털 스레드","why":"12월 10일 Siemens·Fischer Sports 자료는 길이별 2D 윤곽 재작성에서 연관형 3D 기준모델 재사용으로 바뀐 과정과 최대 80% 시간단축, Teamcenter 사용자 30명을 공개했습니다.","study":"연관형 3D 모델링, 매개변수 설계, Designcenter, Teamcenter, Simcenter 3D, CAD, CAM, CNC, PLM, 디지털 스레드, 복합재 적층, 제품개정","companies":"한국지멘스는 Designcenter·Teamcenter·Simcenter의 국내 상담을 제공하고 ACAM은 Fischer Sports의 설계-제조 데이터 연계를 지원했습니다.","poc":"기본형과 길이변형 세 종류에서 모델·금형경로·문서·해석 갱신시간, 수동수정·변경누락, CMM 형상편차와 강성·접착 편차를 기존 2D 방식과 비교합니다.","caution":"공개 내용: 최대 80% 길이변형 시간단축, 30명 공통 데이터 원본, 금형·CNC·문서·해석 재사용. 현장 확인: 기준시간·표본 수, 변경전파 정확도와 실물 품질편차.","source_use":"12월 10일 Siemens 발표와 12월 9일 ACAM 공동사례를 최신 근거로 삼고 Designcenter·Teamcenter·Simcenter 공식자료와 국내 접촉경로를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"설계·생산 재사용형 3D 모델","change":"크기별 재작성 대신 한 연관모델을 금형·문서까지 재사용합니다.","check":"형상갱신·금형경로·문서개정과 실제 제작편차를 잽니다."}});
+        reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
       "260914": {
@@ -9839,7 +10010,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
