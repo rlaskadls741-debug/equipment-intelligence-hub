@@ -151,7 +151,124 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261216" open>
+<details class="staticReport" id="static-261217" open>
+<summary><span class="staticDate">12.17</span><span class="staticTitle">외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver</span><span class="staticAxis">PC 제어·로봇·인공지능 제어</span></summary>
+<div class="staticMeta"><div class="tags"><span class="tag">OmniCore RobotDriver</span><span class="tag">ROS 2</span><span class="tag">C++</span><span class="tag">Python</span><span class="tag">EGMC</span></div><p>ABB는 C++·Python·공식 ROS 2 드라이버에서 OmniCore 로봇의 위치·명령을 실시간 스트리밍하고, 고주기 피드백을 AI 학습데이터로 회수하는 RobotDriver를 12월 15일 공개했습니다.</p></div>
+<article class="reportBody staticContent"><div class="newsArticle">
+<header class="newsHeader"><p class="newsKicker">외부 AI PC-산업용 로봇 실시간 제어 · 2026-12-17</p><h2>외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver</h2>
+<p class="newsLead">ABB Robotics는 2026년 12월 15일 OmniCore RobotDriver를 공개했습니다. 새 클라이언트 라이브러리는 C++와 Python 인터페이스, 공식 ROS 2 드라이버를 통해 외부 PC의 원격조작·모델추론 소프트웨어가 OmniCore 기반 산업용 로봇과 협동로봇에 위치·명령을 보내고 고주기 위치 피드백을 받을 수 있게 합니다. 통신은 Externally Guided Motion and Command를 사용하며, 수집한 실제 동작데이터는 로봇 AI 모델 학습에 다시 사용할 수 있습니다. 기존에는 전용 RAPID 프로그램, 공급사별 도구 또는 제3자 ROS 연동과 EGM 통신을 별도로 구성했다면, RobotDriver는 외부 AI 개발도구와 산업용 모션·센서·안전·경로계획 기능 사이에 ABB가 지원하는 공통 개발 계층을 추가했습니다.</p></header>
+
+<section class="newsSection"><h3>오늘 전체 흐름과 선정 이유</h3>
+<p>최근 24시간과 1주일의 공식자료에서는 로봇 AI 모델 자체보다 외부 개발도구가 산업용 제어기에 안전하게 명령을 전달하고 실제 동작데이터를 되받는 접점이 구체화됐습니다. ABB는 12월 15일 RobotDriver를 발표하면서 C++·Python·ROS 2, 원격조작, 모델추론과 OmniCore의 위치·명령 스트리밍을 한 제품범위로 묶었습니다. 이는 단일 로봇 신제품이나 일반적인 AI 모델 비교가 아니라 PC 제어 소프트웨어와 산업용 모션 제어기의 책임 경계를 다시 정한 구조 변화입니다.</p>
+<p><strong>확인된 사실:</strong> ABB는 RobotDriver가 OmniCore 기반 산업용 로봇과 협동로봇을 지원하고, EGMC로 위치와 명령을 실시간 교환하며 고주기 피드백을 기록한다고 밝혔습니다. OmniCore 제어기는 모션, 힘·센서 제어, 안전과 자동 경로계획 기능을 제공합니다. 기존 EGM 제품사양은 위치 스트림과 위치유도를 4ms 주기로 처리하고, 위치유도 제어지연을 로봇 종류에 따라 10~20ms로 제시합니다. 이 수치는 RobotDriver의 EGMC 보장값이 아니라 기반 기능을 이해하기 위한 EGM 기준입니다.</p>
+<p><strong>공급사 주장:</strong> C++·Python·ROS 2 사용자가 단일 개발 계층에서 실제 로봇데이터를 만들고 피지컬 AI 응용을 빠르게 확장할 수 있다는 효과는 ABB의 제품 설명입니다. <strong>작성자 해석:</strong> 현장 PC 제어팀이 먼저 확인할 변화는 자연어 명령이 아니라 외부 PC가 보낸 위치참조, OmniCore가 실행한 실제위치와 카메라·힘센서 데이터가 같은 시간축으로 저장되는지입니다. 통신지연과 패킷누락이 발생할 때 로봇이 어떤 제한·정지 상태로 전환되는지도 제품 도입 전에 수치로 확인해야 합니다.</p>
+<p>신기술성은 기존 EGM을 새 이름으로 바꾼 데 있지 않습니다. ABB는 과거에 EGM 저수준 인터페이스와 제3자 ROS 연동을 각각 제공했습니다. 이번에는 네이티브 C++·Python, 공식 ROS 2 드라이버, 원격조작·학습정책·에이전트 명령, 실제 동작데이터 수집을 RobotDriver라는 공식 클라이언트 계층으로 결합했습니다. AI 연구용 코드가 산업용 로봇의 모션·센서·안전 기능과 만나는 도구 경계가 명확해졌다는 점을 선정 이유로 삼았습니다.</p></section>
+
+<section class="newsSection"><h3>주요 기술과 작동 과정</h3>
+<ol>
+<li><strong>작업목표와 센서입력 수집:</strong> 외부 AI PC는 카메라, 원격조작 장치 또는 작업지시에서 목표자세와 동작순서를 계산합니다. ROS 2 노드나 C++·Python 응용프로그램이 이 입력을 처리합니다.</li>
+<li><strong>RobotDriver 명령 생성:</strong> 클라이언트 라이브러리는 모델출력이나 조작자의 입력을 OmniCore가 처리할 위치·명령 메시지로 변환합니다. 공식 ROS 2 드라이버는 인식·계획 노드와 로봇 제어기의 연결점을 제공합니다.</li>
+<li><strong>EGMC 실시간 교환:</strong> 외부 PC는 EGMC를 통해 위치와 명령을 스트리밍하고 OmniCore는 실제 로봇 상태를 고주기 피드백으로 돌려줍니다. 개발자는 지령과 실제동작의 차이를 기록할 수 있습니다.</li>
+<li><strong>산업용 제어기 실행:</strong> OmniCore는 로봇 모션, 힘·센서 처리, 안전기능과 자동 경로계획을 수행합니다. 외부 AI가 작업목표를 만들더라도 산업용 제어기의 실행기능을 거쳐 로봇이 움직입니다.</li>
+<li><strong>동작데이터 기록:</strong> PC는 지령위치, 실제위치, 속도, 작업성공·실패, 카메라와 조작입력을 같은 작업번호로 저장합니다. ABB는 이 피드백을 자체 AI 모델 학습에 사용할 수 있다고 설명합니다.</li>
+<li><strong>모델 재학습과 재배포:</strong> 실패·개입 구간을 선별해 모델을 다시 학습한 뒤 동일 시험조건에서 비교합니다. 새 모델의 성공률뿐 아니라 추종오차, 지연, 충돌·정지와 주기시간을 함께 평가합니다.</li>
+</ol>
+
+<figure class="techVisual" aria-labelledby="visual-261217-title"><h4 id="visual-261217-title">그림 1. 개별 EGM·제3자 연동과 공식 RobotDriver 계층 비교</h4>
+<p>왼쪽은 RAPID, 제3자 ROS 연결과 EGM 메시지 처리를 프로젝트마다 따로 구성합니다. 오른쪽은 ABB 공식 C++·Python·ROS 2 인터페이스가 원격조작·모델추론과 OmniCore의 EGMC 스트림을 공통 계층에서 연결합니다.</p>
+<div class="techVisualScroll"><svg viewBox="0 0 1080 520" role="img" aria-labelledby="svg-261217-title svg-261217-desc">
+<title id="svg-261217-title">기존 개별 연동과 ABB OmniCore RobotDriver 공식 계층 비교</title><desc id="svg-261217-desc">기존 구조에서는 외부 PC가 제3자 ROS 드라이버, EGM 메시지 처리와 RAPID 프로그램을 개별 통합합니다. 새 구조에서는 C++, Python과 공식 ROS 2 드라이버가 원격조작·AI 추론을 EGMC 위치·명령 스트림으로 변환하고 OmniCore가 모션·센서·안전·경로계획을 실행하며 고주기 피드백을 PC에 돌려줍니다.</desc>
+<defs><marker id="arr261217" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="20" y="24" width="500" height="460" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/><rect x="560" y="24" width="500" height="460" rx="20" fill="#eef8f6" stroke="#168c80" stroke-width="2"/>
+<text x="270" y="62" text-anchor="middle" font-size="21" font-weight="800">기존: 프로젝트별 개별 통합</text><text x="810" y="62" text-anchor="middle" font-size="21" font-weight="800">새 구조: ABB 공식 RobotDriver 계층</text>
+<g fill="#fff" stroke="#c98542" stroke-width="2"><rect x="55" y="105" width="150" height="72" rx="12"/><rect x="330" y="105" width="150" height="72" rx="12"/><rect x="55" y="250" width="150" height="72" rx="12"/><rect x="330" y="250" width="150" height="72" rx="12"/></g>
+<g font-size="14" text-anchor="middle"><text x="130" y="133">AI·비전 PC</text><text x="130" y="157">프로젝트 코드</text><text x="405" y="133">제3자 ROS</text><text x="405" y="157">드라이버 관리</text><text x="130" y="278">EGM 메시지</text><text x="130" y="302">개별 구현</text><text x="405" y="278">RAPID·제어기</text><text x="405" y="302">별도 설정</text></g>
+<g stroke="#c98542" stroke-width="3" marker-end="url(#arr261217)"><line x1="205" y1="141" x2="325" y2="141"/><line x1="405" y1="177" x2="405" y2="245"/><line x1="330" y1="286" x2="210" y2="286"/></g>
+<text x="270" y="390" text-anchor="middle" font-size="15" font-weight="700">프로젝트마다 인터페이스·버전·로그 재구성</text>
+<g fill="#fff" stroke="#168c80" stroke-width="2"><rect x="625" y="88" width="370" height="66" rx="12"/><rect x="625" y="190" width="370" height="92" rx="14"/><rect x="625" y="330" width="370" height="86" rx="14"/></g>
+<text x="810" y="115" text-anchor="middle" font-size="15">원격조작 · 모델추론 · AI 에이전트</text><text x="810" y="138" text-anchor="middle" font-size="13">C++ · Python · ROS 2</text>
+<text x="810" y="219" text-anchor="middle" font-size="17" font-weight="800">OmniCore RobotDriver</text><text x="810" y="244" text-anchor="middle" font-size="13">공식 클라이언트 · EGMC 위치·명령 · 고주기 피드백</text><text x="810" y="267" text-anchor="middle" font-size="13">지령·실제동작 데이터 기록</text>
+<text x="810" y="358" text-anchor="middle" font-size="16" font-weight="800">OmniCore + 산업용 로봇</text><text x="810" y="384" text-anchor="middle" font-size="13">모션 · 힘·센서 · 안전 · 자동 경로계획</text><text x="810" y="405" text-anchor="middle" font-size="13">실행 결과를 외부 PC에 환류</text>
+<g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261217)"><line x1="810" y1="154" x2="810" y2="185"/><line x1="810" y1="282" x2="810" y2="325"/></g>
+</svg></div><figcaption>직접 제작한 설명도 · 실제 배치도 아님. 구성요소와 연결관계는 ABB의 2026년 12월 15일 발표와 OmniCore RobotDriver 제품자료를 따랐습니다.</figcaption></figure>
+</section>
+
+<section class="newsSection"><h3>기존 방식과 달라진 점</h3>
+<p>기존 ABB 로봇 제어는 RAPID 프로그램과 RobotStudio를 중심으로 구성하고, 외부 센서가 빠르게 위치를 보정할 때 EGM을 별도 설정했습니다. ROS 사용자는 제3자 드라이버와 메시지 변환, 버전호환과 오류처리를 프로젝트 단위로 관리했습니다. RobotDriver는 C++·Python API와 공식 ROS 2 드라이버를 같은 제품으로 제공해 외부 PC가 위치·명령 스트림과 로봇 피드백에 접근하는 경로를 통일합니다.</p>
+<p>또한 외부 제어의 목적이 센서보정에서 AI 데이터 순환으로 넓어졌습니다. EGM은 위치 스트림, 위치유도와 경로보정을 제공해 레이저용접, 빈피킹, 비주얼 서보잉에 사용됐습니다. RobotDriver는 원격조작과 학습정책이 로봇을 구동하고, 그때의 실제 동작을 모델 학습자료로 회수하도록 개발자 계층을 확장했습니다. 외부 AI는 작업목표와 참조값을 만들고 OmniCore는 산업용 모션·센서·안전 기능을 실행하는 역할분담입니다.</p>
+<h4>장점</h4><ul>
+<li>C++·Python·ROS 2 사용자가 공식 인터페이스를 사용하므로 프로젝트별 제3자 드라이버와 메시지 변환의 유지범위를 줄일 수 있습니다.</li>
+<li>지령과 실제위치의 고주기 피드백을 작업·센서 데이터와 함께 저장하면 원격조작 데이터와 학습정책의 오차를 같은 시간축에서 분석할 수 있습니다.</li>
+<li>OmniCore의 모션·힘·센서·안전·경로계획 기능을 유지하면서 외부 AI 도구를 단계적으로 연결할 수 있습니다.</li>
+</ul><hr><h4>한계</h4><ul>
+<li>RobotDriver의 정확한 EGMC 주기, 지터, 명령 제한, 지원 운영체제·로봇 목록과 라이선스 조건은 공개 발표에서 정량화되지 않았습니다.</li>
+<li>기존 EGM의 4ms·10~20ms 수치는 RobotDriver 전체 구성의 보장값으로 바로 적용할 수 없으며 PC·네트워크·모델추론 시간을 포함해 다시 측정해야 합니다.</li>
+<li>외부 AI가 생성한 목표가 잘못되면 산업용 제어기의 안전기능과 별개로 품질불량·불필요한 정지가 발생할 수 있으므로 명령범위와 작업상태를 제한해야 합니다.</li>
+</ul></section>
+
+<section class="newsSection"><h3>실제 적용 사례와 현장 적용</h3>
+<p>RobotDriver 자체의 고객 생산사례는 12월 15일 발표에 포함되지 않았습니다. 다만 기반인 EGM은 ABB의 High Speed Alignment에 적용돼 PC 비전이 이동 중인 로봇 위치를 보정합니다. ABB 제품자료는 전자부품 정렬에서 정확도 0.01~0.02mm, 배치시간 8시간에서 1시간, 속도 70%와 정확도 50% 향상을 제시합니다. 이 사례는 외부 PC의 카메라·비전 연산이 로봇 제어기에 위치참조를 보내는 기존 산업 적용범위를 보여줍니다. RobotDriver는 같은 외부 유도 계열을 원격조작·AI 추론과 데이터 학습까지 넓힌 최신 개발계층입니다.</p>
+<h4>당사 공정·PC 제어와 연결해 볼 부분</h4>
+<p>일반 제조공정에서는 작업물 위치가 매번 달라지는 빈피킹이나 카메라 기반 정렬을 시험대상으로 삼을 수 있습니다. 외부 PC는 카메라 좌표, 추론모델의 목표자세와 로봇 지령을 생성하고, RobotDriver는 OmniCore에 위치·명령을 전달합니다. PC 기록기는 모델버전, 영상시각, 지령위치, 실제위치, 제어기 상태와 작업판정을 동일한 작업번호로 저장합니다. 기존 고정경로 또는 RAPID 기반 보정과 비교해 주기시간, 위치오차, 수동개입과 복구시간을 측정하면 외부 AI 제어의 이득과 비용을 분리할 수 있습니다.</p>
+<p><strong>공개 내용:</strong> C++·Python·공식 ROS 2 인터페이스, EGMC 위치·명령 스트리밍, 고주기 피드백과 AI 학습데이터 생성입니다. <strong>현장 확인:</strong> RobotDriver의 실제 주기·지터, 명령범위, 시간동기, 네트워크 단절 동작, 지원 로봇·운영체제·라이선스와 안전정지 거리입니다.</p>
+
+<figure class="techVisual" aria-labelledby="visual-261217-test-title"><h4 id="visual-261217-test-title">그림 2. 외부 AI PC-OmniCore 사전검증 장치와 측정 위치</h4>
+<p>카메라와 원격조작 입력을 PC에서 처리한 뒤 RobotDriver를 통해 OmniCore로 보냅니다. PC 송신, 네트워크, 제어기 수신·실행과 로봇 실제위치에서 각각 시각과 오차를 기록합니다.</p>
+<div class="techVisualScroll"><svg viewBox="0 0 1080 410" role="img" aria-labelledby="svg-261217-test-title svg-261217-test-desc">
+<title id="svg-261217-test-title">ABB OmniCore RobotDriver 현장 사전검증 장치와 측정 위치</title><desc id="svg-261217-test-desc">카메라와 원격조작 장치가 AI PC에 입력을 제공합니다. PC의 C++, Python 또는 ROS 2 응용프로그램과 RobotDriver가 EGMC 위치·명령을 네트워크로 OmniCore에 보내고, 제어기는 산업용 로봇을 움직입니다. 네트워크 탭과 기록기는 송신시각, 수신시각, 실제위치, 안전상태와 작업결과를 함께 저장합니다.</desc>
+<defs><marker id="arr261217b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<g fill="#fff" stroke="#315f8d" stroke-width="2"><rect x="20" y="55" width="170" height="92" rx="14"/><rect x="220" y="55" width="210" height="92" rx="14"/><rect x="460" y="55" width="165" height="92" rx="14"/><rect x="655" y="55" width="175" height="92" rx="14"/><rect x="860" y="55" width="195" height="92" rx="14"/></g>
+<g font-size="14" text-anchor="middle"><text x="105" y="83">카메라·조작기</text><text x="105" y="108">영상·목표·사람입력</text><text x="325" y="83">외부 AI PC</text><text x="325" y="107">C++·Python·ROS 2</text><text x="325" y="130">RobotDriver</text><text x="542" y="83">네트워크 탭</text><text x="542" y="108">지연·누락 기록</text><text x="742" y="83">OmniCore</text><text x="742" y="108">모션·센서·안전</text><text x="957" y="83">산업용 로봇</text><text x="957" y="108">실제위치·작업결과</text></g>
+<g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261217b)"><line x1="190" y1="101" x2="215" y2="101"/><line x1="430" y1="101" x2="455" y2="101"/><line x1="625" y1="101" x2="650" y2="101"/><line x1="830" y1="101" x2="855" y2="101"/></g>
+<g font-size="13" text-anchor="middle"><text x="205" y="207">① 영상·조작 입력시각</text><text x="445" y="241">② 지령 생성·송신주기</text><text x="640" y="275">③ 왕복지연·지터·누락</text><text x="845" y="309">④ 추종오차·정지거리</text></g>
+<path d="M957 147 V352 H325 V152" fill="none" stroke="#a86d16" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arr261217b)"/><text x="640" y="382" text-anchor="middle" font-size="13">⑤ 모델버전·지령·실제위치·안전상태·성공판정을 동일 작업번호로 환류</text>
+</svg></div><figcaption>직접 제작한 시험 설명도 · 실제 배치도 아님. 장치관계는 ABB 공식자료를 따르고, 측정 위치와 합격기준은 현장 비교시험을 위한 작성자 제안입니다.</figcaption></figure>
+
+<h4>사전검증 순서</h4><ol>
+<li><strong>기준동작 고정:</strong> 6축 로봇이 규격부품 10종을 카메라로 찾아 지정지점에 놓는 작업을 구성합니다. 고정경로 방식으로 각 부품을 30회 처리해 성공률, 주기시간과 위치오차를 기록합니다.</li>
+<li><strong>시간축 정렬:</strong> PC, 네트워크 기록기와 OmniCore 시계를 동기화합니다. 영상시각, 지령번호, 제어기 수신시각과 실제위치 피드백이 한 작업번호로 연결되는지 1,000개 패킷으로 확인합니다.</li>
+<li><strong>스트림 성능 측정:</strong> EGM 사양의 4ms를 참고 시험조건으로 두되 RobotDriver가 지원하는 범위를 ABB와 먼저 확정합니다. 10분 동안 평균·95·99백분위 지연, 지터, 누락과 순서역전을 측정합니다.</li>
+<li><strong>추종·품질 시험:</strong> 목표자세를 30회씩 변경해 지령-실제위치 오차, 정착시간, 작업성공률과 주기시간을 기존 방식과 비교합니다. 카메라 가림과 반사광 조건은 별도 시험으로 분리합니다.</li>
+<li><strong>장애·안전 시험:</strong> 네트워크를 100ms·500ms·2초씩 차단하고 PC 프로세스를 강제종료합니다. 명령중단, 로봇 제한·정지, 최대이동거리, 오류코드와 재시작 조건을 기록합니다.</li>
+<li><strong>학습 환류 시험:</strong> 실패·사람개입 구간만 골라 모델을 재학습합니다. 모델버전 하나만 바꾸고 같은 입력순서로 반복해 성공률 향상이 지연·충돌·주기시간 증가와 맞바뀌지 않는지 확인합니다.</li>
+</ol></section>
+
+<section class="newsSection"><h3>관련 업체와 국내 접촉 경로</h3>
+<p><a href="https://www.abb.com/kr/ko" target="_blank" rel="noopener noreferrer"><strong>ABB Korea</strong></a>는 국내 전기·자동화 제품과 서비스의 공식 접점을 제공합니다. ABB Robotics 관련 문의는 로봇 전용 창구로 연결되므로 RobotDriver 지원 로봇, EGMC 옵션, 라이선스와 국내 시험지원 범위를 요청해야 합니다.</p>
+<p><a href="https://www.abb.com/global/en/areas/robotics/contact-us" target="_blank" rel="noopener noreferrer"><strong>ABB Robotics 한국 지원센터</strong></a>는 한국 지역 로봇 기술·서비스 문의를 접수합니다. 공식 연락처에는 contact.center.kr@abbrobotics.com, kr-robotics.contact.center@abb.com과 무료전화 0079-814-800-0410이 게시돼 있습니다.</p>
+</section>
+
+<details class="termBox"><summary>용어 설명</summary><dl>
+<dt>AI · Artificial Intelligence</dt><dd>영상·센서와 작업지시에서 로봇 목표자세 또는 행동순서를 계산하는 인공지능입니다.</dd>
+<dt>PC · Personal Computer</dt><dd>카메라·원격조작 입력, AI 추론, RobotDriver와 시험기록을 실행하는 외부 컴퓨터입니다.</dd>
+<dt>API · Application Programming Interface</dt><dd>외부 PC 프로그램이 RobotDriver 기능과 데이터를 호출하는 응용프로그램 인터페이스입니다.</dd>
+<dt>ROS 2 · Robot Operating System 2</dt><dd>인식, 계획, 제어와 장치 드라이버를 노드와 메시지로 연결하는 공개 로봇 소프트웨어 체계입니다.</dd>
+<dt>C++</dt><dd>RobotDriver가 네이티브 인터페이스를 제공하는 프로그래밍 언어의 공식 명칭입니다.</dd>
+<dt>Python</dt><dd>RobotDriver와 AI·에이전트 도구를 연결하는 프로그래밍 언어의 공식 명칭입니다.</dd>
+<dt>EGMC · Externally Guided Motion and Command</dt><dd>외부 PC와 OmniCore가 위치·명령과 로봇 피드백을 실시간 교환하는 ABB 기능명입니다.</dd>
+<dt>EGM · Externally Guided Motion</dt><dd>외부 장치가 위치 스트림, 위치유도와 경로보정을 수행하도록 하는 ABB 로봇 기능입니다.</dd>
+<dt>UDP · User Datagram Protocol</dt><dd>기존 EGM이 위치데이터를 짧은 주기로 교환할 때 사용하는 비연결형 통신규약입니다.</dd>
+<dt>RAPID</dt><dd>ABB 산업용 로봇 작업과 동작을 작성하는 전용 프로그래밍 언어의 제품명입니다.</dd>
+<dt>OmniCore</dt><dd>ABB 산업용 로봇과 협동로봇의 모션·센서·안전·경로계획을 실행하는 제어기 제품군입니다.</dd>
+<dt>OmniCore RobotDriver</dt><dd>C++·Python·ROS 2에서 OmniCore 로봇의 위치·명령 스트림과 피드백을 다루는 ABB 클라이언트 라이브러리 제품명입니다.</dd>
+<dt>비주얼 서보잉</dt><dd>카메라가 측정한 작업물 위치를 반복해서 로봇 위치참조에 반영하는 제어방식입니다.</dd>
+<dt>피지컬 AI</dt><dd>센서로 실제환경을 인식하고 로봇을 통해 물리적 행동을 수행하는 인공지능입니다.</dd>
+<dt>지터</dt><dd>반복되는 통신 또는 제어주기가 기준시간에서 불규칙하게 흔들리는 정도입니다.</dd>
+</dl></details>
+
+<section class="newsSection"><h3>공식 근거자료</h3><ol>
+<li><a href="https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers" target="_blank" rel="noopener noreferrer">OmniCore RobotDriver 출시와 C++·Python·ROS 2·EGMC 구조</a> · ABB Robotics · 2026-12-15</li>
+<li><a href="https://www.abb.com/global/en/areas/robotics/products/controllers/omnicore/omnicore-robotdriver" target="_blank" rel="noopener noreferrer">OmniCore RobotDriver 제품기능과 개발자 적용범위</a> · ABB Robotics · 확인 2026-12-17</li>
+<li><a href="https://library.e.abb.com/public/7ef11272c7044bff99f2aa2b32541026/3HAC079823%20PS%20OmniCore%20E%20line-en.pdf" target="_blank" rel="noopener noreferrer">OmniCore EGM 4ms 주기·10~20ms 제어지연·제한사항</a> · ABB Robotics · 개정 2025, 확인 2026-12-17</li>
+<li><a href="https://www.abb.com/global/en/areas/robotics/products/software/assembly-software-solutions/high-speed-alignment" target="_blank" rel="noopener noreferrer">PC 비주얼 서보잉 적용사례와 0.01~0.02mm 정렬</a> · ABB Robotics · 확인 2026-12-17</li>
+<li><a href="https://new.abb.com/news/detail/89415/prsrl-abb-launches-breakthrough-robot-alignment-software-increasing-electronics-manufacturing-speed-and-accuracy" target="_blank" rel="noopener noreferrer">High Speed Alignment의 속도·정확도·배치시간 공개값</a> · ABB Robotics · 2022-04-12</li>
+<li><a href="https://www.abb.com/global/en/areas/robotics/contact-us" target="_blank" rel="noopener noreferrer">ABB Robotics 한국 기술·서비스 공식 연락처</a> · ABB Robotics · 확인 2026-12-17</li>
+</ol></section>
+<footer class="newsFooter"><p>작성자 김남인 · 선행제어기술팀 미래기술파트</p></footer>
+</div></article></details>
+
+
+<details class="staticReport" id="static-261216">
 <summary><span class="staticDate">12.16</span><span class="staticTitle">AMR 시운전 수주→10분 미만을 공개한 KUKA AMP 공통 문맥·행동 계층</span><span class="staticAxis">PC 제어·인공지능 제어</span></summary>
 <div class="staticMeta"><div class="tags"><span class="tag">KUKA AMP</span><span class="tag">AMR</span><span class="tag">공통 문맥</span><span class="tag">행동 프리미티브</span><span class="tag">디지털 트윈</span></div><p>KUKA는 12월 15일 AMP가 오하이오 자동차 공장의 정규 운영에서 AMR 임무를 조율하고 있다고 재확인했습니다. 장비별 연동 대신 문맥·행동·데이터를 공통 계층으로 묶어 시운전을 수주에서 10분 미만으로 줄였다는 공급사 측정값을 공개했습니다.</p></div>
 <article class="reportBody staticContent"><div class="newsArticle">
@@ -9923,6 +10040,7 @@ reports.push({"id":"261123","date":"2026-11-23","title":"제어도구 네 종의
 reports.push({"id":"261214","date":"2026-12-14","title":"연관형 3D 모델을 설계·금형·생산문서에 재사용해 길이변형 시간을 80% 줄인 제조 디지털 스레드","axis":"디지털 트윈·자율제조","category":"설계-생산 데이터 연계","tags":["Fischer Sports","연관형 3D 모델","Designcenter","Teamcenter","Simcenter 3D"],"summary":"Fischer Sports는 스키 길이마다 2D 윤곽을 다시 만들던 설계를 연관형 3D 기준모델로 바꾸고 같은 모델을 금형 가공·조립문서·구조해석에 재사용해 후속 길이변형 설계시간을 최대 80% 줄였습니다.","discovery":"한 연관형 3D 기준모델의 길이·폭·두께와 구성층 매개변수를 바꾸고 같은 개정 데이터를 금형 CAM, CNC, 생산문서와 Simcenter 3D 해석에 재사용하는 제조 디지털 스레드","why":"12월 10일 Siemens·Fischer Sports 자료는 길이별 2D 윤곽 재작성에서 연관형 3D 기준모델 재사용으로 바뀐 과정과 최대 80% 시간단축, Teamcenter 사용자 30명을 공개했습니다.","study":"연관형 3D 모델링, 매개변수 설계, Designcenter, Teamcenter, Simcenter 3D, CAD, CAM, CNC, PLM, 디지털 스레드, 복합재 적층, 제품개정","companies":"한국지멘스는 Designcenter·Teamcenter·Simcenter의 국내 상담을 제공하고 ACAM은 Fischer Sports의 설계-제조 데이터 연계를 지원했습니다.","poc":"기본형과 길이변형 세 종류에서 모델·금형경로·문서·해석 갱신시간, 수동수정·변경누락, CMM 형상편차와 강성·접착 편차를 기존 2D 방식과 비교합니다.","caution":"공개 내용: 최대 80% 길이변형 시간단축, 30명 공통 데이터 원본, 금형·CNC·문서·해석 재사용. 현장 확인: 기준시간·표본 수, 변경전파 정확도와 실물 품질편차.","source_use":"12월 10일 Siemens 발표와 12월 9일 ACAM 공동사례를 최신 근거로 삼고 Designcenter·Teamcenter·Simcenter 공식자료와 국내 접촉경로를 보조근거로 구분","sourceCount":8,"weekly":{"topic":"설계·생산 재사용형 3D 모델","change":"크기별 재작성 대신 한 연관모델을 금형·문서까지 재사용합니다.","check":"형상갱신·금형경로·문서개정과 실제 제작편차를 잽니다."}});
     reports.push({"id":"261215","date":"2026-12-15","title":"현장 실증데이터·촉각 부재·기기 인증을 함께 개발하는 DNP-아톰 휴머노이드 실증 구조","axis":"로봇·인공지능 제어","category":"피지컬 AI 현장 실증","tags":["피지컬 AI","휴머노이드","VLA","촉각 필름","기기 인증"],"summary":"DNP와 아톰은 제조·물류 작업의 실기 데이터를 학습에 되돌리고 촉각·외장 부재와 기기 인증·안전한 모델갱신을 같은 실증 과정에서 개발하는 휴머노이드 공동검증 체계를 공개했습니다.","discovery":"운반·피킹·투입·검사의 영상·행동·접촉·운영기록을 VLA 모델, 5지 손과 촉각필름, 개체인증과 안전한 모델갱신에 함께 환류하는 Brain·Body·Trust 공동개발 구조","why":"12월 14일 DNP-아톰 발표는 AI 모델만 고도화하는 기존 접근과 달리 실기 데이터, 내마모·세정 가능한 촉각표피와 부품·모델 인증을 같은 현장실증 범위로 처음 구체화했습니다.","study":"피지컬 AI, 쌍완 이족 휴머노이드, VLA, 5지 손, 원격조작 데이터, 촉각 필름, 기능성 외장, 개체인증, 안전한 모델갱신, FIO랩","companies":"DNP Korea는 기능성 필름·산업재료·정밀부품의 국내 접점을 제공하고 아톰은 쌍완 이족 기체와 VLA 기반모델을 개발합니다.","poc":"물체 10종을 각 30회 운반·피킹·투입·검사해 성공률, 주기시간 95백분위, 재파지·낙하·개입, 접촉감도, 부재마모와 모델갱신 복구시간을 잽니다.","caution":"공개 내용: 공동개발 작업·부재·보안범위와 실증거점. 현장 확인: 가반하중·배터리·안전등급, 작업성공률·주기시간, 촉각해상도와 총운영비.","source_use":"12월 14일 DNP 공식발표를 최신 근거로 삼고 아톰·GENIAC 개발개요, NEDO 선정, FIO랩과 국내 접촉경로를 구조·검증 보조근거로 구분","sourceCount":7,"weekly":{"topic":"두뇌·촉각·인증 통합 휴머노이드","change":"AI만 학습하던 방식에서 기체부재와 인증도 함께 고칩니다.","check":"피킹 30회로 성공률·접촉충격·갱신복구를 잽니다."}});
     reports.push({"id":"261216","date":"2026-12-16","title":"AMR 시운전 수주→10분 미만을 공개한 KUKA AMP 공통 문맥·행동 계층","axis":"PC 제어·인공지능 제어","category":"로봇·설비 공통 제어 계층","tags":["KUKA AMP","AMR","공통 문맥","행동 프리미티브","디지털 트윈"],"summary":"KUKA는 AMP가 오하이오 자동차 공장의 정규 운영에서 AMR 임무를 조율한다고 재확인했습니다. 문맥·행동·데이터를 공통 계층으로 묶어 시운전을 수주에서 10분 미만으로 줄였다는 공급사 측정값을 공개했습니다.","discovery":"AI 에이전트와 AMR·로봇·생산 셀 사이에 공통 문맥, 행동 프리미티브와 텔레메트리 계층을 두고 디지털 트윈 시험부터 현장 배포·환류까지 같은 작업모델을 사용하는 구조","why":"12월 15일 KUKA 결산은 3월 개념 공개와 7월 초기배치를 넘어 AMP가 자동차 공장의 실제 운영을 지원한다고 재확인했고 제품자료는 AMR 시운전 수주→10분 미만을 제시했습니다.","study":"KUKA AMP, AMR, 공통 문맥, 행동 프리미티브, 텔레메트리, 디지털 트윈, 노코드 작업 흐름, KTPO, ERP, WMS","companies":"KUKA Robotics Korea는 산업용 로봇·AMR·생산설비와 AMP 한국어 제품정보, 개발자 접근과 국내 기술서비스 창구를 제공합니다.","poc":"20개 운반임무를 기존 관제와 AMP에 각 30회 배포해 작성·배포시간, 성공률, 주기 95백분위, 오지시, 수동개입과 통신단절 복구시간을 비교합니다.","caution":"공개 내용: 공통 문맥·행동·데이터 계층, KTPO AMR 정규운영, 시운전 수주→10분 미만. 현장 확인: 측정경계, 지원 장비·프로토콜, 동시임무 지연과 총비용.","source_use":"12월 15일 KUKA 공식결산을 최신 근거로 삼고 12월 16일 확인한 제품자료, 7월 KTPO 배치, 3월 기술구조와 국내 제품창구를 보조근거로 구분","sourceCount":5,"weekly":{"topic":"로봇 공통 문맥·행동 계층","change":"장비별 연동 대신 문맥·행동·데이터를 한 계층에서 맞춥니다.","check":"AMR 20개 임무의 배포시간·오지시·복구시간을 잽니다."}});
+reports.push({"id":"261217","date":"2026-12-17","title":"외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver","axis":"PC 제어·로봇·인공지능 제어","category":"외부 AI PC-산업용 로봇 실시간 제어","tags":["OmniCore RobotDriver","ROS 2","C++","Python","EGMC"],"summary":"ABB는 C++·Python·공식 ROS 2 드라이버에서 OmniCore 로봇의 위치·명령을 실시간 스트리밍하고 고주기 피드백을 AI 학습데이터로 회수하는 RobotDriver를 공개했습니다.","discovery":"외부 원격조작·모델추론 도구와 산업용 OmniCore 제어기 사이에 C++·Python·공식 ROS 2 클라이언트 계층을 두고 EGMC 지령과 실제동작 피드백을 함께 교환하는 구조","why":"12월 15일 ABB 발표는 기존 EGM·제3자 ROS 연동을 개별 구성하던 방식에서 네이티브 인터페이스, 공식 ROS 2, 원격조작·AI 추론과 학습데이터 수집을 한 RobotDriver 제품으로 결합했습니다.","study":"OmniCore RobotDriver, ROS 2, C++, Python, EGMC, EGM, RAPID, UDP, 고주기 피드백, 비주얼 서보잉, 피지컬 AI","companies":"ABB Korea와 ABB Robotics 한국 지원센터는 RobotDriver 지원 로봇, EGMC 옵션, 라이선스와 국내 시험지원 범위를 안내합니다.","poc":"부품 10종을 각 30회 처리하며 PC 지령-실제위치 지연·지터·누락, 추종오차, 성공률, 주기시간과 통신차단 정지거리를 기존 경로와 비교합니다.","caution":"공개 내용: C++·Python·공식 ROS 2, EGMC 위치·명령 스트림과 피드백. 현장 확인: RobotDriver 주기·지터, 명령제한, 지원 로봇·운영체제·라이선스와 안전정지 거리.","source_use":"12월 15일 ABB 출시자료를 최신 근거로 삼고 제품페이지, OmniCore EGM 사양, 비주얼 서보잉 적용사례와 한국 지원창구를 구조·수치·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"외부 AI PC의 로봇 실시간 제어","change":"전용 로봇 코드 밖에서 위치·명령과 학습데이터를 주고받습니다.","check":"4ms 기준 위치지령의 지연·누락·정지거리를 잽니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -10284,7 +10402,7 @@ reports.push({"id":"261214","date":"2026-12-14","title":"연관형 3D 모델을 
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
