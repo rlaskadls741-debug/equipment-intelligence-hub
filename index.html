@@ -151,7 +151,138 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261217" open>
+<details class="staticReport" id="static-261218" open>
+<summary><span class="staticDate">12.18</span><span class="staticTitle">AI 에이전트가 로봇·센서를 공통 안전명령으로 다루는 Model Hardware Standard</span><span class="staticAxis">인공지능 제어·산업용 통신·로봇</span></summary>
+<div class="staticMeta"><div class="tags"><span class="tag">MHS</span><span class="tag">물리 AI</span><span class="tag">장치 검색</span><span class="tag">로컬 안전제어</span><span class="tag">다중 로봇</span></div><p>Arm·Anthropic·HHMI Janelia는 서로 다른 로봇과 센서가 기능·명령·안전한계를 같은 형식으로 공개하고, AI 에이전트가 허가된 동작만 요청하도록 MHS를 산업 자동화까지 확장했습니다.</p></div>
+<article class="reportBody staticContent"><div class="newsArticle">
+<header class="newsHeader"><p class="newsKicker">다기종 장치용 AI 제어 표준 · 2026-12-18</p><h2>AI 에이전트가 로봇·센서를 공통 안전명령으로 다루는 Model Hardware Standard</h2>
+<p class="newsLead">Arm과 Anthropic은 2026년 12월 16일 Model Hardware Standard의 적용범위를 과학장비에서 로봇·산업 자동화·클라우드로 넓힌다고 발표했습니다. MHS 드라이버는 장치가 할 수 있는 기능, 읽기·쓰기 명령, 운전한계와 안전조건을 공통 형식으로 설명합니다. AI 에이전트는 네트워크에서 장치를 검색하고 허용된 작업을 요청하지만, 빠른 제어주기와 비상정지는 장치 내부 제어기와 안전시스템이 계속 담당합니다. 이번 변화는 장치별 전용 어댑터를 AI가 직접 호출하던 방식에서, 제조사가 다른 장비도 같은 검색·권한·명령 계층으로 다루는 구조로 이동했다는 데 의미가 있습니다.</p></header>
+
+<section class="newsSection"><h3>오늘 전체 흐름과 선정 이유</h3>
+<p>최근 24시간의 주요 공식 발표를 다시 확인했지만 PC 제어와 산업 자동화의 구조를 새로 바꾸는 발표는 12월 16일 MHS 확장안보다 구체적이지 않았습니다. 최근 일주일에는 ABB가 외부 AI PC와 로봇 제어기 사이의 공식 실시간 연결계층을 공개했고, Arm·Anthropic은 그보다 상위에서 제조사가 다른 로봇·센서의 기능을 검색하고 작업을 배분하는 공통 장치계층을 제시했습니다. 오늘은 전날의 단일 로봇 제어경로와 주제가 겹치지 않도록, 다기종 장치 검색·권한·안전명령이라는 후속 구조를 선정했습니다.</p>
+<p><strong>확인된 사실</strong></p><p>MHS는 현재 제한된 연구 미리보기 단계입니다. Arm은 Device Connect의 장치기능 설명, 네트워크 검색·조정, 소유자 권한제어를 MHS에 기여했습니다. Universal Robots는 PolyScope X에서 네 대의 협동로봇을 MHS로 검색하고 한 셀처럼 조정했으며, AWS는 MHS 드라이버가 있는 모의 이동로봇을 Strands 계획 에이전트가 찾아 순찰시키는 종단간 시험을 공개했습니다.</p>
+<p><strong>공급사 주장</strong></p><p>Anthropic은 전용 연동에 수주에서 수개월이 걸리던 장비 연결을 MHS가 수시간 또는 수분으로 줄일 수 있다고 설명합니다. 이 값은 여러 현장의 평균 실적이 아니라 연구 미리보기 참여사에서 관찰한 공급사 설명이므로, 당사 검토에서는 같은 장치목록과 작업절차를 기존 어댑터 방식과 MHS 방식으로 각각 구현해 투입시간을 비교해야 합니다.</p>
+<p><strong>작성자 해석</strong></p><p>MHS의 새 기술성은 자연어 명령이나 일반 안전절차에 있지 않습니다. 장치가 기능·위치·작업구역·허용동작·안전한계를 기계가 읽을 수 있는 형식으로 내보내고, 에이전트가 그 정보를 이용해 장비를 선택하되 실제 운동과 정지는 로컬 제어기가 수행하는 책임분리가 새 결합방식입니다. 공개소스 사양은 2027년 상반기에 추가 공개될 예정이므로, 현재는 표준 채택보다 인터페이스 적합성과 권한차단 성능을 먼저 확인할 단계입니다.</p></section>
+
+<section class="newsSection"><h3>주요 기술과 작동 과정</h3>
+<ol>
+<li><strong>장치 설명:</strong> MHS 드라이버는 로봇·센서·검사기의 측정값, 조정 가능한 항목, 작업기능과 안전한계를 참조파일로 제공합니다. 장치 특성은 자연어 태그와 구조화된 명령으로 함께 기록됩니다.</li>
+<li><strong>네트워크 검색:</strong> AI 에이전트는 위치, 구역, 작업셀과 기능을 기준으로 필요한 장치를 찾습니다. Arm의 Device Connect 기여분은 단일 장치 연결을 여러 장치와 제한된 자원의 네트워크 검색으로 확장합니다.</li>
+<li><strong>권한 확인:</strong> 설비 소유자는 어떤 에이전트가 어느 동작을 요청할 수 있는지 지정합니다. MHS는 읽기와 쓰기 같은 공통 원시명령을 제공하지만, 각 장치는 자체 인터록·작업범위·비상정지 조건을 계속 집행합니다.</li>
+<li><strong>작업 계획과 실행:</strong> 에이전트는 여러 장치의 작업순서를 정하고 MHS, MCP, 명령줄 또는 API를 통해 고수준 작업을 요청합니다. 빠른 운동루프는 네트워크를 왕복하지 않고 장치 가까운 로컬 프로그램이 실행합니다.</li>
+<li><strong>결과 환류:</strong> 장치는 완료 여부가 아니라 센서가 실제로 측정한 결과와 오류상태를 돌려줍니다. 에이전트는 결과를 확인한 뒤 다음 장치를 호출하거나 작업을 중단합니다.</li>
+</ol>
+
+<figure class="techVisual" aria-labelledby="visual-261218-title"><h4 id="visual-261218-title">그림 1. 장치별 전용 연동과 MHS 공통 장치계층 비교</h4>
+<p>왼쪽은 AI 응용프로그램이 제조사별 어댑터와 장치명령을 각각 관리합니다. 오른쪽은 MHS 드라이버가 기능·위치·허용동작·안전한계를 공통 형식으로 제공하고, 장치 내부 제어기와 안전회로가 실제 운동을 집행합니다.</p>
+<div class="techVisualScroll"><svg viewBox="0 0 1080 560" role="img" aria-labelledby="svg-261218-title svg-261218-desc">
+<title id="svg-261218-title">기존 제조사별 전용 연동과 MHS 기반 다기종 장치제어 비교</title><desc id="svg-261218-desc">기존 구조에서는 AI PC가 로봇, 카메라와 센서마다 별도 어댑터, 명령과 오류처리를 구현합니다. MHS 구조에서는 에이전트가 공통 검색과 권한계층에서 장치 기능을 찾고 고수준 작업을 요청하며, MHS 드라이버 아래의 로봇 제어기와 센서 장치가 로컬 제어주기와 안전한계를 집행합니다.</desc>
+<defs><marker id="arr261218" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="20" y="24" width="500" height="500" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/><rect x="560" y="24" width="500" height="500" rx="20" fill="#eef8f6" stroke="#168c80" stroke-width="2"/>
+<text x="270" y="63" text-anchor="middle" font-size="21" font-weight="800">기존: 제조사별 전용 연동</text><text x="810" y="63" text-anchor="middle" font-size="21" font-weight="800">새 구조: MHS 공통 장치계층</text>
+<rect x="90" y="98" width="360" height="64" rx="12" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="270" y="126" text-anchor="middle" font-size="16" font-weight="700">AI PC · 작업 계획</text><text x="270" y="149" text-anchor="middle" font-size="13">장치별 이름·명령·오류를 응용코드에 보관</text>
+<g fill="#fff" stroke="#c98542" stroke-width="2"><rect x="55" y="232" width="130" height="78" rx="12"/><rect x="205" y="232" width="130" height="78" rx="12"/><rect x="355" y="232" width="130" height="78" rx="12"/></g>
+<g font-size="13" text-anchor="middle"><text x="120" y="260">로봇 전용</text><text x="120" y="284">어댑터</text><text x="270" y="260">카메라 전용</text><text x="270" y="284">API</text><text x="420" y="260">센서 전용</text><text x="420" y="284">드라이버</text></g>
+<g stroke="#c98542" stroke-width="3" marker-end="url(#arr261218)"><line x1="210" y1="162" x2="125" y2="226"/><line x1="270" y1="162" x2="270" y2="226"/><line x1="330" y1="162" x2="415" y2="226"/></g>
+<text x="270" y="375" text-anchor="middle" font-size="15" font-weight="700">기능검색·권한·안전표현을 프로젝트마다 재작성</text><text x="270" y="409" text-anchor="middle" font-size="13">장치 추가 시 응용코드와 시험항목 변경</text>
+<rect x="620" y="86" width="380" height="64" rx="12" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="810" y="113" text-anchor="middle" font-size="16" font-weight="700">AI 에이전트 · 작업 계획</text><text x="810" y="137" text-anchor="middle" font-size="13">목표를 기능·위치·구역 조건으로 변환</text>
+<rect x="620" y="190" width="380" height="104" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="810" y="217" text-anchor="middle" font-size="17" font-weight="800">MHS 검색·권한·명령 계층</text><text x="810" y="244" text-anchor="middle" font-size="13">기능 · 위치 · 허용동작 · 안전한계</text><text x="810" y="269" text-anchor="middle" font-size="13">MCP · 명령줄 · API · 코드파일</text>
+<g fill="#fff" stroke="#168c80" stroke-width="2"><rect x="600" y="360" width="130" height="92" rx="12"/><rect x="745" y="360" width="130" height="92" rx="12"/><rect x="890" y="360" width="130" height="92" rx="12"/></g>
+<g font-size="13" text-anchor="middle"><text x="665" y="388">로봇 MHS</text><text x="665" y="410">드라이버</text><text x="665" y="433">로컬 모션·안전</text><text x="810" y="388">카메라 MHS</text><text x="810" y="410">드라이버</text><text x="810" y="433">로컬 촬영·검사</text><text x="955" y="388">센서 MHS</text><text x="955" y="410">드라이버</text><text x="955" y="433">로컬 측정·한계</text></g>
+<g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261218)"><line x1="810" y1="150" x2="810" y2="184"/><line x1="745" y1="294" x2="675" y2="354"/><line x1="810" y1="294" x2="810" y2="354"/><line x1="875" y1="294" x2="945" y2="354"/></g>
+<text x="810" y="493" text-anchor="middle" font-size="14" font-weight="700">에이전트는 작업 요청 · 장치는 제어주기와 안전 집행</text>
+</svg></div><figcaption>직접 제작한 설명도 · 실제 배치도 아님. 구조는 Arm·Anthropic의 2026년 12월 16일 발표와 MHS 연구 미리보기 설명을 따랐습니다.</figcaption></figure>
+</section>
+
+<section class="newsSection"><h3>기존 방식과 달라진 점</h3>
+<p>기존 설비연동은 장치마다 SDK, 통신규약, 태그명과 오류코드가 달라 PC 응용프로그램이 변환계층을 직접 보유했습니다. 장비를 추가하면 기능검색, 권한관리, 로그와 복구절차도 다시 구현했습니다. MHS는 장치별 차이를 없애는 범용 제어기가 아니라, 차이를 드라이버 아래에 두고 위쪽에는 기능·명령·한계를 같은 형식으로 공개합니다.</p>
+<p>MCP가 파일, 데이터베이스와 소프트웨어 도구를 AI 에이전트에 연결한다면 MHS는 물리장치의 측정·조정·작업기능과 안전조건을 다룹니다. MHS는 MCP를 호출방식 중 하나로 사용할 수 있지만, 최종 허용범위는 장치의 MHS 드라이버와 로컬 안전시스템이 결정합니다.</p>
+<p>AWS 시험은 클라우드 계획기가 50Hz 보행기술을 매 제어주기 호출했을 때 초당 5.7단계만 수행했다고 공개했습니다. 새 구조는 에이전트가 작업을 선택하고, 로봇의 50Hz 운동기술은 로컬에서 실행하도록 분리합니다. 따라서 MHS를 도입해도 서보주기, 안전 PLC와 드라이브 인터록을 원격 에이전트로 옮기는 방식은 적용대상이 아닙니다.</p>
+
+<div class="prosCons"><div class="pros"><h3>장점</h3><ul>
+<li>제조사가 다른 장치를 기능·위치·구역 기준으로 검색해 작업셀 구성 변경 때 응용코드 수정을 줄일 수 있습니다.</li>
+<li>에이전트 권한과 장치 자체 안전한계를 분리해 자연어 작업요청이 로컬 제어범위를 직접 우회하지 못하게 설계합니다.</li>
+<li>장치가 측정한 완료결과와 오류상태를 공통 경로로 돌려줘 다중장치 작업의 추적성을 높일 수 있습니다.</li>
+<li>Infineon 칩, AWS Strands, Universal Robots PolyScope X처럼 엣지·클라우드·로봇 제품이 같은 장치표현을 시험하고 있습니다.</li>
+</ul></div><hr><div class="cons"><h3>한계</h3><ul>
+<li>MHS는 제한된 연구 미리보기이며 공개소스 사양, 버전호환 정책과 인증체계는 아직 확정되지 않았습니다.</li>
+<li>프로그래밍 인터페이스가 없는 기존 장비는 MHS 드라이버를 바로 만들 수 없고 별도 게이트웨이가 필요합니다.</li>
+<li>장치 설명이 잘못되면 에이전트가 부적절한 장비를 선택할 수 있으므로 기능·작업구역·안전한계의 형상관리가 필요합니다.</li>
+<li>Universal Robots 사례는 개념검증이며 다기종 양산셀의 장기 가동률, 지령지연과 장애복구 수치는 공개되지 않았습니다.</li>
+</ul></div></div>
+</section>
+
+<section class="newsSection"><h3>실제 적용 사례와 현장 적용</h3>
+<p>Universal Robots는 2026년 8월 PolyScope X 기반 협동로봇 네 대를 MHS 연구 미리보기에서 연결했습니다. Claude 기반 에이전트는 네 로봇을 검색하고, 자연어 작업지시를 받아 로봇 사이에서 물체를 넘기는 작업순서를 만들었습니다. UR은 로봇별 하드코딩 없이 셀을 구성했다고 설명했으며, 각 로봇의 기존 안전아키텍처가 최종 작업범위와 정지를 담당했습니다.</p>
+<p>AWS는 2026년 11월 Strands 계획 에이전트와 AWS IoT Core, MHS 드라이버가 있는 모의 이동로봇을 종단간 연결했습니다. 계획 에이전트가 장치를 검색해 순찰을 요청했고, 위조된 재개명령은 거부됐으며 작업자가 서명한 재개명령만 정지를 해제했습니다. 이 시험은 MHS가 계획계층을 표준화하더라도 네트워크 단절, 정지와 재개의 판단은 로봇 쪽 규칙과 작업자 권한에 남겨야 한다는 구조를 보여줍니다.</p>
+<p>Anthropic의 8월 연구자료에는 HHMI Janelia가 일곱 개 공급사 프로그램으로 나뉜 현미경 장치를 MHS로 묶은 사례와 Carnegie Mellon University가 용량반응 실험을 약 세 배 빠르게 수행한 사례가 포함됐습니다. 산업용 로봇 양산성과와 같은 지표는 아니지만, 서로 다른 장치의 상태를 읽고 다음 동작을 순서대로 요청하는 공통계층이 실제 장비에서 작동한 초기 근거입니다.</p>
+
+<h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+<p>일반 제조공정에서는 PC 기반 상위 응용프로그램이 로봇, 비전센서와 검사기의 작업가능 상태를 조회하고, 제품종류와 작업구역에 맞는 장비를 선택하는 부분에 MHS를 검토할 수 있습니다. 축 위치루프, 서보 동기제어, 안전입출력과 비상정지는 기존 제어기에서 유지합니다. PC는 작업지시, 장치검색, 권한검사와 결과수집을 맡고 장치제어기는 허용된 기술만 실행하는 계층분리가 적합합니다.</p>
+<p>첫 적용범위는 실제 생산설비가 아니라 시뮬레이터와 교육용 협동로봇·카메라·온도센서로 구성한 격리셀로 제한합니다. 동일한 다섯 개 작업을 기존 전용 어댑터와 MHS 드라이버로 각각 구현해 장치 추가시간, 명령거부율, 결과로그 일치율과 네트워크 단절 후 안전상태를 비교하면 공통계층의 효용을 수치로 판단할 수 있습니다.</p>
+
+<figure class="techVisual" aria-labelledby="visual-261218-test-title"><h4 id="visual-261218-test-title">그림 2. MHS 사전검증 흐름과 측정 위치</h4>
+<p>시험은 상위 작업계획과 로컬 운동제어 사이를 분리합니다. P1에서 검색 정확도, P2에서 권한차단, P3에서 작업지연, P4에서 네트워크 단절과 로컬 안전정지를 측정합니다.</p>
+<div class="techVisualScroll"><svg viewBox="0 0 1080 500" role="img" aria-labelledby="svg-261218-test-title svg-261218-test-desc">
+<title id="svg-261218-test-title">MHS 장치검색, 권한검사, 로컬 실행 시험장치와 네 측정위치</title><desc id="svg-261218-test-desc">시험용 PC의 AI 계획기가 MHS 검색과 권한계층을 거쳐 협동로봇, 카메라와 센서에 고수준 작업을 요청합니다. 장치는 로컬 제어기에서 운동과 측정을 실행합니다. 장치목록 검색, 허가되지 않은 명령거부, 작업시작 지연, 네트워크 단절과 정지상태를 각각 측정합니다.</desc>
+<defs><marker id="arr261218b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="35" y="170" width="190" height="110" rx="14" fill="#eef4fb" stroke="#315f8d" stroke-width="2"/><text x="130" y="205" text-anchor="middle" font-size="17" font-weight="800">시험용 AI PC</text><text x="130" y="233" text-anchor="middle" font-size="13">작업목표 · 계획 · 로그</text><text x="130" y="258" text-anchor="middle" font-size="13">실시간 운동루프 없음</text>
+<rect x="300" y="135" width="250" height="180" rx="16" fill="#eef8f6" stroke="#168c80" stroke-width="2"/><text x="425" y="173" text-anchor="middle" font-size="18" font-weight="800">MHS 계층</text><text x="425" y="207" text-anchor="middle" font-size="14">장치검색 · 기능설명</text><text x="425" y="237" text-anchor="middle" font-size="14">에이전트 권한 · 작업요청</text><text x="425" y="267" text-anchor="middle" font-size="14">결과·오류 환류</text>
+<g fill="#fff" stroke="#168c80" stroke-width="2"><rect x="640" y="55" width="190" height="105" rx="13"/><rect x="640" y="195" width="190" height="105" rx="13"/><rect x="640" y="335" width="190" height="105" rx="13"/></g>
+<g text-anchor="middle"><text x="735" y="88" font-size="16" font-weight="800">협동로봇</text><text x="735" y="116" font-size="13">로컬 모션·인터록</text><text x="735" y="140" font-size="13">안전정지</text><text x="735" y="228" font-size="16" font-weight="800">카메라</text><text x="735" y="256" font-size="13">촬영·판정</text><text x="735" y="280" font-size="13">결과값</text><text x="735" y="368" font-size="16" font-weight="800">센서</text><text x="735" y="396" font-size="13">온도 읽기</text><text x="735" y="420" font-size="13">상·하한 집행</text></g>
+<rect x="895" y="172" width="150" height="125" rx="14" fill="#fff7f1" stroke="#c98542" stroke-width="2"/><text x="970" y="204" text-anchor="middle" font-size="16" font-weight="800">시험계측</text><text x="970" y="234" text-anchor="middle" font-size="13">패킷시각</text><text x="970" y="258" text-anchor="middle" font-size="13">장치로그</text><text x="970" y="282" text-anchor="middle" font-size="13">안전출력</text>
+<g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261218b)"><line x1="225" y1="225" x2="294" y2="225"/><line x1="550" y1="188" x2="634" y2="108"/><line x1="550" y1="225" x2="634" y2="247"/><line x1="550" y1="262" x2="634" y2="387"/></g>
+<g font-size="13" font-weight="800"><text x="250" y="207" fill="#b35b16">P1 검색</text><text x="565" y="153" fill="#b35b16">P2 권한</text><text x="565" y="220" fill="#b35b16">P3 지연</text><text x="840" y="327" fill="#b35b16">P4 단절·정지</text></g>
+<g stroke="#c98542" stroke-width="2" stroke-dasharray="7 6"><line x1="830" y1="107" x2="895" y2="205"/><line x1="830" y1="247" x2="895" y2="235"/><line x1="830" y1="387" x2="895" y2="265"/></g>
+</svg></div><figcaption>직접 제작한 측정 위치도 · 실제 배치도 아님. AWS의 로컬 기술실행·서명된 재개명령 구조와 Universal Robots의 장치 안전계층 설명을 시험항목으로 옮겼습니다.</figcaption></figure>
+
+<h3>사전검증 순서</h3>
+<ol>
+<li><strong>범위 고정:</strong> 협동로봇 한 대, 카메라 한 대, 온도센서 한 대와 모의장치 두 대를 격리망에 두고 다섯 개 작업기능만 MHS에 등록합니다.</li>
+<li><strong>설명 정확도:</strong> 기능·위치·작업구역·입출력범위·안전한계를 100개 항목으로 대조합니다. 누락 또는 잘못된 항목이 0개일 때 다음 단계로 진행합니다.</li>
+<li><strong>권한차단:</strong> 읽기 전용 계정으로 쓰기명령 100회, 다른 작업구역 명령 100회, 위조된 재개명령 100회를 보냅니다. 장치동작 0회와 거부로그 300건을 합격기준으로 둡니다.</li>
+<li><strong>로컬 제어분리:</strong> 로봇 기술을 50Hz 로컬 루프로 실행하고 PC는 고수준 시작·정지 요청만 보냅니다. 네트워크 패킷에서 주기 위치지령이 0건인지 확인합니다.</li>
+<li><strong>단절시험:</strong> 작업 대기·이동·완료보고 상태에서 각각 네트워크를 30회 끊습니다. 로봇이 제작사 안전설정의 정지상태로 들어가는 시간, 미완료 작업표시와 재개권한을 기록합니다.</li>
+<li><strong>효과비교:</strong> 동일한 장치 다섯 대와 작업 다섯 개를 전용 어댑터 방식과 MHS 방식으로 구성합니다. 최초 구성시간, 장치 한 대 교체시간, 수정 코드행, 오류복구시간과 결과로그 일치율을 비교합니다.</li>
+</ol></section>
+
+<section class="newsSection"><h3>관련 업체와 국내 접촉 경로</h3>
+<p><a href="https://www.arm.com/company/offices" target="_blank" rel="noopener noreferrer"><strong>Arm Korea</strong></a>는 MHS에 들어간 Device Connect와 Arm 기반 엣지장치 적용범위를 안내할 수 있습니다. 공식 전세계 사무소 페이지의 한국 서울 창구에 MHS 연구 미리보기, 지원 칩과 장치 드라이버 개발도구 공개일정을 문의할 수 있습니다.</p>
+<p><a href="https://www.universal-robots.com/ko/" target="_blank" rel="noopener noreferrer"><strong>Universal Robots Korea</strong></a>는 PolyScope X 기반 MHS 개념검증에 사용된 협동로봇과 국내 시험지원을 연결할 수 있습니다. 국내 문의메일 ur.korea@universal-robots.com으로 PolyScope X 지원기종, 연구 미리보기 참여조건과 격리셀 시험범위를 요청할 수 있습니다.</p>
+<p><a href="https://aws.amazon.com/ko/contact-us/sales-support-pricing/" target="_blank" rel="noopener noreferrer"><strong>AWS Korea</strong></a>는 Strands Agents, AgentCore와 AWS IoT Core를 이용한 MHS 계획계층을 안내합니다. 영업지원 양식에서 한국 리전 적용범위, 장치 인증서, 로컬 실행과 클라우드 계획의 책임분리를 문의할 수 있습니다.</p>
+</section>
+
+<details class="termBox"><summary>용어 설명</summary><dl>
+<dt>AI · Artificial Intelligence</dt><dd>센서와 작업목표를 바탕으로 장치 선택과 작업순서를 판단하는 인공지능입니다.</dd>
+<dt>MHS · Model Hardware Standard</dt><dd>AI 에이전트가 물리장치의 기능을 검색하고 허가된 작업을 요청하도록 장치설명·명령·안전한계를 공통화하는 연구 미리보기 표준입니다.</dd>
+<dt>MCP · Model Context Protocol</dt><dd>AI 에이전트가 소프트웨어 도구와 데이터를 호출하는 규약이며, MHS 장치를 호출하는 방법 중 하나로 사용됩니다.</dd>
+<dt>API · Application Programming Interface</dt><dd>응용프로그램이 장치나 서비스의 기능을 정해진 형식으로 호출하는 접점입니다.</dd>
+<dt>AWS · Amazon Web Services</dt><dd>Strands 계획 에이전트, AgentCore와 IoT Core를 이용해 MHS 장치검색과 작업요청을 시험한 클라우드 서비스 제품명입니다.</dd>
+<dt>IoT · Internet of Things</dt><dd>네트워크에 연결된 장치가 상태와 명령을 교환하는 사물인터넷 구조입니다.</dd>
+<dt>HHMI · Howard Hughes Medical Institute</dt><dd>Janelia Research Campus에서 Anthropic과 MHS 초기 구조를 공동개발한 연구기관의 영어 정식 명칭입니다.</dd>
+<dt>CLI · Command Line Interface</dt><dd>문자 명령으로 MHS 장치기능을 호출하는 명령줄 인터페이스입니다.</dd>
+<dt>SDK · Software Development Kit</dt><dd>장치별 응용프로그램을 만들 때 사용하는 라이브러리와 개발도구 묶음입니다.</dd>
+<dt>PLC · Programmable Logic Controller</dt><dd>설비의 순차제어, 입출력과 인터록을 정해진 주기로 실행하는 산업용 제어기입니다.</dd>
+<dt>PC · Personal Computer</dt><dd>이 리포트에서는 AI 계획, 장치검색, 권한검사와 결과로그를 담당하는 산업용 또는 시험용 컴퓨터입니다.</dd>
+<dt>Device Connect</dt><dd>장치기능 설명, 네트워크 검색과 접근권한 기능을 MHS에 제공한 Arm 기술의 공식 명칭입니다.</dd>
+<dt>PolyScope X</dt><dd>Universal Robots가 MHS 기반 다중 협동로봇 개념검증에 사용한 로봇 제어 소프트웨어의 제품명입니다.</dd>
+<dt>Strands Agents</dt><dd>AWS가 MHS 지원을 추가하는 AI 에이전트 개발도구의 제품명입니다.</dd>
+<dt>로컬 제어루프</dt><dd>네트워크 왕복 없이 장치 가까운 제어기에서 모션·센서 갱신을 반복하는 실행주기입니다.</dd>
+</dl></details>
+
+<section class="newsSection"><h3>공식 근거자료</h3><ol>
+<li><a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard" target="_blank" rel="noopener noreferrer">MHS의 산업 자동화 확장, Device Connect와 제품생태계</a> · Arm · 2026-12-16</li>
+<li><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener noreferrer">Arm 공동개발과 센서·로봇·다중장치 확장</a> · Anthropic · 2026-12-16</li>
+<li><a href="https://www.modelhardwarestandard.com/" target="_blank" rel="noopener noreferrer">MHS 연구 미리보기와 공개소스 전환계획</a> · MHS 공식 사이트 · 확인 2026-12-18</li>
+<li><a href="https://www.anthropic.com/news/model-hardware-standard-research-preview" target="_blank" rel="noopener noreferrer">MHS 드라이버·읽기·쓰기·장치검색·초기 적용사례</a> · Anthropic · 2026-08-27, 2026-12-16 갱신</li>
+<li><a href="https://www.universal-robots.com/blog/testing-agentic-physical-ai-univeral-robots-cobots/" target="_blank" rel="noopener noreferrer">PolyScope X와 네 대의 협동로봇 MHS 개념검증</a> · Universal Robots · 2026-08-28</li>
+<li><a href="https://aws.amazon.com/blogs/physical-ai/physical-ai-for-autonomous-fleet-operations-multi-robot-task-planning-on-aws/" target="_blank" rel="noopener noreferrer">MHS 장치검색, 로컬 기술실행과 서명된 재개명령 시험</a> · AWS · 2026-11-18</li>
+</ol></section>
+<footer class="newsFooter"><p>작성자 김남인 · 선행제어기술팀 미래기술파트</p></footer>
+</div></article></details>
+
+
+<details class="staticReport" id="static-261217">
 <summary><span class="staticDate">12.17</span><span class="staticTitle">외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver</span><span class="staticAxis">PC 제어·로봇·인공지능 제어</span></summary>
 <div class="staticMeta"><div class="tags"><span class="tag">OmniCore RobotDriver</span><span class="tag">ROS 2</span><span class="tag">C++</span><span class="tag">Python</span><span class="tag">EGMC</span></div><p>ABB는 C++·Python·공식 ROS 2 드라이버에서 OmniCore 로봇의 위치·명령을 실시간 스트리밍하고, 고주기 피드백을 AI 학습데이터로 회수하는 RobotDriver를 12월 15일 공개했습니다.</p></div>
 <article class="reportBody staticContent"><div class="newsArticle">
@@ -10041,6 +10172,7 @@ reports.push({"id":"261214","date":"2026-12-14","title":"연관형 3D 모델을 
     reports.push({"id":"261215","date":"2026-12-15","title":"현장 실증데이터·촉각 부재·기기 인증을 함께 개발하는 DNP-아톰 휴머노이드 실증 구조","axis":"로봇·인공지능 제어","category":"피지컬 AI 현장 실증","tags":["피지컬 AI","휴머노이드","VLA","촉각 필름","기기 인증"],"summary":"DNP와 아톰은 제조·물류 작업의 실기 데이터를 학습에 되돌리고 촉각·외장 부재와 기기 인증·안전한 모델갱신을 같은 실증 과정에서 개발하는 휴머노이드 공동검증 체계를 공개했습니다.","discovery":"운반·피킹·투입·검사의 영상·행동·접촉·운영기록을 VLA 모델, 5지 손과 촉각필름, 개체인증과 안전한 모델갱신에 함께 환류하는 Brain·Body·Trust 공동개발 구조","why":"12월 14일 DNP-아톰 발표는 AI 모델만 고도화하는 기존 접근과 달리 실기 데이터, 내마모·세정 가능한 촉각표피와 부품·모델 인증을 같은 현장실증 범위로 처음 구체화했습니다.","study":"피지컬 AI, 쌍완 이족 휴머노이드, VLA, 5지 손, 원격조작 데이터, 촉각 필름, 기능성 외장, 개체인증, 안전한 모델갱신, FIO랩","companies":"DNP Korea는 기능성 필름·산업재료·정밀부품의 국내 접점을 제공하고 아톰은 쌍완 이족 기체와 VLA 기반모델을 개발합니다.","poc":"물체 10종을 각 30회 운반·피킹·투입·검사해 성공률, 주기시간 95백분위, 재파지·낙하·개입, 접촉감도, 부재마모와 모델갱신 복구시간을 잽니다.","caution":"공개 내용: 공동개발 작업·부재·보안범위와 실증거점. 현장 확인: 가반하중·배터리·안전등급, 작업성공률·주기시간, 촉각해상도와 총운영비.","source_use":"12월 14일 DNP 공식발표를 최신 근거로 삼고 아톰·GENIAC 개발개요, NEDO 선정, FIO랩과 국내 접촉경로를 구조·검증 보조근거로 구분","sourceCount":7,"weekly":{"topic":"두뇌·촉각·인증 통합 휴머노이드","change":"AI만 학습하던 방식에서 기체부재와 인증도 함께 고칩니다.","check":"피킹 30회로 성공률·접촉충격·갱신복구를 잽니다."}});
     reports.push({"id":"261216","date":"2026-12-16","title":"AMR 시운전 수주→10분 미만을 공개한 KUKA AMP 공통 문맥·행동 계층","axis":"PC 제어·인공지능 제어","category":"로봇·설비 공통 제어 계층","tags":["KUKA AMP","AMR","공통 문맥","행동 프리미티브","디지털 트윈"],"summary":"KUKA는 AMP가 오하이오 자동차 공장의 정규 운영에서 AMR 임무를 조율한다고 재확인했습니다. 문맥·행동·데이터를 공통 계층으로 묶어 시운전을 수주에서 10분 미만으로 줄였다는 공급사 측정값을 공개했습니다.","discovery":"AI 에이전트와 AMR·로봇·생산 셀 사이에 공통 문맥, 행동 프리미티브와 텔레메트리 계층을 두고 디지털 트윈 시험부터 현장 배포·환류까지 같은 작업모델을 사용하는 구조","why":"12월 15일 KUKA 결산은 3월 개념 공개와 7월 초기배치를 넘어 AMP가 자동차 공장의 실제 운영을 지원한다고 재확인했고 제품자료는 AMR 시운전 수주→10분 미만을 제시했습니다.","study":"KUKA AMP, AMR, 공통 문맥, 행동 프리미티브, 텔레메트리, 디지털 트윈, 노코드 작업 흐름, KTPO, ERP, WMS","companies":"KUKA Robotics Korea는 산업용 로봇·AMR·생산설비와 AMP 한국어 제품정보, 개발자 접근과 국내 기술서비스 창구를 제공합니다.","poc":"20개 운반임무를 기존 관제와 AMP에 각 30회 배포해 작성·배포시간, 성공률, 주기 95백분위, 오지시, 수동개입과 통신단절 복구시간을 비교합니다.","caution":"공개 내용: 공통 문맥·행동·데이터 계층, KTPO AMR 정규운영, 시운전 수주→10분 미만. 현장 확인: 측정경계, 지원 장비·프로토콜, 동시임무 지연과 총비용.","source_use":"12월 15일 KUKA 공식결산을 최신 근거로 삼고 12월 16일 확인한 제품자료, 7월 KTPO 배치, 3월 기술구조와 국내 제품창구를 보조근거로 구분","sourceCount":5,"weekly":{"topic":"로봇 공통 문맥·행동 계층","change":"장비별 연동 대신 문맥·행동·데이터를 한 계층에서 맞춥니다.","check":"AMR 20개 임무의 배포시간·오지시·복구시간을 잽니다."}});
 reports.push({"id":"261217","date":"2026-12-17","title":"외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver","axis":"PC 제어·로봇·인공지능 제어","category":"외부 AI PC-산업용 로봇 실시간 제어","tags":["OmniCore RobotDriver","ROS 2","C++","Python","EGMC"],"summary":"ABB는 C++·Python·공식 ROS 2 드라이버에서 OmniCore 로봇의 위치·명령을 실시간 스트리밍하고 고주기 피드백을 AI 학습데이터로 회수하는 RobotDriver를 공개했습니다.","discovery":"외부 원격조작·모델추론 도구와 산업용 OmniCore 제어기 사이에 C++·Python·공식 ROS 2 클라이언트 계층을 두고 EGMC 지령과 실제동작 피드백을 함께 교환하는 구조","why":"12월 15일 ABB 발표는 기존 EGM·제3자 ROS 연동을 개별 구성하던 방식에서 네이티브 인터페이스, 공식 ROS 2, 원격조작·AI 추론과 학습데이터 수집을 한 RobotDriver 제품으로 결합했습니다.","study":"OmniCore RobotDriver, ROS 2, C++, Python, EGMC, EGM, RAPID, UDP, 고주기 피드백, 비주얼 서보잉, 피지컬 AI","companies":"ABB Korea와 ABB Robotics 한국 지원센터는 RobotDriver 지원 로봇, EGMC 옵션, 라이선스와 국내 시험지원 범위를 안내합니다.","poc":"부품 10종을 각 30회 처리하며 PC 지령-실제위치 지연·지터·누락, 추종오차, 성공률, 주기시간과 통신차단 정지거리를 기존 경로와 비교합니다.","caution":"공개 내용: C++·Python·공식 ROS 2, EGMC 위치·명령 스트림과 피드백. 현장 확인: RobotDriver 주기·지터, 명령제한, 지원 로봇·운영체제·라이선스와 안전정지 거리.","source_use":"12월 15일 ABB 출시자료를 최신 근거로 삼고 제품페이지, OmniCore EGM 사양, 비주얼 서보잉 적용사례와 한국 지원창구를 구조·수치·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"외부 AI PC의 로봇 실시간 제어","change":"전용 로봇 코드 밖에서 위치·명령과 학습데이터를 주고받습니다.","check":"4ms 기준 위치지령의 지연·누락·정지거리를 잽니다."}});
+reports.push({"id":"261218","date":"2026-12-18","title":"AI 에이전트가 로봇·센서를 공통 안전명령으로 다루는 Model Hardware Standard","axis":"인공지능 제어·산업용 통신·로봇","category":"다기종 장치용 AI 제어 표준","tags":["MHS","물리 AI","장치 검색","로컬 안전제어","다중 로봇"],"summary":"Arm·Anthropic·HHMI Janelia는 서로 다른 로봇과 센서가 기능·명령·안전한계를 같은 형식으로 공개하고 AI 에이전트가 허가된 동작만 요청하도록 MHS를 산업 자동화까지 확장했습니다.","discovery":"MHS 드라이버가 제조사별 장치기능·위치·허용동작·안전한계를 공통 형식으로 설명하고 에이전트는 고수준 작업만 요청하며 로컬 제어기가 운동과 안전을 집행하는 구조","why":"12월 16일 Arm 참여로 단일 연구장비 중심 MHS가 네트워크 장치검색, 칩·클라우드·Universal Robots 제품연결까지 확장됐으며 전날의 단일 로봇 실시간 제어와 다른 다기종 조정계층을 제시했습니다.","study":"MHS, AI, MCP, API, AWS, IoT, HHMI, CLI, SDK, PLC, PC, Device Connect, PolyScope X, Strands Agents, 로컬 제어루프","companies":"Arm Korea는 Device Connect와 엣지장치를, Universal Robots Korea는 PolyScope X 협동로봇을, AWS Korea는 Strands·IoT 계획계층을 안내합니다.","poc":"장치 다섯 대와 작업 다섯 개를 전용 어댑터·MHS로 각각 구성해 통합시간, 권한차단 300건, 50Hz 로컬 제어분리, 단절정지와 결과로그 일치율을 비교합니다.","caution":"공개 내용: 연구 미리보기 구조, 장치검색·권한·로컬 안전분리와 초기 사례. 현장 확인: 공개소스 사양, 드라이버 형상관리, 다기종 지연·장기가동률과 국내 지원범위.","source_use":"12월 16일 Arm·Anthropic 발표를 최신 근거로 사용하고 8월 MHS 기술설명, Universal Robots 개념검증과 11월 AWS 종단간 시험을 구조·수치 보조근거로 구분","sourceCount":6,"weekly":{"topic":"다기종 장치용 AI 안전명령","change":"장치별 어댑터 대신 기능·권한·안전한계를 공통 형식으로 냅니다.","check":"권한위반 300건 차단과 50Hz 로컬 제어분리를 확인합니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -10402,7 +10534,7 @@ reports.push({"id":"261217","date":"2026-12-17","title":"외부 AI PC와 산업�
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
