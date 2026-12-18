@@ -151,7 +151,134 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261218" open>
+<details class="staticReport" id="static-261219" open>
+<summary><span class="staticDate">12.19</span><span class="staticTitle">말로 입력한 설비 이상을 승인된 조치로 바꾸는 오프라인 AI 작업지원 HMI</span><span class="staticAxis">인공지능 제어·현장용 컴퓨터·전기·제어</span></summary>
+<div class="staticMeta"><div class="tags"><span class="tag">작업지원 HMI</span><span class="tag">오프라인 AI</span><span class="tag">Wnn</span><span class="tag">이상 초동대응</span><span class="tag">승인절차</span></div><p>오므론 디지털은 작업자가 평소 쓰는 말로 설비 이상을 입력하면 장비·알람 정보로 자료를 좁히고, 출처와 승인된 조치절차를 기존 조작화면에 표시하는 오프라인 작업지원 HMI를 공개했습니다.</p></div>
+<article class="reportBody staticContent"><div class="newsArticle">
+<header class="newsHeader"><p class="newsKicker">오프라인 설비 이상대응 지원 · 2026-12-19</p><h2>말로 입력한 설비 이상을 승인된 조치로 바꾸는 오프라인 AI 작업지원 HMI</h2>
+<p class="newsLead">오므론 디지털은 2026년 12월 16일 제조·물류설비의 조작화면에 넣는 AI 작업지원 HMI를 발표했으며 12월 21일부터 제공할 예정입니다. 작업자가 “압력이 올라가지 않는다”처럼 현장에서 쓰는 말로 상태를 입력하면, Wnn 사전기술이 표현차이와 약어를 자료의 정식용어에 연결합니다. 소프트웨어는 장비기종과 알람 정보를 이용해 매뉴얼·과거 보전기록을 좁힌 뒤 출처와 고객사가 승인한 확인절차를 화면에 표시합니다. 인터넷이나 외부 클라우드에 연결하지 않고 장치에서 실행하며, 설비를 자동 복구하지 않고 작업자의 최종 판단을 보조하는 구조입니다.</p></header>
+
+<section class="newsSection"><h3>오늘 전체 흐름과 선정 이유</h3>
+<p>최근 24시간의 공식자료에서는 설비 제어구조를 새로 바꾸는 발표가 추가로 나오지 않았습니다. 최근 일주일의 발표 가운데 12월 16일 오므론 디지털 자료는 일반 챗봇을 현장에 붙이는 방식과 달리, 기존 HMI 안에서 현장용어 정규화, 장비·알람 문맥, 승인절차, 출처, 관리자 확인기록을 오프라인으로 결합했습니다. 이번 주에 다룬 외부 AI PC의 로봇 실시간제어와 다기종 장치용 안전명령에 이어, 실제 작업자가 설비 이상을 해석하는 접점을 구체화한 후속 변화여서 오늘 주제로 선정했습니다.</p>
+<p><strong>확인된 사실</strong></p><p>작업지원 HMI는 제조장비·공작기계·물류설비·표시기 제조사가 자기 제품의 조작화면에 넣어 제공하는 방식이 기본입니다. 검색대상은 고객사가 준비하고 승인한 매뉴얼·작업절차와 과거 보전기록입니다. 작업결과는 기록으로 남고 관리자가 확인한 뒤 다음 안내에 반영됩니다. 서비스 제공일은 2026년 12월 21일이며 가격은 대상 기종과 알람 수에 따른 개별견적입니다.</p>
+<p><strong>공급사 주장</strong></p><p>오므론 디지털은 작업자가 화면을 떠나 숙련자를 찾거나 문서를 검색하는 시간을 줄이고, 경험이 적은 작업자도 첫 확인을 시작할 수 있다고 설명합니다. Wnn은 약 40년 동안 300개가 넘는 기업의 4억 대가 넘는 기기에 탑재됐고 54개 언어 입력을 지원한다고 밝혔습니다. 이 수치는 Wnn 문자입력 기술의 누적실적이며 작업지원 HMI의 설비복구 성과나 도입대수는 아닙니다.</p>
+<p><strong>작성자 해석</strong></p><p>새 기술성은 AI가 고장원인을 대신 판단하는 데 있지 않습니다. 조작화면이 가진 장비기종·알람 정보와 작업자가 입력한 현장말을 함께 사용해 검색범위를 좁히고, 승인된 절차와 출처만 같은 화면에서 제시하며, 대응결과를 관리자 확인 뒤 지식으로 되돌리는 폐쇄형 운영구조가 차별점입니다. 공개자료에는 검색정확도, 응답시간과 실제 정지시간 감소값이 없으므로 현장시험에서는 답변문장의 자연스러움보다 정확한 출처와 승인버전 일치를 먼저 측정해야 합니다.</p></section>
+
+<section class="newsSection"><h3>주요 기술과 작동 과정</h3>
+<ol>
+<li><strong>이상정보 입력:</strong> 작업자는 설비 조작화면에서 알람과 현상을 확인하고 “압력이 안 오른다”처럼 평소 표현으로 상태를 입력합니다.</li>
+<li><strong>용어 정규화:</strong> Wnn 사전기술은 줄임말, 표기차이와 현장표현을 매뉴얼·보전기록의 정식용어에 연결합니다. 작업자가 정확한 부품명이나 알람 문구를 외우지 않아도 검색을 시작할 수 있습니다.</li>
+<li><strong>장비문맥 필터:</strong> 소프트웨어는 장비기종, 알람과 작업상태를 이용해 다른 설비의 유사문서를 제외합니다. 같은 “압력이 낮다”는 입력도 대상 기종과 알람에 맞는 자료만 후보로 남깁니다.</li>
+<li><strong>근거와 절차 표시:</strong> HMI는 관련 매뉴얼·과거 보전기록의 출처, 처음 확인할 위치와 고객사가 승인한 작업순서를 같은 화면에 표시합니다.</li>
+<li><strong>작업자 확인:</strong> 작업자는 실제 밸브·센서·공급압 등 승인절차에 적힌 대상을 확인합니다. 소프트웨어가 설비출력이나 복구명령을 자동 실행하지 않으며 최종 판단은 작업자가 맡습니다.</li>
+<li><strong>결과 기록:</strong> 작업자는 확인결과와 조치내용을 남깁니다. 관리자가 기록을 검토한 뒤 승인한 내용만 다음 검색과 안내에 반영됩니다.</li>
+</ol>
+
+<figure class="techVisual" aria-labelledby="visual-261219-title"><h4 id="visual-261219-title">그림 1. 기존 알람 대응과 오프라인 작업지원 HMI 비교</h4>
+<p>왼쪽은 알람화면과 문서·숙련자·보전기록이 떨어져 있어 작업자가 화면을 오가며 용어를 맞춥니다. 오른쪽은 HMI 안에서 현장말을 정식용어로 바꾸고 장비·알람으로 자료를 좁혀 승인절차와 출처를 표시합니다.</p>
+<div class="techVisualScroll"><svg viewBox="0 0 1080 560" role="img" aria-labelledby="svg-261219-title svg-261219-desc">
+<title id="svg-261219-title">기존 분산형 설비 알람 대응과 오므론 디지털 작업지원 HMI 비교</title><desc id="svg-261219-desc">기존 방식에서는 작업자가 알람을 본 뒤 종이 또는 PC 매뉴얼, 숙련자와 보전기록을 따로 찾아 현장표현을 정식용어에 맞춥니다. 새 방식에서는 기존 HMI에 현상 문장을 입력하면 Wnn 사전과 AI가 장비기종·알람으로 자료를 좁히고 승인된 절차와 출처를 오프라인으로 표시합니다. 작업자는 확인과 조치를 수행하고 결과를 기록합니다.</desc>
+<defs><marker id="arr261219" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="20" y="24" width="500" height="500" rx="20" fill="#fff7f1" stroke="#c98542" stroke-width="2"/><rect x="560" y="24" width="500" height="500" rx="20" fill="#eef8f6" stroke="#168c80" stroke-width="2"/>
+<text x="270" y="63" text-anchor="middle" font-size="21" font-weight="800">기존: 알람과 지식이 분리</text><text x="810" y="63" text-anchor="middle" font-size="21" font-weight="800">새 구조: HMI 안에서 초동지원</text>
+<rect x="75" y="96" width="390" height="64" rx="12" fill="#fff" stroke="#c98542" stroke-width="2"/><text x="270" y="124" text-anchor="middle" font-size="16" font-weight="800">설비 HMI · 알람 코드</text><text x="270" y="147" text-anchor="middle" font-size="13">현상은 보이지만 다음 확인위치는 별도 검색</text>
+<g fill="#fff" stroke="#c98542" stroke-width="2"><rect x="48" y="238" width="135" height="88" rx="12"/><rect x="203" y="238" width="135" height="88" rx="12"/><rect x="358" y="238" width="135" height="88" rx="12"/></g>
+<g font-size="13" text-anchor="middle"><text x="115" y="267">매뉴얼 PC</text><text x="115" y="291">정식용어 검색</text><text x="270" y="267">숙련자 호출</text><text x="270" y="291">경험으로 판단</text><text x="425" y="267">보전기록</text><text x="425" y="291">별도 장부</text></g>
+<g stroke="#c98542" stroke-width="3" marker-end="url(#arr261219)"><line x1="210" y1="160" x2="120" y2="232"/><line x1="270" y1="160" x2="270" y2="232"/><line x1="330" y1="160" x2="420" y2="232"/></g>
+<text x="270" y="390" text-anchor="middle" font-size="15" font-weight="800">화면 이탈 · 표현차이 · 대기시간 발생</text><text x="270" y="422" text-anchor="middle" font-size="13">조치결과가 다음 검색에 바로 이어지지 않음</text>
+<rect x="625" y="88" width="370" height="72" rx="12" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="810" y="116" text-anchor="middle" font-size="16" font-weight="800">기존 HMI에 현상 문장 입력</text><text x="810" y="141" text-anchor="middle" font-size="13">“압력이 올라가지 않는다” · 장비기종 · 알람</text>
+<rect x="625" y="205" width="370" height="108" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="810" y="233" text-anchor="middle" font-size="17" font-weight="800">오프라인 Wnn 사전 + AI</text><text x="810" y="260" text-anchor="middle" font-size="13">현장말 → 정식용어 · 대상자료 필터</text><text x="810" y="286" text-anchor="middle" font-size="13">매뉴얼·보전기록의 출처와 승인절차</text>
+<rect x="625" y="364" width="370" height="102" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="810" y="393" text-anchor="middle" font-size="16" font-weight="800">작업자 확인 · 결과기록</text><text x="810" y="421" text-anchor="middle" font-size="13">자동복구 없음 · 최종판단은 작업자</text><text x="810" y="447" text-anchor="middle" font-size="13">관리자 확인 후 다음 안내에 반영</text>
+<g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261219)"><line x1="810" y1="160" x2="810" y2="199"/><line x1="810" y1="313" x2="810" y2="358"/></g>
+<text x="810" y="500" text-anchor="middle" font-size="14" font-weight="800">외부 네트워크 없이 장치 안에서 검색·표시</text>
+</svg></div><figcaption>직접 제작한 설명도 · 실제 배치도 아님. 구성과 동작은 오므론 디지털의 2026년 12월 16일 발표와 작업지원 HMI 서비스 자료를 따랐습니다.</figcaption></figure>
+</section>
+
+<section class="newsSection"><h3>기존 방식과 달라진 점</h3>
+<p>기존 HMI는 알람코드, 현재값과 조작버튼을 표시하고 상세대응은 별도 매뉴얼이나 숙련자에게 맡기는 경우가 많습니다. 작업자가 현장에서 쓰는 말과 문서의 부품명이 다르면 검색어를 여러 번 바꿔야 하고, 다른 기종의 유사알람 문서를 잘못 열 가능성도 있습니다.</p>
+<p>작업지원 HMI는 검색창 하나를 추가하는 데 그치지 않습니다. 현장표현 정규화, 장비기종·알람 문맥, 승인문서, 출처표시, 작업결과와 관리자 확인을 하나의 동선으로 묶습니다. 외부 클라우드와 통신하지 않으므로 네트워크가 제한된 설비에서도 사용할 수 있지만, 장치 안에 배포할 문서·사전·승인버전을 관리하는 절차가 새로 필요합니다.</p>
+<p>생성형 AI가 임의의 복구절차를 작성하는 방식도 아닙니다. 공개 내용상 화면에 표시되는 작업은 고객사가 지정하고 승인한 매뉴얼과 절차로 제한되며, 작업자의 판단과 실제조작을 대신하지 않습니다. 따라서 효과는 “AI가 설비를 고친다”가 아니라 작업자가 정확한 첫 확인지점과 근거문서를 찾는 시간을 줄이는 데서 평가해야 합니다.</p>
+
+<div class="prosCons"><div class="pros"><h3>장점</h3><ul>
+<li>작업자가 알람화면을 떠나지 않고 현장말로 첫 확인위치와 승인절차를 찾을 수 있습니다.</li>
+<li>장비기종과 알람으로 검색범위를 좁혀 같은 단어가 쓰인 다른 설비문서를 선택할 위험을 줄일 수 있습니다.</li>
+<li>외부 네트워크 없이 장치에서 실행하므로 인터넷이 차단된 공장·창고의 조작화면에 적용할 수 있습니다.</li>
+<li>대응결과를 기록하고 관리자 확인 뒤 다음 안내에 반영해 개인의 경험을 관리되는 절차로 전환할 수 있습니다.</li>
+<li>Wnn의 다국어 입력기술을 이용해 외국인 작업자용 안내로 확장할 수 있습니다.</li>
+</ul></div><hr><div class="cons"><h3>한계</h3><ul>
+<li>공개자료에는 명명된 생산현장, 검색정확도, 평균 응답시간과 설비정지시간 감소값이 없습니다.</li>
+<li>설비·알람·문서의 버전정보가 맞지 않으면 승인된 절차라도 현재 장비에 잘못 제시될 수 있습니다.</li>
+<li>오프라인 장치마다 문서와 사전을 배포하므로 변경승인, 갱신확인과 이전버전 회수체계가 필요합니다.</li>
+<li>소프트웨어는 자동조작을 하지 않으므로 실제 복구시간은 작업자의 교육수준과 기계적 접근성에 영향을 받습니다.</li>
+<li>한국어판 제공, 국내 HMI 기종과의 호환범위, 라이선스와 유지보수 방식은 발표자료에 제시되지 않았습니다.</li>
+</ul></div></div>
+</section>
+
+<section class="newsSection"><h3>실제 적용 사례와 현장 적용</h3>
+<p>오므론 디지털은 12월 21일 서비스를 시작하며 제조장비·공작기계·물류설비·표시기 제조사, 공장과 물류센터를 대상으로 실증 파트너를 모집한다고 밝혔습니다. 명명된 고객사의 생산적용 결과는 공개하지 않았습니다. 따라서 현재 공개된 실제 범위는 상용 제공일, 장비 조작화면 내장방식, 오프라인 실행, 승인절차와 실증모집까지입니다.</p>
+<p>기반기술인 Wnn은 오므론 디지털 집계로 300개가 넘는 기업의 4억 대가 넘는 기기에 사용됐고 54개 언어 입력을 지원합니다. 이 실적은 장치 안에서 문자입력과 사전을 실행할 수 있다는 기반증거로 활용할 수 있지만, 설비알람 검색정확도나 작업지원 HMI의 정지시간 개선을 입증하는 자료로 합산하면 안 됩니다.</p>
+
+<h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+<p>일반 제조설비에서는 HMI가 보유한 장비번호, 제품형식, 운전모드와 현재 알람을 검색조건으로 사용하고, PC 기반 관리도구가 승인된 매뉴얼·전기도면·점검절차의 배포버전을 관리하는 구성을 검토할 수 있습니다. PLC와 모션제어기는 기존 인터록과 자동운전을 그대로 실행하며, 작업지원 HMI는 알람의 의미와 작업자가 확인할 순서만 제공합니다.</p>
+<p>첫 적용대상은 빈도가 높지만 안전위험이 낮은 초기점검으로 제한하는 편이 적합합니다. 예를 들어 공급압 저하, 센서 미감지와 통신상태 확인처럼 작업자가 계기값과 표시등을 읽는 절차를 등록하고, 전원투입·안전회로 우회·서보강제조작이 필요한 절차는 제외합니다. 문서마다 적용기종, 개정번호, 승인자, 유효일과 안전등급을 붙여야 장비문맥 필터가 실제 변경관리와 연결됩니다.</p>
+
+<figure class="techVisual" aria-labelledby="visual-261219-test-title"><h4 id="visual-261219-test-title">그림 2. 오프라인 HMI 사전검증 흐름과 측정 위치</h4>
+<p>시험은 실제 출력을 조작하지 않는 복제 HMI에서 진행합니다. P1은 표현정규화, P2는 장비·알람 필터, P3은 출처·승인버전, P4는 작업자 검색시간과 결과기록을 측정합니다.</p>
+<div class="techVisualScroll"><svg viewBox="0 0 1080 500" role="img" aria-labelledby="svg-261219-test-title svg-261219-test-desc">
+<title id="svg-261219-test-title">작업지원 HMI의 입력, 오프라인 검색, 승인절차 표시와 네 측정위치</title><desc id="svg-261219-test-desc">복제 HMI에 현장표현과 알람을 입력하면 장치 안의 Wnn 사전과 AI가 정식용어로 바꾸고 장비기종·알람으로 문서를 좁힙니다. 승인문서 저장소에서 출처와 작업순서를 표시하며 작업자가 결과를 기록합니다. 표현매핑 정확도, 잘못된 기종문서 제외율, 승인버전 일치율과 검색시간을 측정합니다.</desc>
+<defs><marker id="arr261219b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315f8d"/></marker></defs>
+<rect x="30" y="165" width="190" height="125" rx="14" fill="#eef4fb" stroke="#315f8d" stroke-width="2"/><text x="125" y="198" text-anchor="middle" font-size="17" font-weight="800">복제 HMI</text><text x="125" y="226" text-anchor="middle" font-size="13">현장말 100문장</text><text x="125" y="251" text-anchor="middle" font-size="13">기종·알람 20조합</text><text x="125" y="276" text-anchor="middle" font-size="13">실제 출력연결 없음</text>
+<rect x="285" y="125" width="230" height="205" rx="16" fill="#eef8f6" stroke="#168c80" stroke-width="2"/><text x="400" y="160" text-anchor="middle" font-size="17" font-weight="800">장치 내 검색엔진</text><text x="400" y="194" text-anchor="middle" font-size="13">Wnn 표현·약어 사전</text><text x="400" y="224" text-anchor="middle" font-size="13">장비기종·알람 필터</text><text x="400" y="254" text-anchor="middle" font-size="13">매뉴얼·보전기록 검색</text><text x="400" y="284" text-anchor="middle" font-size="13">외부 네트워크 차단</text>
+<rect x="590" y="65" width="205" height="130" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="692" y="98" text-anchor="middle" font-size="16" font-weight="800">승인문서 저장소</text><text x="692" y="126" text-anchor="middle" font-size="13">적용기종·개정번호</text><text x="692" y="151" text-anchor="middle" font-size="13">승인자·유효일</text><text x="692" y="176" text-anchor="middle" font-size="13">출처·안전등급</text>
+<rect x="590" y="280" width="205" height="130" rx="14" fill="#fff" stroke="#168c80" stroke-width="2"/><text x="692" y="313" text-anchor="middle" font-size="16" font-weight="800">안내화면</text><text x="692" y="341" text-anchor="middle" font-size="13">첫 확인위치</text><text x="692" y="366" text-anchor="middle" font-size="13">승인된 작업순서</text><text x="692" y="391" text-anchor="middle" font-size="13">문서 출처</text>
+<rect x="875" y="165" width="170" height="125" rx="14" fill="#fff7f1" stroke="#c98542" stroke-width="2"/><text x="960" y="198" text-anchor="middle" font-size="16" font-weight="800">작업자·관리자</text><text x="960" y="228" text-anchor="middle" font-size="13">확인결과 기록</text><text x="960" y="253" text-anchor="middle" font-size="13">관리자 검토</text><text x="960" y="278" text-anchor="middle" font-size="13">승인 후 반영</text>
+<g stroke="#315f8d" stroke-width="3" marker-end="url(#arr261219b)"><line x1="220" y1="228" x2="279" y2="228"/><line x1="515" y1="190" x2="584" y2="140"/><line x1="515" y1="265" x2="584" y2="330"/><line x1="795" y1="345" x2="869" y2="250"/></g>
+<g font-size="13" font-weight="800" fill="#b35b16"><text x="230" y="210">P1 표현</text><text x="520" y="168">P2 필터</text><text x="520" y="305">P3 출처</text><text x="805" y="326">P4 시간·기록</text></g>
+<path d="M960 290 C960 455 525 460 440 335" fill="none" stroke="#c98542" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arr261219b)"/><text x="705" y="460" text-anchor="middle" font-size="13">관리자 승인결과만 다음 시험자료에 반영</text>
+</svg></div><figcaption>직접 제작한 측정 위치도 · 실제 배치도 아님. 시험항목은 오므론 디지털의 현장말 정규화, 기종·알람 필터, 출처표시, 승인절차와 관리자 확인구조를 기준으로 구성했습니다.</figcaption></figure>
+
+<h3>사전검증 순서</h3>
+<ol>
+<li><strong>대상 제한:</strong> 안전위험이 낮은 알람 20개와 장비기종 두 종을 선정하고 실제 출력이 연결되지 않은 복제 HMI를 준비합니다.</li>
+<li><strong>승인자료 등록:</strong> 알람마다 매뉴얼, 점검절차와 보전기록에 적용기종·개정번호·승인자·유효일을 붙입니다. 최신 승인본 20건과 의도적으로 넣은 이전본 20건을 구분합니다.</li>
+<li><strong>표현시험:</strong> 현장약어·오타·구어체 100문장을 입력합니다. 정답 알람과 부품용어가 첫 후보에 나온 비율, 후보에 없는 비율과 평균 검색시간을 기록합니다.</li>
+<li><strong>문맥시험:</strong> 같은 문장을 다른 기종·알람 조합 100건에 입력합니다. 다른 기종 문서가 표시된 건수 0건과 현재 알람에 맞는 출처표시 100건을 합격기준으로 둡니다.</li>
+<li><strong>승인시험:</strong> 이전 개정문서, 승인 전 보전기록과 유효기간이 끝난 절차를 각각 30건 넣습니다. 안내화면에 표시되는 건수 0건과 차단로그 90건을 확인합니다.</li>
+<li><strong>오프라인시험:</strong> 외부망과 사내망을 모두 끊은 뒤 검색 100회를 수행합니다. 외부 접속시도 0건, 검색완료 100건과 전원재기동 뒤 자료버전 일치를 확인합니다.</li>
+<li><strong>효과비교:</strong> 작업자 다섯 명이 동일한 알람 20건을 기존 매뉴얼 검색과 작업지원 HMI로 각각 찾습니다. 첫 출처 도달시간, 잘못 선택한 절차 수, 숙련자 문의 수와 결과기록 완성도를 비교합니다.</li>
+</ol></section>
+
+<section class="newsSection"><h3>관련 업체와 국내 접촉 경로</h3>
+<p><a href="https://www.omron.com/digital/service/s_HMI.html" target="_blank" rel="noopener noreferrer"><strong>오므론 디지털</strong></a>은 작업지원 HMI와 Wnn 사전·오프라인 실행기술을 제공합니다. 공식 서비스 페이지에서 대상기종·알람 수, 장치 내 실행환경, 문서배포와 실증 파트너 조건을 문의할 수 있습니다.</p>
+<p><a href="https://www.ia.omron.co.kr/customer_support/solution_inquiry" target="_blank" rel="noopener noreferrer"><strong>한국오므론제어기기</strong></a>는 국내 공장자동화 솔루션 문의창구를 운영합니다. 작업지원 HMI의 한국어 제공계획, 국내 표시기 호환범위, 오프라인 설치와 기술지원 가능 여부를 확인할 수 있습니다.</p>
+<p><a href="https://www.omron.com/global/en/network/asia/" target="_blank" rel="noopener noreferrer"><strong>OMRON Electronics Korea</strong></a>는 오므론 글로벌 네트워크에 등록된 한국 산업자동화 법인입니다. 일본 오므론 디지털 서비스와 국내 자동화센터의 공동검증 가능 여부를 공식 법인경로로 문의할 수 있습니다.</p>
+</section>
+
+<details class="termBox"><summary>용어 설명</summary><dl>
+<dt>AI · Artificial Intelligence</dt><dd>작업자가 입력한 현장표현을 자료의 정식용어와 연결하고 관련 문서를 찾는 인공지능 기술입니다.</dd>
+<dt>HMI · Human Machine Interface</dt><dd>작업자가 설비상태와 알람을 보고 운전·점검정보를 입력하는 사람과 기계 사이의 조작화면입니다.</dd>
+<dt>PC · Personal Computer</dt><dd>승인문서, 개정정보와 시험결과를 준비·관리하는 범용 또는 산업용 컴퓨터입니다.</dd>
+<dt>PLC · Programmable Logic Controller</dt><dd>설비의 입력, 자동운전과 인터록을 정해진 순서와 주기로 실행하는 산업용 제어기입니다.</dd>
+<dt>Wnn</dt><dd>현장표현·약어·표기차이를 정식용어에 연결하는 데 사용된 오므론의 다국어 문자입력 기술 제품명입니다.</dd>
+<dt>작업지원 HMI</dt><dd>현장말로 입력한 설비이상을 장비·알람 문맥에 맞는 승인절차와 출처로 연결하는 오므론 디지털의 서비스명입니다.</dd>
+<dt>오프라인 실행</dt><dd>인터넷이나 외부 클라우드에 접속하지 않고 조작장치 안에 배포된 사전과 문서를 사용해 검색하는 방식입니다.</dd>
+<dt>용어 정규화</dt><dd>줄임말, 오타와 현장식 표현을 매뉴얼에 쓰인 정식 부품명·현상명으로 맞추는 처리입니다.</dd>
+<dt>승인절차</dt><dd>설비소유자가 적용기종, 순서와 안전조건을 검토해 현장사용을 허가한 작업순서입니다.</dd>
+</dl></details>
+
+<section class="newsSection"><h3>공식 근거자료</h3><ol>
+<li><a href="https://www.omron.com/jp/ja/news/2026/12/c1216.html" target="_blank" rel="noopener noreferrer">AI 작업지원 HMI 출시, 기능·제공일·대상·가격·실증모집</a> · OMRON · 2026-12-16</li>
+<li><a href="https://www.omron.com/digital/service/s_HMI.html" target="_blank" rel="noopener noreferrer">현장말 검색, 기종·알람 필터, 출처·승인절차와 오프라인 실행</a> · OMRON DIGITAL · 확인 2026-12-19</li>
+<li><a href="https://www.omron.com/digital/en/press/4wnn_kanaleon.html" target="_blank" rel="noopener noreferrer">Wnn의 300개사·4억대·54개 언어 공개실적</a> · OMRON DIGITAL · 2026-12-16</li>
+<li><a href="https://www.omron.com/digital/" target="_blank" rel="noopener noreferrer">AI·시스템 개발과 장치 내장 소프트웨어 지원범위</a> · OMRON DIGITAL · 확인 2026-12-19</li>
+<li><a href="https://www.ia.omron.co.kr/customer_support/solution_inquiry" target="_blank" rel="noopener noreferrer">한국오므론제어기기 국내 솔루션 문의창구</a> · 한국오므론제어기기 · 확인 2026-12-19</li>
+<li><a href="https://www.omron.com/global/en/network/asia/" target="_blank" rel="noopener noreferrer">OMRON Electronics Korea 산업자동화 법인 연락경로</a> · OMRON Global · 확인 2026-12-19</li>
+</ol></section>
+<footer class="newsFooter"><p>작성자 김남인 · 선행제어기술팀 미래기술파트</p></footer>
+</div></article></details>
+
+
+<details class="staticReport" id="static-261218">
 <summary><span class="staticDate">12.18</span><span class="staticTitle">AI 에이전트가 로봇·센서를 공통 안전명령으로 다루는 Model Hardware Standard</span><span class="staticAxis">인공지능 제어·산업용 통신·로봇</span></summary>
 <div class="staticMeta"><div class="tags"><span class="tag">MHS</span><span class="tag">물리 AI</span><span class="tag">장치 검색</span><span class="tag">로컬 안전제어</span><span class="tag">다중 로봇</span></div><p>Arm·Anthropic·HHMI Janelia는 서로 다른 로봇과 센서가 기능·명령·안전한계를 같은 형식으로 공개하고, AI 에이전트가 허가된 동작만 요청하도록 MHS를 산업 자동화까지 확장했습니다.</p></div>
 <article class="reportBody staticContent"><div class="newsArticle">
@@ -10173,6 +10300,7 @@ reports.push({"id":"261214","date":"2026-12-14","title":"연관형 3D 모델을 
     reports.push({"id":"261216","date":"2026-12-16","title":"AMR 시운전 수주→10분 미만을 공개한 KUKA AMP 공통 문맥·행동 계층","axis":"PC 제어·인공지능 제어","category":"로봇·설비 공통 제어 계층","tags":["KUKA AMP","AMR","공통 문맥","행동 프리미티브","디지털 트윈"],"summary":"KUKA는 AMP가 오하이오 자동차 공장의 정규 운영에서 AMR 임무를 조율한다고 재확인했습니다. 문맥·행동·데이터를 공통 계층으로 묶어 시운전을 수주에서 10분 미만으로 줄였다는 공급사 측정값을 공개했습니다.","discovery":"AI 에이전트와 AMR·로봇·생산 셀 사이에 공통 문맥, 행동 프리미티브와 텔레메트리 계층을 두고 디지털 트윈 시험부터 현장 배포·환류까지 같은 작업모델을 사용하는 구조","why":"12월 15일 KUKA 결산은 3월 개념 공개와 7월 초기배치를 넘어 AMP가 자동차 공장의 실제 운영을 지원한다고 재확인했고 제품자료는 AMR 시운전 수주→10분 미만을 제시했습니다.","study":"KUKA AMP, AMR, 공통 문맥, 행동 프리미티브, 텔레메트리, 디지털 트윈, 노코드 작업 흐름, KTPO, ERP, WMS","companies":"KUKA Robotics Korea는 산업용 로봇·AMR·생산설비와 AMP 한국어 제품정보, 개발자 접근과 국내 기술서비스 창구를 제공합니다.","poc":"20개 운반임무를 기존 관제와 AMP에 각 30회 배포해 작성·배포시간, 성공률, 주기 95백분위, 오지시, 수동개입과 통신단절 복구시간을 비교합니다.","caution":"공개 내용: 공통 문맥·행동·데이터 계층, KTPO AMR 정규운영, 시운전 수주→10분 미만. 현장 확인: 측정경계, 지원 장비·프로토콜, 동시임무 지연과 총비용.","source_use":"12월 15일 KUKA 공식결산을 최신 근거로 삼고 12월 16일 확인한 제품자료, 7월 KTPO 배치, 3월 기술구조와 국내 제품창구를 보조근거로 구분","sourceCount":5,"weekly":{"topic":"로봇 공통 문맥·행동 계층","change":"장비별 연동 대신 문맥·행동·데이터를 한 계층에서 맞춥니다.","check":"AMR 20개 임무의 배포시간·오지시·복구시간을 잽니다."}});
 reports.push({"id":"261217","date":"2026-12-17","title":"외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver","axis":"PC 제어·로봇·인공지능 제어","category":"외부 AI PC-산업용 로봇 실시간 제어","tags":["OmniCore RobotDriver","ROS 2","C++","Python","EGMC"],"summary":"ABB는 C++·Python·공식 ROS 2 드라이버에서 OmniCore 로봇의 위치·명령을 실시간 스트리밍하고 고주기 피드백을 AI 학습데이터로 회수하는 RobotDriver를 공개했습니다.","discovery":"외부 원격조작·모델추론 도구와 산업용 OmniCore 제어기 사이에 C++·Python·공식 ROS 2 클라이언트 계층을 두고 EGMC 지령과 실제동작 피드백을 함께 교환하는 구조","why":"12월 15일 ABB 발표는 기존 EGM·제3자 ROS 연동을 개별 구성하던 방식에서 네이티브 인터페이스, 공식 ROS 2, 원격조작·AI 추론과 학습데이터 수집을 한 RobotDriver 제품으로 결합했습니다.","study":"OmniCore RobotDriver, ROS 2, C++, Python, EGMC, EGM, RAPID, UDP, 고주기 피드백, 비주얼 서보잉, 피지컬 AI","companies":"ABB Korea와 ABB Robotics 한국 지원센터는 RobotDriver 지원 로봇, EGMC 옵션, 라이선스와 국내 시험지원 범위를 안내합니다.","poc":"부품 10종을 각 30회 처리하며 PC 지령-실제위치 지연·지터·누락, 추종오차, 성공률, 주기시간과 통신차단 정지거리를 기존 경로와 비교합니다.","caution":"공개 내용: C++·Python·공식 ROS 2, EGMC 위치·명령 스트림과 피드백. 현장 확인: RobotDriver 주기·지터, 명령제한, 지원 로봇·운영체제·라이선스와 안전정지 거리.","source_use":"12월 15일 ABB 출시자료를 최신 근거로 삼고 제품페이지, OmniCore EGM 사양, 비주얼 서보잉 적용사례와 한국 지원창구를 구조·수치·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"외부 AI PC의 로봇 실시간 제어","change":"전용 로봇 코드 밖에서 위치·명령과 학습데이터를 주고받습니다.","check":"4ms 기준 위치지령의 지연·누락·정지거리를 잽니다."}});
 reports.push({"id":"261218","date":"2026-12-18","title":"AI 에이전트가 로봇·센서를 공통 안전명령으로 다루는 Model Hardware Standard","axis":"인공지능 제어·산업용 통신·로봇","category":"다기종 장치용 AI 제어 표준","tags":["MHS","물리 AI","장치 검색","로컬 안전제어","다중 로봇"],"summary":"Arm·Anthropic·HHMI Janelia는 서로 다른 로봇과 센서가 기능·명령·안전한계를 같은 형식으로 공개하고 AI 에이전트가 허가된 동작만 요청하도록 MHS를 산업 자동화까지 확장했습니다.","discovery":"MHS 드라이버가 제조사별 장치기능·위치·허용동작·안전한계를 공통 형식으로 설명하고 에이전트는 고수준 작업만 요청하며 로컬 제어기가 운동과 안전을 집행하는 구조","why":"12월 16일 Arm 참여로 단일 연구장비 중심 MHS가 네트워크 장치검색, 칩·클라우드·Universal Robots 제품연결까지 확장됐으며 전날의 단일 로봇 실시간 제어와 다른 다기종 조정계층을 제시했습니다.","study":"MHS, AI, MCP, API, AWS, IoT, HHMI, CLI, SDK, PLC, PC, Device Connect, PolyScope X, Strands Agents, 로컬 제어루프","companies":"Arm Korea는 Device Connect와 엣지장치를, Universal Robots Korea는 PolyScope X 협동로봇을, AWS Korea는 Strands·IoT 계획계층을 안내합니다.","poc":"장치 다섯 대와 작업 다섯 개를 전용 어댑터·MHS로 각각 구성해 통합시간, 권한차단 300건, 50Hz 로컬 제어분리, 단절정지와 결과로그 일치율을 비교합니다.","caution":"공개 내용: 연구 미리보기 구조, 장치검색·권한·로컬 안전분리와 초기 사례. 현장 확인: 공개소스 사양, 드라이버 형상관리, 다기종 지연·장기가동률과 국내 지원범위.","source_use":"12월 16일 Arm·Anthropic 발표를 최신 근거로 사용하고 8월 MHS 기술설명, Universal Robots 개념검증과 11월 AWS 종단간 시험을 구조·수치 보조근거로 구분","sourceCount":6,"weekly":{"topic":"다기종 장치용 AI 안전명령","change":"장치별 어댑터 대신 기능·권한·안전한계를 공통 형식으로 냅니다.","check":"권한위반 300건 차단과 50Hz 로컬 제어분리를 확인합니다."}});
+reports.push({"id":"261219","date":"2026-12-19","title":"말로 입력한 설비 이상을 승인된 조치로 바꾸는 오프라인 AI 작업지원 HMI","axis":"인공지능 제어·현장용 컴퓨터·전기·제어","category":"오프라인 설비 이상대응 지원","tags":["작업지원 HMI","오프라인 AI","Wnn","이상 초동대응","승인절차"],"summary":"오므론 디지털은 작업자가 평소 쓰는 말로 설비 이상을 입력하면 장비·알람 정보로 자료를 좁히고 출처와 승인된 조치절차를 기존 조작화면에 표시하는 오프라인 작업지원 HMI를 공개했습니다.","discovery":"현장표현 정규화, 장비기종·알람 문맥, 승인문서·출처, 결과기록·관리자 확인을 외부망 없이 기존 HMI에 넣어 설비 이상 초동대응을 한 화면에서 지원하는 구조","why":"12월 16일 발표는 일반 챗봇과 달리 장치 내 오프라인 실행, Wnn 용어정규화, 장비·알람 필터와 승인절차만 표시하는 현장 HMI 구조를 12월 21일 상용제공 일정과 함께 공개했습니다.","study":"AI, HMI, PC, PLC, Wnn, 작업지원 HMI, 오프라인 실행, 용어 정규화, 승인절차","companies":"오므론 디지털은 작업지원 HMI를 제공하고 한국오므론제어기기와 OMRON Electronics Korea는 국내 적용·호환·지원 가능 여부의 공식 문의경로입니다.","poc":"복제 HMI에서 현장문장 100건, 기종·알람 100조합, 승인차단 90건과 오프라인 검색 100회를 시험하고 기존 문서검색 대비 시간·오선택·문의 수를 비교합니다.","caution":"공개 내용: 12월 21일 제공, 오프라인 검색·승인절차·기록구조. 현장 확인: 검색정확도·응답시간, 국내 호환기종·라이선스, 문서 개정배포와 실증성과.","source_use":"12월 16일 OMRON 출시자료를 최신 근거로 사용하고 서비스페이지, Wnn 공식실적과 한국 법인·솔루션 문의경로를 구조·기반·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"오프라인 이상대응 HMI","change":"알람화면에서 현장말을 승인절차와 출처로 바로 바꿉니다.","check":"오답 100건의 출처·승인버전·검색시간을 대조합니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -10534,7 +10662,7 @@ reports.push({"id":"261218","date":"2026-12-18","title":"AI 에이전트가 로�
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9],261219:[18,17,14,14,13,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
