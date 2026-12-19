@@ -151,7 +151,149 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261219" open>
+<details class="staticReport" id="static-261220" open>
+  <summary><span class="staticDate">12.20</span><span class="staticTitle">로봇·서보·I/O·비전을 한 PC 제어계층에 묶는 가와사키-베크호프 개방형 컨트롤러 구상</span><span class="staticAxis">PC 제어·로봇·산업용 통신</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">PC 기반 제어</span><span class="tag">개방형 로봇 제어</span><span class="tag">EtherCAT</span><span class="tag">TwinCAT</span><span class="tag">차세대 컨트롤러</span></div><p>가와사키중공업과 베크호프는 로봇의 실시간 모션, 설비 I/O, 비전, 컨베이어와 서보를 하나의 개방형 제어계층에서 다루는 차세대 로봇 컨트롤러 협업 구상을 공개했습니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader"><p class="newsKicker">PC 기반 개방형 로봇 제어 · 2026-12-20</p><h2>로봇·서보·I/O·비전을 한 PC 제어계층에 묶는 가와사키-베크호프 개방형 컨트롤러 구상</h2>
+      <p class="newsLead">베크호프 미국법인은 2026년 12월 14일 가와사키중공업과 체결한 차세대 로봇 제어 협업 내용을 북미 공식 페이지에 다시 공개했습니다. 양사가 11월 27일 발표한 원문은 가와사키 차세대 컨트롤러가 로봇의 실시간 모션과 시스템 제어를 담당하고, EtherCAT으로 컨베이어·서보·설비·I/O·비전을 연결하며, 개방형 소프트웨어 플랫폼에서 TwinCAT을 사용할 수 있는 구성을 제시합니다. 최근 24시간에는 이보다 새로운 자동화 구조 발표가 확인되지 않았으므로, 오늘 리포트는 새 제품 출시로 포장하지 않고 지난 일주일에 공식 채널에서 다시 제시된 PC 기반 개방형 로봇 제어의 후속 확인항목을 다룹니다.</p>
+    </header>
+
+    <section class="newsSection"><h3>주요 내용</h3>
+      <p><strong>확인된 사실.</strong> 가와사키중공업과 베크호프는 독일 뉘른베르크의 SPS 2026에서 차세대 로봇 시스템 협력 양해각서를 체결했습니다. 공개한 협력범위는 세 가지입니다. 첫째, 가와사키 산업용 로봇 시스템에 EtherCAT을 통합합니다. 둘째, PC 기반 제어와 TwinCAT을 차세대 로봇 시스템에 적용할 가능성을 검토합니다. 셋째, 시스템 통합업체를 포함한 교육·지원체계를 공동으로 마련합니다.</p>
+      <p><strong>공급사 설명.</strong> 양사는 로봇, 센서, 비전과 자동화설비를 PC 기반 제어환경에 모으면 사용자가 하드웨어와 소프트웨어를 더 자유롭게 선택하고 구현효율을 높일 수 있다고 설명합니다. 발표문은 상용 출시일, 지원 로봇기종, 제어주기, 안전등급과 양산현장 성과를 제시하지 않았습니다.</p>
+      <p><strong>작성자 해석.</strong> 이번 자료의 새 결합점은 범용 EtherCAT 장치만 로봇 주변에 붙이는 수준이 아닙니다. 로봇 제조사가 차세대 컨트롤러의 중앙 기능으로 개방형 소프트웨어 플랫폼, 안전·보안, 실시간 모션과 시스템 제어를 함께 배치하고 TwinCAT 사용 가능성을 명시했습니다. 로봇 전용 제어기와 외부 설비 제어기를 직렬로 연동하던 구조에서, 로봇과 주변공정의 실행경계를 어디까지 하나의 PC 제어계층으로 옮길 수 있는지가 후속 시험의 대상입니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>선정 이유</h3>
+      <p>12월 14일 베크호프 공식 페이지는 11월 27일 공동 발표를 북미 시장에 다시 공개했으며, 12월 17일과 18일 공식자료에서도 외부 AI 컴퓨터와 로봇의 실시간 명령연결, 여러 제조사의 장치를 공통 기능으로 다루는 제어계층이 연속해서 등장했습니다. 오늘 자료는 새 제품 발표가 아니라 이 반복 흐름에서 로봇 제조사와 PC 제어 공급사가 공동으로 제시한 실제 장치 배치도를 확인할 수 있다는 이유로 선정했습니다. 기존 리포트가 외부 컴퓨터의 위치명령 스트림과 공통 장치명령을 다뤘다면, 이번 자료는 로봇 컨트롤러 내부의 실시간 모션·안전·시스템 제어와 주변 EtherCAT 장치의 배치를 한 구조로 보여줍니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>기술 구조와 작동 과정</h3>
+      <p>가와사키가 공개한 차세대 컨트롤러는 중앙에서 개방형 소프트웨어 플랫폼, 안전·보안, 실시간 모션과 시스템 제어를 수행합니다. 컨트롤러의 로봇측 포트는 산업용 로봇을 구동합니다. 설비측 EtherCAT 망은 컨베이어, 서보, 공정장비, I/O와 비전을 같은 네트워크에 연결합니다. 상위측은 HMI, IT·클라우드와 다른 네트워크를 연결하는 구성을 표시합니다. 공개 도면은 TwinCAT을 사용할 수 있다고 명시하지만, 각 기능이 어느 프로세서 코어와 태스크에서 실행되는지는 공개하지 않았습니다.</p>
+      <ol>
+        <li>공정 PC 또는 HMI가 생산품종과 작업명령을 차세대 컨트롤러에 전달합니다.</li>
+        <li>컨트롤러의 시스템 제어가 로봇 궤적, 컨베이어 이송, 비전 촬영과 설비 I/O 순서를 배정합니다.</li>
+        <li>실시간 모션 태스크가 로봇축을 구동하고 EtherCAT 주기가 서보·I/O·비전의 공정데이터를 교환합니다.</li>
+        <li>안전·보안 계층이 허용된 장치와 명령경로를 제한하고, 상위 HMI와 IT 시스템은 운전상태와 생산기록을 읽습니다.</li>
+        <li>고장 시 진단도구가 로봇 상태, EtherCAT 장치상태와 태스크 실행시간을 같은 시간축에서 비교합니다.</li>
+      </ol>
+
+      <figure class="techVisual"><figcaption><strong>그림 1. 분리형 로봇 셀과 발표된 개방형 차세대 컨트롤러 비교</strong><br>왼쪽은 비교 기준인 분리형 통합에서 로봇 제어기, 외부 설비제어, 비전 컴퓨터와 HMI가 개별 인터페이스로 이어지는 모습을 표시합니다. 오른쪽은 공동 발표 도면에 나온 차세대 컨트롤러의 기능과 EtherCAT 장치 범위를 옮겨 그렸습니다. 직접 제작한 설명도이며 실제 배치도는 아닙니다.</figcaption>
+        <div class="techVisualScroll"><svg viewBox="0 0 1120 650" role="img" aria-labelledby="svg-261220-a-title svg-261220-a-desc">
+          <title id="svg-261220-a-title">분리형 로봇 셀과 가와사키 차세대 개방형 컨트롤러 비교</title>
+          <desc id="svg-261220-a-desc">기존 비교구조는 로봇 제어기와 외부 PLC, 비전 PC, HMI가 별도 인터페이스로 연결됩니다. 발표구조는 개방형 소프트웨어 플랫폼, 안전과 보안, 실시간 모션, 시스템 제어를 중앙 컨트롤러에 두고 EtherCAT으로 컨베이어, 서보, 설비, I/O와 비전을 연결합니다.</desc>
+          <rect x="15" y="15" width="535" height="610" rx="20" fill="#fff7ed" stroke="#c97a21" stroke-width="3"/>
+          <rect x="570" y="15" width="535" height="610" rx="20" fill="#eefaf7" stroke="#087f6d" stroke-width="3"/>
+          <text x="40" y="55" font-size="25" font-weight="800" fill="#7a3e00">비교 기준: 분리형 통합</text>
+          <text x="595" y="55" font-size="25" font-weight="800" fill="#075f53">공식 발표: 차세대 개방형 제어</text>
+          <rect x="65" y="95" width="190" height="78" rx="12" fill="#fde4c7" stroke="#b45e0b"/><text x="160" y="126" text-anchor="middle" font-size="20" font-weight="700">로봇 전용 제어기</text><text x="160" y="153" text-anchor="middle" font-size="17">로봇 모션</text>
+          <rect x="310" y="95" width="190" height="78" rx="12" fill="#fde4c7" stroke="#b45e0b"/><text x="405" y="126" text-anchor="middle" font-size="20" font-weight="700">외부 설비 제어</text><text x="405" y="153" text-anchor="middle" font-size="17">컨베이어·서보·I/O</text>
+          <rect x="65" y="235" width="190" height="78" rx="12" fill="#fde4c7" stroke="#b45e0b"/><text x="160" y="266" text-anchor="middle" font-size="20" font-weight="700">비전 PC</text><text x="160" y="293" text-anchor="middle" font-size="17">촬영·검사결과</text>
+          <rect x="310" y="235" width="190" height="78" rx="12" fill="#fde4c7" stroke="#b45e0b"/><text x="405" y="266" text-anchor="middle" font-size="20" font-weight="700">HMI·상위 시스템</text><text x="405" y="293" text-anchor="middle" font-size="17">운전·생산정보</text>
+          <path d="M255 134 H310 M160 173 V235 M405 173 V235 M255 274 H310" stroke="#8d4c13" stroke-width="5" stroke-dasharray="10 8"/>
+          <text x="282" y="355" text-anchor="middle" font-size="19" font-weight="700" fill="#7a3e00">장치별 통신·시간축·진단도구를 따로 맞춤</text>
+          <rect x="615" y="88" width="445" height="180" rx="14" fill="#cfeee8" stroke="#087f6d" stroke-width="2"/>
+          <text x="837" y="122" text-anchor="middle" font-size="22" font-weight="800">가와사키 차세대 컨트롤러</text>
+          <text x="650" y="157" font-size="18">• 개방형 소프트웨어 플랫폼</text><text x="650" y="188" font-size="18">• 안전·보안</text><text x="650" y="219" font-size="18">• 실시간 모션·시스템 제어</text><text x="650" y="250" font-size="18">• TwinCAT 사용 가능</text>
+          <rect x="615" y="305" width="445" height="58" rx="10" fill="#fff" stroke="#087f6d"/><text x="837" y="341" text-anchor="middle" font-size="21" font-weight="800">EtherCAT 실시간 통신</text>
+          <path d="M837 268 V305 M837 363 V397" stroke="#087f6d" stroke-width="6"/>
+          <rect x="600" y="397" width="132" height="62" rx="10" fill="#fff" stroke="#087f6d"/><text x="666" y="435" text-anchor="middle" font-size="18">컨베이어</text>
+          <rect x="745" y="397" width="132" height="62" rx="10" fill="#fff" stroke="#087f6d"/><text x="811" y="435" text-anchor="middle" font-size="18">서보·설비</text>
+          <rect x="890" y="397" width="132" height="62" rx="10" fill="#fff" stroke="#087f6d"/><text x="956" y="435" text-anchor="middle" font-size="18">I/O·비전</text>
+          <path d="M837 363 V382 H666 V397 M837 382 H811 V397 M837 382 H956 V397" stroke="#087f6d" stroke-width="4" fill="none"/>
+          <rect x="615" y="510" width="200" height="66" rx="10" fill="#fff" stroke="#087f6d"/><text x="715" y="538" text-anchor="middle" font-size="18">로봇</text><text x="715" y="563" text-anchor="middle" font-size="16">실시간 모션</text>
+          <rect x="860" y="510" width="200" height="66" rx="10" fill="#fff" stroke="#087f6d"/><text x="960" y="538" text-anchor="middle" font-size="18">HMI·IT·클라우드</text><text x="960" y="563" text-anchor="middle" font-size="16">상위 연결</text>
+          <path d="M715 510 V485 H837 V268 M960 510 V485 H837" stroke="#087f6d" stroke-width="4" fill="none"/>
+          <text x="837" y="610" text-anchor="middle" font-size="17" fill="#075f53">공개자료 수치: 제어주기·안전등급·출시일 미공개</text>
+        </svg></div>
+        <p>수치 근거: 공동 발표는 장치범위와 기능배치를 공개했으며 제어주기, 지터, 안전정지시간과 상용 출시일은 공개하지 않았습니다. 따라서 그림에는 성능수치를 넣지 않고 공개된 연결관계만 표시했습니다.</p>
+      </figure>
+    </section>
+
+    <section class="newsSection"><h3>기존 방식과 달라지는 점</h3>
+      <p>통상적인 로봇 셀은 로봇 전용 제어기가 축보간을 수행하고 외부 PLC가 컨베이어와 공정 I/O를 제어하며, 비전 컴퓨터와 HMI가 제조사별 인터페이스로 데이터를 교환합니다. 작업순서가 바뀌면 로봇 프로그램, PLC 논리, 비전 트리거와 상위 데이터태그를 각각 수정한 뒤 통신시점을 다시 맞춥니다.</p>
+      <p>공동 발표 구조는 가와사키 차세대 컨트롤러 안에 실시간 모션과 시스템 제어를 함께 배치하고, EtherCAT을 통해 컨베이어·서보·설비·I/O·비전을 같은 장치모델과 시간축으로 다룰 가능성을 제시합니다. TwinCAT 적용범위가 확정되면 로봇 주변공정의 태스크, 진단과 형상관리를 PC 기반 개발환경에서 통합할 수 있습니다. 다만 로봇 안전기능과 일반 공정제어가 같은 하드웨어에서 실행되는지, 논리적으로만 통합되는지는 제품사양 공개 후 구분해야 합니다.</p>
+    </section>
+
+    <section class="newsSection prosCons"><div class="pros"><h3>장점</h3><ul>
+      <li>로봇, 서보, I/O와 비전의 상태를 동일한 EtherCAT 시간축으로 수집하면 동작불일치 원인을 장치별 로그보다 빠르게 대조할 수 있습니다.</li>
+      <li>개방형 소프트웨어 플랫폼이 공개 인터페이스를 제공하면 시스템 통합업체가 로봇 제조사 전용 게이트웨이 수를 줄이고 공정별 기능을 재사용할 수 있습니다.</li>
+      <li>PC 기반 제어환경에서 모션, 통신, 측정과 비전을 함께 배치하면 공정 PC의 분석결과를 실시간 제어와 분리된 승인경로로 전달하기 쉽습니다.</li>
+    </ul></div><div class="cons"><h3>한계</h3><ul>
+      <li>양해각서는 협력범위를 정한 단계이며 지원 로봇기종, 하드웨어 구성, 개발도구, 라이선스와 출시일을 공개하지 않았습니다.</li>
+      <li>제어주기, 지터, 네트워크 노드 수, 안전등급과 고장복구시간이 없으므로 기존 로봇 제어기보다 성능이 높다고 판단할 근거가 아직 없습니다.</li>
+      <li>로봇과 주변설비를 한 제어계층에 모으면 변경영향 범위가 넓어질 수 있으므로 태스크 우선순위, 자원격리와 안전영역 분리를 시험해야 합니다.</li>
+    </ul></div></section>
+
+    <section class="newsSection"><h3>공개된 적용 사례</h3>
+      <p>가와사키중공업은 2025년 국제로봇전시회에서 EtherCAT 기반 차세대 로봇 제어개념을 처음 전시했습니다. 2026년 SPS 공동자료의 구성도는 중앙 컨트롤러가 두 대의 로봇, HMI, IT·클라우드, 다른 네트워크와 연결되고 EtherCAT으로 컨베이어·서보·공정장비·I/O·비전을 연결하는 예시를 제시합니다. 현재 공개사례는 전시개념과 협업범위이며, 고객 생산라인의 가동률·사이클타임·불량률 수치는 발표되지 않았습니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+      <p>일반 조립·가공공정에서는 로봇의 작업완료 신호, 컨베이어 위치, 서보 위치, 비전 판정과 공정 I/O를 한 타임스탬프로 수집하는 시험부터 연결할 수 있습니다. 공정 PC는 품종·작업명령과 분석결과를 비실시간 채널로 전달하고, 차세대 컨트롤러는 로봇 모션과 EtherCAT 공정데이터를 실시간 태스크에서 처리하는 경계를 유지해야 합니다. 첫 검토범위는 자동운전 전체가 아니라 복제 셀의 한 공정으로 제한하고, 기존 로봇 제어기와 외부 설비제어 조합을 비교 기준으로 둡니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>사전검증 순서</h3>
+      <ol>
+        <li><strong>기능범위 확인:</strong> 가와사키와 베크호프 국내 창구에 지원 로봇기종, TwinCAT 실행위치, EtherCAT 종속장치 수, 안전기능 분리방식과 출시계획을 같은 질문서로 보냅니다.</li>
+        <li><strong>시간동기 시험:</strong> 복제 셀에서 로봇 완료신호, 서보 위치와 비전 트리거를 8시간 수집합니다. 기존 구성과 후보 구성의 99.9백분위 시간차, 누락 프레임과 타임스탬프 역전을 비교합니다.</li>
+        <li><strong>부하시험:</strong> 비전 데이터와 상위 로그를 최대 계획량으로 전송하면서 실시간 태스크 주기와 지터를 기록합니다. 합격기준은 기존 구성의 99.9백분위 주기보다 10% 이상 악화되지 않고 제어 프레임 누락이 0건인 조건으로 제안합니다.</li>
+        <li><strong>고장격리 시험:</strong> EtherCAT 장치 한 대 단선, 비전 처리지연, 상위 네트워크 단절과 비실시간 소프트웨어 과부하를 각각 발생시킵니다. 로봇 안전정지, 영향받은 장치범위, 경보발생시간과 정상복귀시간을 시험별로 기록합니다.</li>
+        <li><strong>변경관리 시험:</strong> 로봇 작업, I/O 매핑과 비전 트리거를 한 항목씩 변경합니다. 변경파일, 승인자, 배포대상, 복귀시간과 기존 공정에 생긴 영향 건수를 비교합니다.</li>
+      </ol>
+
+      <figure class="techVisual"><figcaption><strong>그림 2. 개방형 로봇 제어 사전검증의 측정 위치</strong><br>공정명령, 중앙 태스크, EtherCAT 구간과 실제 장치응답을 분리해 측정합니다. 시험은 실시간 주기와 상위 데이터 부하를 같은 값으로 취급하지 않도록 네 지점에서 기록합니다. 직접 제작한 설명도이며 실제 배치도는 아닙니다.</figcaption>
+        <div class="techVisualScroll"><svg viewBox="0 0 1120 430" role="img" aria-labelledby="svg-261220-b-title svg-261220-b-desc">
+          <title id="svg-261220-b-title">차세대 로봇 컨트롤러 사전검증 측정 위치도</title>
+          <desc id="svg-261220-b-desc">공정 PC 입력, 차세대 컨트롤러 태스크, EtherCAT 네트워크, 로봇과 서보와 비전 장치의 네 위치에서 명령시간, 태스크 주기, 프레임 누락, 실제 응답과 안전정지를 측정합니다.</desc>
+          <rect x="30" y="95" width="220" height="120" rx="16" fill="#e8eef8" stroke="#254b87" stroke-width="3"/><text x="140" y="135" text-anchor="middle" font-size="22" font-weight="800">공정 PC·HMI</text><text x="140" y="170" text-anchor="middle" font-size="18">품종·작업명령</text><text x="140" y="199" text-anchor="middle" font-size="18">측정 A: 입력시각</text>
+          <rect x="315" y="65" width="260" height="180" rx="16" fill="#d8f0eb" stroke="#087f6d" stroke-width="3"/><text x="445" y="105" text-anchor="middle" font-size="22" font-weight="800">차세대 컨트롤러</text><text x="445" y="140" text-anchor="middle" font-size="18">실시간 모션·시스템 제어</text><text x="445" y="172" text-anchor="middle" font-size="18">측정 B: 주기·지터</text><text x="445" y="204" text-anchor="middle" font-size="18">CPU 부하·안전정지</text>
+          <rect x="640" y="95" width="200" height="120" rx="16" fill="#fff5d8" stroke="#a47700" stroke-width="3"/><text x="740" y="135" text-anchor="middle" font-size="22" font-weight="800">EtherCAT</text><text x="740" y="170" text-anchor="middle" font-size="18">측정 C: 프레임</text><text x="740" y="199" text-anchor="middle" font-size="18">누락·동기오차</text>
+          <rect x="905" y="60" width="185" height="190" rx="16" fill="#f4e8f8" stroke="#7d3b8d" stroke-width="3"/><text x="997" y="100" text-anchor="middle" font-size="22" font-weight="800">현장 장치</text><text x="997" y="136" text-anchor="middle" font-size="18">로봇·서보</text><text x="997" y="166" text-anchor="middle" font-size="18">I/O·비전</text><text x="997" y="202" text-anchor="middle" font-size="18">측정 D: 실제 응답</text><text x="997" y="232" text-anchor="middle" font-size="18">정지거리·복귀시간</text>
+          <path d="M250 155 H315 M575 155 H640 M840 155 H905" stroke="#23344d" stroke-width="6" marker-end="url(#arrow1220)"/>
+          <defs><marker id="arrow1220" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#23344d"/></marker></defs>
+          <rect x="110" y="305" width="900" height="80" rx="14" fill="#fff" stroke="#667085" stroke-width="2"/><text x="560" y="338" text-anchor="middle" font-size="20" font-weight="800">비교값</text><text x="560" y="370" text-anchor="middle" font-size="18">기존 구성 대비 99.9백분위 주기·지터, 누락 건수, 안전정지 영향범위, 정상복귀시간</text>
+        </svg></div>
+        <p>합격기준은 작성자 제안입니다. 제어 프레임 누락 0건, 기존 구성 대비 99.9백분위 주기 10% 이내, 안전정지거리 기존 인증설정 이내를 출발점으로 두고 실제 공정위험성 평가에서 확정합니다.</p>
+      </figure>
+    </section>
+
+    <section class="newsSection"><h3>관련 업체와 국내 접촉 경로</h3>
+      <ul>
+        <li><a href="https://www.beckhoff.com/ko-kr/" target="_blank" rel="noopener noreferrer"><strong>Beckhoff Automation Korea</strong></a>는 산업용 PC, EtherCAT, I/O와 TwinCAT 자동화 소프트웨어를 제공합니다. 국내 기술팀 공식 페이지에서 기술문의와 연락경로를 확인할 수 있습니다.</li>
+        <li><a href="https://kawasakirobotics.com/kr/" target="_blank" rel="noopener noreferrer"><strong>한국가와사키로보틱스</strong></a>는 가와사키 산업용 로봇과 국내 기술지원 서비스를 제공합니다. 국내 거점 페이지를 통해 차세대 컨트롤러의 적용기종과 평가장비 제공 가능 여부를 문의할 수 있습니다.</li>
+        <li><a href="https://www.ethercat.org/" target="_blank" rel="noopener noreferrer"><strong>EtherCAT Technology Group</strong></a>은 EtherCAT 사양과 적합성 생태계를 운영합니다. 장치 상호운용성과 적합성시험 자료는 공급사 설명과 별도로 확인할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <details class="termBox"><summary>용어 설명</summary><dl>
+      <dt>PC · Personal Computer</dt><dd>범용 프로세서와 운영체제를 이용해 제어, 통신, 진단과 상위 분석 소프트웨어를 실행하는 컴퓨터입니다.</dd>
+      <dt>PLC · Programmable Logic Controller</dt><dd>설비 입력을 읽고 정해진 주기로 순서제어와 인터록을 실행하는 산업용 제어기입니다.</dd>
+      <dt>HMI · Human-Machine Interface</dt><dd>작업자가 로봇과 설비의 상태를 보고 명령과 설정값을 입력하는 조작화면입니다.</dd>
+      <dt>IT · Information Technology</dt><dd>생산계획, 기록, 분석과 클라우드 서비스를 처리하는 정보기술 영역입니다.</dd>
+      <dt>I/O · Input/Output</dt><dd>센서 입력과 밸브·접촉기 등 출력신호를 제어기에 전달하는 입출력 장치입니다.</dd>
+      <dt>CPU · Central Processing Unit</dt><dd>실시간 태스크와 통신, 진단 프로그램의 명령을 실행하는 중앙처리장치입니다.</dd>
+      <dt>EtherCAT</dt><dd>프레임이 장치를 통과하면서 공정데이터를 읽고 쓰며 분산시계로 장치시간을 맞추는 산업용 실시간 이더넷 기술의 상표명입니다.</dd>
+      <dt>TwinCAT</dt><dd>베크호프가 PC에서 PLC, 모션, 통신, 측정과 비전 기능을 실행하도록 제공하는 자동화 소프트웨어 제품명입니다.</dd>
+      <dt>MOU · Memorandum of Understanding</dt><dd>당사자들이 협력범위와 추진의사를 합의한 문서이며 상용제품의 출시나 성능보증과는 구분됩니다.</dd>
+      <dt>지터</dt><dd>반복되는 제어주기나 통신도착시간이 기준값 주변에서 흔들리는 정도입니다.</dd>
+    </dl></details>
+
+    <section class="newsSection"><h3>공식 근거자료</h3><ol>
+      <li><a href="https://www.beckhoff.com/en-us/company/press/mou-outlines-open-control-technologies-for-next-generation-robot-systems-2026-12.html" target="_blank" rel="noopener noreferrer">Beckhoff USA, Kawasaki Heavy Industries and Beckhoff Sign Memorandum of Understanding</a> — 2026-12-14. 최근 일주일 공식 재게시와 협력범위 확인.</li>
+      <li><a href="https://global.kawasaki.com/news_261127-1e.pdf" target="_blank" rel="noopener noreferrer">Kawasaki Heavy Industries·Beckhoff, SPS 2026: Kawasaki and Beckhoff sign MOU</a> — 2026-11-27. 공동발표 원문과 차세대 컨트롤러 구성도 확인.</li>
+      <li><a href="https://www.ethercat.org/en/technology.html" target="_blank" rel="noopener noreferrer">EtherCAT Technology Group, EtherCAT Technology</a> — 상시 갱신 자료, 2026-12-20 확인. 처리방식과 분산시계 구조 확인.</li>
+      <li><a href="https://www.beckhoff.com/ko-kr/products/automation/twincat/" target="_blank" rel="noopener noreferrer">Beckhoff, TwinCAT Automation Software</a> — 상시 갱신 자료, 2026-12-20 확인. PC 기반 제어 소프트웨어 범위 확인.</li>
+      <li><a href="https://www.beckhoff.com/ko-kr/support/global-availability/republic-of-korea-technical-support.html" target="_blank" rel="noopener noreferrer">Beckhoff 대한민국 기술지원</a> — 2026-12-20 확인. 국내 기술문의 경로 확인.</li>
+      <li><a href="https://kawasakirobotics.com/kr/company/locations/" target="_blank" rel="noopener noreferrer">Kawasaki Robotics Korea 국내 거점</a> — 2026-12-20 확인. 국내 법인과 지원거점 확인.</li>
+    </ol></section>
+
+    <footer class="newsFooter"><p><strong>작성자</strong> 김남인 · 선행제어기술팀 미래기술파트</p><p><strong>평가</strong> 근거 신뢰성 17/20 · 기술 깊이 17/20 · 신기술성 13/20 · 직무 연계성 14/15 · 검증 구체성 14/15 · 가독성 8/10 · 합계 83/100</p></footer>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261219">
 <summary><span class="staticDate">12.19</span><span class="staticTitle">말로 입력한 설비 이상을 승인된 조치로 바꾸는 오프라인 AI 작업지원 HMI</span><span class="staticAxis">인공지능 제어·현장용 컴퓨터·전기·제어</span></summary>
 <div class="staticMeta"><div class="tags"><span class="tag">작업지원 HMI</span><span class="tag">오프라인 AI</span><span class="tag">Wnn</span><span class="tag">이상 초동대응</span><span class="tag">승인절차</span></div><p>오므론 디지털은 작업자가 평소 쓰는 말로 설비 이상을 입력하면 장비·알람 정보로 자료를 좁히고, 출처와 승인된 조치절차를 기존 조작화면에 표시하는 오프라인 작업지원 HMI를 공개했습니다.</p></div>
 <article class="reportBody staticContent"><div class="newsArticle">
@@ -10301,6 +10443,7 @@ reports.push({"id":"261214","date":"2026-12-14","title":"연관형 3D 모델을 
 reports.push({"id":"261217","date":"2026-12-17","title":"외부 AI PC와 산업용 로봇을 실시간 위치·명령 스트림으로 잇는 ABB OmniCore RobotDriver","axis":"PC 제어·로봇·인공지능 제어","category":"외부 AI PC-산업용 로봇 실시간 제어","tags":["OmniCore RobotDriver","ROS 2","C++","Python","EGMC"],"summary":"ABB는 C++·Python·공식 ROS 2 드라이버에서 OmniCore 로봇의 위치·명령을 실시간 스트리밍하고 고주기 피드백을 AI 학습데이터로 회수하는 RobotDriver를 공개했습니다.","discovery":"외부 원격조작·모델추론 도구와 산업용 OmniCore 제어기 사이에 C++·Python·공식 ROS 2 클라이언트 계층을 두고 EGMC 지령과 실제동작 피드백을 함께 교환하는 구조","why":"12월 15일 ABB 발표는 기존 EGM·제3자 ROS 연동을 개별 구성하던 방식에서 네이티브 인터페이스, 공식 ROS 2, 원격조작·AI 추론과 학습데이터 수집을 한 RobotDriver 제품으로 결합했습니다.","study":"OmniCore RobotDriver, ROS 2, C++, Python, EGMC, EGM, RAPID, UDP, 고주기 피드백, 비주얼 서보잉, 피지컬 AI","companies":"ABB Korea와 ABB Robotics 한국 지원센터는 RobotDriver 지원 로봇, EGMC 옵션, 라이선스와 국내 시험지원 범위를 안내합니다.","poc":"부품 10종을 각 30회 처리하며 PC 지령-실제위치 지연·지터·누락, 추종오차, 성공률, 주기시간과 통신차단 정지거리를 기존 경로와 비교합니다.","caution":"공개 내용: C++·Python·공식 ROS 2, EGMC 위치·명령 스트림과 피드백. 현장 확인: RobotDriver 주기·지터, 명령제한, 지원 로봇·운영체제·라이선스와 안전정지 거리.","source_use":"12월 15일 ABB 출시자료를 최신 근거로 삼고 제품페이지, OmniCore EGM 사양, 비주얼 서보잉 적용사례와 한국 지원창구를 구조·수치·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"외부 AI PC의 로봇 실시간 제어","change":"전용 로봇 코드 밖에서 위치·명령과 학습데이터를 주고받습니다.","check":"4ms 기준 위치지령의 지연·누락·정지거리를 잽니다."}});
 reports.push({"id":"261218","date":"2026-12-18","title":"AI 에이전트가 로봇·센서를 공통 안전명령으로 다루는 Model Hardware Standard","axis":"인공지능 제어·산업용 통신·로봇","category":"다기종 장치용 AI 제어 표준","tags":["MHS","물리 AI","장치 검색","로컬 안전제어","다중 로봇"],"summary":"Arm·Anthropic·HHMI Janelia는 서로 다른 로봇과 센서가 기능·명령·안전한계를 같은 형식으로 공개하고 AI 에이전트가 허가된 동작만 요청하도록 MHS를 산업 자동화까지 확장했습니다.","discovery":"MHS 드라이버가 제조사별 장치기능·위치·허용동작·안전한계를 공통 형식으로 설명하고 에이전트는 고수준 작업만 요청하며 로컬 제어기가 운동과 안전을 집행하는 구조","why":"12월 16일 Arm 참여로 단일 연구장비 중심 MHS가 네트워크 장치검색, 칩·클라우드·Universal Robots 제품연결까지 확장됐으며 전날의 단일 로봇 실시간 제어와 다른 다기종 조정계층을 제시했습니다.","study":"MHS, AI, MCP, API, AWS, IoT, HHMI, CLI, SDK, PLC, PC, Device Connect, PolyScope X, Strands Agents, 로컬 제어루프","companies":"Arm Korea는 Device Connect와 엣지장치를, Universal Robots Korea는 PolyScope X 협동로봇을, AWS Korea는 Strands·IoT 계획계층을 안내합니다.","poc":"장치 다섯 대와 작업 다섯 개를 전용 어댑터·MHS로 각각 구성해 통합시간, 권한차단 300건, 50Hz 로컬 제어분리, 단절정지와 결과로그 일치율을 비교합니다.","caution":"공개 내용: 연구 미리보기 구조, 장치검색·권한·로컬 안전분리와 초기 사례. 현장 확인: 공개소스 사양, 드라이버 형상관리, 다기종 지연·장기가동률과 국내 지원범위.","source_use":"12월 16일 Arm·Anthropic 발표를 최신 근거로 사용하고 8월 MHS 기술설명, Universal Robots 개념검증과 11월 AWS 종단간 시험을 구조·수치 보조근거로 구분","sourceCount":6,"weekly":{"topic":"다기종 장치용 AI 안전명령","change":"장치별 어댑터 대신 기능·권한·안전한계를 공통 형식으로 냅니다.","check":"권한위반 300건 차단과 50Hz 로컬 제어분리를 확인합니다."}});
 reports.push({"id":"261219","date":"2026-12-19","title":"말로 입력한 설비 이상을 승인된 조치로 바꾸는 오프라인 AI 작업지원 HMI","axis":"인공지능 제어·현장용 컴퓨터·전기·제어","category":"오프라인 설비 이상대응 지원","tags":["작업지원 HMI","오프라인 AI","Wnn","이상 초동대응","승인절차"],"summary":"오므론 디지털은 작업자가 평소 쓰는 말로 설비 이상을 입력하면 장비·알람 정보로 자료를 좁히고 출처와 승인된 조치절차를 기존 조작화면에 표시하는 오프라인 작업지원 HMI를 공개했습니다.","discovery":"현장표현 정규화, 장비기종·알람 문맥, 승인문서·출처, 결과기록·관리자 확인을 외부망 없이 기존 HMI에 넣어 설비 이상 초동대응을 한 화면에서 지원하는 구조","why":"12월 16일 발표는 일반 챗봇과 달리 장치 내 오프라인 실행, Wnn 용어정규화, 장비·알람 필터와 승인절차만 표시하는 현장 HMI 구조를 12월 21일 상용제공 일정과 함께 공개했습니다.","study":"AI, HMI, PC, PLC, Wnn, 작업지원 HMI, 오프라인 실행, 용어 정규화, 승인절차","companies":"오므론 디지털은 작업지원 HMI를 제공하고 한국오므론제어기기와 OMRON Electronics Korea는 국내 적용·호환·지원 가능 여부의 공식 문의경로입니다.","poc":"복제 HMI에서 현장문장 100건, 기종·알람 100조합, 승인차단 90건과 오프라인 검색 100회를 시험하고 기존 문서검색 대비 시간·오선택·문의 수를 비교합니다.","caution":"공개 내용: 12월 21일 제공, 오프라인 검색·승인절차·기록구조. 현장 확인: 검색정확도·응답시간, 국내 호환기종·라이선스, 문서 개정배포와 실증성과.","source_use":"12월 16일 OMRON 출시자료를 최신 근거로 사용하고 서비스페이지, Wnn 공식실적과 한국 법인·솔루션 문의경로를 구조·기반·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"오프라인 이상대응 HMI","change":"알람화면에서 현장말을 승인절차와 출처로 바로 바꿉니다.","check":"오답 100건의 출처·승인버전·검색시간을 대조합니다."}});
+reports.push({"id":"261220","date":"2026-12-20","title":"로봇·서보·I/O·비전을 한 PC 제어계층에 묶는 가와사키-베크호프 개방형 컨트롤러 구상","axis":"PC 제어·로봇·산업용 통신","category":"개방형 차세대 로봇 제어","tags":["PC 기반 제어","개방형 로봇 제어","EtherCAT","TwinCAT","차세대 컨트롤러"],"summary":"가와사키중공업과 베크호프는 로봇의 실시간 모션과 시스템 제어를 중앙 컨트롤러에 두고 EtherCAT으로 컨베이어·서보·설비·I/O·비전을 연결하는 개방형 차세대 로봇 제어 구상을 공개했습니다.","discovery":"로봇 모션·안전·시스템 제어와 주변 EtherCAT 장치를 개방형 소프트웨어 플랫폼 및 PC 기반 제어환경에 배치하는 결합구조","why":"최근 24시간에 더 새로운 구조 발표가 없어, 12월 14일 공식 재게시로 지난 일주일에 반복된 개방형 로봇 제어 흐름의 실제 장치배치와 후속 시험항목을 선정했습니다.","study":"PC, PLC, HMI, IT, I/O, CPU, EtherCAT, TwinCAT, MOU, 지터, 개방형 로봇 제어","companies":"가와사키중공업은 차세대 로봇 컨트롤러를 개발하고 베크호프는 EtherCAT과 TwinCAT 기반 PC 제어를 제공하며 두 회사의 한국 법인이 적용기종과 평가환경의 공식 문의경로입니다.","poc":"복제 셀에서 8시간 동안 로봇 완료신호, 서보 위치, 비전 트리거와 I/O를 수집하고 99.9백분위 시간차·프레임 누락·안전정지·복구시간을 기존 구성과 비교합니다.","caution":"공개 내용: 협력범위와 장치배치. 현장 확인: 지원기종·실행하드웨어·제어주기·안전등급·출시일과 생산현장 성과.","source_use":"12월 14일 베크호프 공식 재게시를 주간 근거로 사용하고 11월 27일 공동발표 원문, EtherCAT·TwinCAT 기술자료와 국내 법인 연락경로를 구조·기반·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"개방형 로봇 PC 제어","change":"로봇 모션과 주변 EtherCAT 장치를 한 제어계층에 묶습니다.","check":"8시간의 주기·누락·안전정지·복구시간을 비교합니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -10662,7 +10805,7 @@ reports.push({"id":"261219","date":"2026-12-19","title":"말로 입력한 설비
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9],261219:[18,17,14,14,13,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9],261219:[18,17,14,14,13,8],261220:[17,17,13,14,14,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
