@@ -151,7 +151,150 @@
   </main>
   <main class="staticFallback" id="staticFallback">
     <section class="staticIntro"><span>모바일 간편 보기</span><h1>설비 지능화 기술동향 리포트</h1><p>날짜별 기술 기사와 근거자료를 확인할 수 있습니다.</p></section>
-<details class="staticReport" id="static-261221" open>
+<details class="staticReport" id="static-261222" open>
+  <summary><span class="staticDate">12.22</span><span class="staticTitle">추가 뮤팅 센서 없이 팔레트 형상을 판별하는 SICK DCM4 안전 라이트커튼 구조</span><span class="staticAxis">전기·제어·안전센싱</span></summary>
+  <div class="staticMeta"><div class="tags"><span class="tag">안전 라이트커튼</span><span class="tag">형상인식</span><span class="tag">뮤팅 대체</span><span class="tag">PL e·SIL 3</span><span class="tag">Safety Designer</span></div><p>SICK DCM4는 수평 안전 라이트커튼의 차단광 패턴에서 물체 크기·간격·개수·방향·순서를 판별해 팔레트와 사람을 구분하며, 적합한 이송공정에서 외부 뮤팅 센서 없이 자재를 통과시킵니다.</p></div>
+  <article class="reportBody staticContent"><div class="newsArticle">
+    <header class="newsHeader"><p class="newsKicker">형상판별형 안전센싱 · 2026-12-22</p><h2>추가 뮤팅 센서 없이 팔레트 형상을 판별하는 SICK DCM4 안전 라이트커튼 구조</h2>
+      <p class="newsLead">SICK는 2026년 12월 15일 deTec4 안전 라이트커튼과 deTem4 안전 광전센서에 연결하는 DCM4 확장모듈을 공개했습니다. DCM4는 수평 보호영역에서 물체가 가린 광선의 크기·간격·개수·진행방향과 통과순서를 Safety Designer 설정값과 비교합니다. 유효한 팔레트나 이송대차는 통과시키고 설정조건과 다른 사람 또는 물체가 들어오면 안전출력을 차단하는 구조입니다. 최근 24시간에 더 새로운 안전센싱 발표가 확인되지 않아, 지난 일주일 공식자료 가운데 추가 뮤팅 센서를 없애면서 PL e·SIL 3·Type 4를 유지하는 이 구조를 선정했습니다.</p>
+    </header>
+
+    <section class="newsSection"><h3>주요 내용</h3>
+      <p><strong>확인된 사실.</strong> DCM4는 deTec4와 deTem4의 기본 보호기능에 고정·이동 블랭킹, 고급 해상도 축소, 스마트 재시작 인터록, 다중 샘플링과 물체패턴 인식을 추가합니다. deTec4와 결합한 안전성능은 Type 4, SIL 3, PL e입니다. 무료 Safety Designer는 DCM4 매개변수의 설정, 문서화와 진단을 담당합니다.</p>
+      <p>물체패턴 인식은 수평 보호영역에서 작동합니다. 공식 사용설명서는 보호영역 높이를 최소 750 mm로 정하고, 보호영역 높이가 최대 물체크기보다 최소 150 mm 커야 한다고 규정합니다. 다중 샘플링은 두 번의 스캔으로 설정하며 물체 최대속도는 2 m/s입니다. 두 물체를 허용할 때 최소 간격은 14 mm 해상도에서 한 광선인 10 mm, 30 mm 해상도에서 한 광선인 25 mm입니다.</p>
+      <p><strong>공급사 설명.</strong> SICK는 DCM4가 기존 뮤팅의 지능형 대안이며 추가 센서 없이 사람과 자재를 구분해 팔레트, 이송대차와 이동로봇의 통과를 안전하게 감시할 수 있다고 설명합니다.</p>
+      <p><strong>작성자 해석.</strong> 새 결합점은 라이트커튼을 단순 침입검출기에서 형상·순서 판별기로 확장한 데 있습니다. 외부 뮤팅 센서의 ON/OFF 순서를 읽는 대신 수평 라이트커튼 자체가 물체가 만든 차단광 배열을 검사합니다. 다만 카메라 기반 인공지능이 아니라 인증된 안전센서와 설정규칙을 이용하는 구조이므로, 허용 형상과 사람이 함께 들어오는 최악조건을 설비별로 정의해야 합니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>선정 이유</h3>
+      <p>최근 일주일 설비지능화 자료에서는 중앙 제어기가 모든 상황을 판단하기보다 현장 센서가 장치 가까이에서 더 많은 조건을 판별하는 구조가 반복됐습니다. DCM4는 기존 안전기능에 이름만 붙인 제품이 아닙니다. 물체 최소·최대 크기, 간격, 허용개수, 이동방향, 통과순서와 형상비교를 한 모듈에서 설정하고, 그 결과로 안전출력을 직접 결정합니다. 공식 사용설명서가 속도·보호영역·광선간격과 금지조건을 수치로 제시해 사전검증 항목을 구체적으로 만들 수 있다는 점도 선정 근거입니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>기술 구조와 작동 과정</h3>
+      <ol>
+        <li>deTec4 송신기와 수신기가 바닥과 평행한 수평 보호영역을 만들고 DCM4 확장모듈이 라이트커튼 기능을 확장합니다.</li>
+        <li>Safety Designer에서 물체의 최소·최대 크기, 최소·최대 간격, 허용개수, 진행방향, 통과순서와 형상비교 조건을 입력합니다.</li>
+        <li>팔레트나 이송대차가 진입영역에서 보호영역을 가리면 DCM4가 두 번의 스캔으로 차단광 패턴을 읽습니다.</li>
+        <li>측정패턴이 모든 허용조건과 일치하면 DCM4는 자재 통과를 유효한 물체로 분류합니다. 패턴이 다르거나 사람이 물체와 동행하면 안전출력이 OFF 상태로 전환됩니다.</li>
+        <li>물체가 출구영역을 벗어나고 내부 또는 외부 재시작 인터록 조건이 충족되면 설비가 정해진 절차에 따라 다시 운전합니다.</li>
+        <li>Safety Designer의 진단과 보고서가 설정값, 장치상태와 시험결과를 남겨 안전검증 문서에 사용됩니다.</li>
+      </ol>
+
+      <figure class="techVisual"><figcaption><strong>그림 1. 외부 뮤팅 센서 방식과 DCM4 물체패턴 인식 비교</strong><br>왼쪽은 라이트커튼 외부의 뮤팅 센서 신호순서로 자재를 통과시키는 구조입니다. 오른쪽은 수평 deTec4의 차단광 패턴을 DCM4가 직접 판별하는 구조입니다. 공식 기능과 사용조건을 바탕으로 직접 제작했으며 실제 배치도는 아닙니다.</figcaption>
+        <div class="techVisualScroll"><svg viewBox="0 0 1120 680" role="img" aria-labelledby="svg-261222-a-title svg-261222-a-desc">
+          <title id="svg-261222-a-title">외부 뮤팅 센서 방식과 DCM4 물체패턴 인식 방식 비교</title>
+          <desc id="svg-261222-a-desc">기존 방식은 라이트커튼 앞뒤의 두 개 또는 네 개 뮤팅 센서가 정해진 순서로 켜질 때 자재를 통과시킵니다. DCM4 방식은 수평 라이트커튼의 차단광에서 물체 크기, 간격, 개수, 방향과 순서를 판별하므로 추가 뮤팅 센서가 필요하지 않습니다.</desc>
+          <rect x="15" y="15" width="535" height="640" rx="20" fill="#fff6eb" stroke="#b96b18" stroke-width="3"/>
+          <rect x="570" y="15" width="535" height="640" rx="20" fill="#eefaf7" stroke="#087f6d" stroke-width="3"/>
+          <text x="282" y="55" text-anchor="middle" font-size="26" font-weight="800" fill="#804209">기존 뮤팅 구조</text>
+          <text x="837" y="55" text-anchor="middle" font-size="26" font-weight="800" fill="#075f53">DCM4 물체패턴 인식</text>
+          <rect x="80" y="105" width="405" height="80" rx="12" fill="#fde2c5" stroke="#b96b18"/><text x="282" y="137" text-anchor="middle" font-size="21" font-weight="700">수직 라이트커튼</text><text x="282" y="164" text-anchor="middle" font-size="18">침입 시 안전출력 OFF</text>
+          <rect x="55" y="245" width="180" height="85" rx="12" fill="#fff" stroke="#b96b18"/><text x="145" y="278" text-anchor="middle" font-size="19" font-weight="700">뮤팅 센서 A·B</text><text x="145" y="306" text-anchor="middle" font-size="17">진입 순서 감지</text>
+          <rect x="330" y="245" width="180" height="85" rx="12" fill="#fff" stroke="#b96b18"/><text x="420" y="278" text-anchor="middle" font-size="19" font-weight="700">뮤팅 센서 C·D</text><text x="420" y="306" text-anchor="middle" font-size="17">출구 순서 감지</text>
+          <path d="M145 245 V210 H282 V185 M420 245 V210 H282" stroke="#9a5413" stroke-width="5" fill="none"/>
+          <rect x="80" y="390" width="405" height="105" rx="12" fill="#fff" stroke="#b96b18"/><text x="282" y="425" text-anchor="middle" font-size="19" font-weight="700">제어기 판단</text><text x="282" y="457" text-anchor="middle" font-size="17">외부 센서의 ON/OFF 순서가 맞으면</text><text x="282" y="483" text-anchor="middle" font-size="17">라이트커튼을 일시적으로 무효화</text>
+          <text x="282" y="560" text-anchor="middle" font-size="18" fill="#804209">추가 센서·배선·정렬·순서논리 필요</text>
+          <rect x="620" y="95" width="435" height="110" rx="12" fill="#ccece6" stroke="#087f6d"/><text x="837" y="130" text-anchor="middle" font-size="21" font-weight="700">수평 deTec4 보호영역</text><text x="837" y="162" text-anchor="middle" font-size="18">높이 ≥750 mm</text><text x="837" y="190" text-anchor="middle" font-size="18">최대 물체크기 +150 mm 이상</text>
+          <rect x="620" y="245" width="435" height="190" rx="12" fill="#fff" stroke="#087f6d"/><text x="837" y="280" text-anchor="middle" font-size="20" font-weight="800">DCM4가 차단광 패턴 판별</text><text x="660" y="315" font-size="18">• 물체 최소·최대 크기</text><text x="660" y="346" font-size="18">• 간격·개수·진행방향</text><text x="660" y="377" font-size="18">• 통과순서·형상비교</text><text x="660" y="408" font-size="18">• 2회 스캔 · 최대 2 m/s</text>
+          <path d="M837 205 V245" stroke="#087f6d" stroke-width="6"/>
+          <rect x="620" y="480" width="435" height="100" rx="12" fill="#fff" stroke="#087f6d"/><text x="837" y="515" text-anchor="middle" font-size="19" font-weight="700">허용 패턴이면 자재 통과</text><text x="837" y="548" text-anchor="middle" font-size="17">사람·동행침입·조건불일치면 안전출력 OFF</text>
+          <path d="M837 435 V480" stroke="#087f6d" stroke-width="6"/>
+          <text x="837" y="625" text-anchor="middle" font-size="18" fill="#075f53">추가 뮤팅 센서 없이 PL e·SIL 3·Type 4</text>
+        </svg></div>
+        <p>수치 근거: deTec4 사용설명서 8021645는 수평 보호영역, 최소 750 mm, 최대 물체크기보다 150 mm 이상, 두 번 스캔, 최대 2 m/s와 재시작 인터록을 필수조건으로 제시합니다.</p>
+      </figure>
+    </section>
+
+    <section class="newsSection"><h3>기존 방식과 달라지는 점</h3>
+      <p>전통적인 뮤팅은 라이트커튼 앞뒤에 두 개 또는 네 개의 광전센서를 배치하고 자재가 센서를 가리는 순서와 시간을 안전제어기가 확인합니다. 설계자는 센서 위치, 교차각도, 배선, 타이머와 우회조건을 자재폭·속도에 맞춰 조정합니다. 팔레트 형상이 바뀌면 뮤팅센서 위치와 논리를 다시 검토합니다.</p>
+      <p>DCM4는 별도 뮤팅 신호 대신 라이트커튼 전체에서 얻은 차단광 배열을 사용합니다. 물체 크기, 간격, 개수와 이동순서를 운전모드별로 저장해 자재종류가 바뀌면 Safety Designer에서 허용패턴을 변경합니다. 외부 센서 수를 줄일 수 있지만 허용형상이 넓으면 사람이 자재로 분류될 위험이 커지므로 형상범위를 좁게 정의하고 동행침입을 별도로 시험해야 합니다.</p>
+    </section>
+
+    <section class="newsSection prosCons"><div class="pros"><h3>장점</h3><ul>
+      <li>외부 뮤팅 센서와 배선을 줄여 컨베이어 주변 설치공간과 정렬작업을 줄일 수 있습니다.</li>
+      <li>물체 크기·간격·개수·방향·순서를 함께 비교해 단순 두 신호 순서보다 자재형상을 구체적으로 제한할 수 있습니다.</li>
+      <li>고정·이동 블랭킹과 고급 해상도 축소를 같은 DCM4에서 설정해 테이블·롤러·임시 돌출물에 맞춘 보호영역을 구성할 수 있습니다.</li>
+      <li>Safety Designer의 설정문서와 진단기록을 안전검증 자료로 연결할 수 있습니다.</li>
+    </ul></div><div class="cons"><h3>한계</h3><ul>
+      <li>물체패턴 인식은 수평 보호영역과 최대 2 m/s 조건을 요구하므로 모든 수직 출입구나 고속 이송공정에 적용할 수 없습니다.</li>
+      <li>사람이 유효물체로 인식되거나 물체를 들고 함께 통과하거나 컨베이어에 동승하는 상황을 위험성 평가에서 배제해야 합니다.</li>
+      <li>형상변경은 안전기능 변경에 해당하므로 설정파일 변경만으로 끝내지 않고 보호영역, 정지시간과 우회경로를 다시 확인해야 합니다.</li>
+      <li>공개자료는 기능과 인증등급을 제시하지만 실제 고객라인의 오분류율·비가동시간 감소와 유지보수시간은 공개하지 않았습니다.</li>
+    </ul></div></section>
+
+    <section class="newsSection"><h3>실제 적용 범위</h3>
+      <p>SICK는 상품 감지, 팔레트 감지, 물체 진입감시와 일반 물체패턴 인식을 공식 적용범위로 제시합니다. 보도자료는 팔레트, 이송대차와 이동로봇이 보호영역을 통과하는 자동 자재흐름을 예시로 들었습니다. deTec4 제품군은 14 mm 또는 30 mm 해상도, 최대 30 m 감지거리와 300~2,100 mm 보호영역 높이를 제공합니다. 특정 고객사의 생산량, 정지감소율과 오분류 건수는 공개자료에 포함되지 않았으므로 복제 컨베이어에서 허용자재와 금지침입을 먼저 분리시험해야 합니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>당사 공정·PC 제어와 연결해 볼 부분</h3>
+      <p>일반 물류·조립공정에서는 팔레트가 로봇 셀 또는 이송설비의 안전경계를 통과하는 지점에 적용할 수 있습니다. 안전출력은 기존 안전제어회로가 정지기능을 수행하고, 공정 PC는 DCM4 진단상태, 운전모드, 자재품종과 통과결과를 비안전 데이터로 저장합니다. PC 데이터는 허용패턴 변경의 근거와 비가동 분석에 사용하되 안전판정과 정지명령을 대신하지 않습니다. 첫 시험은 형상이 고정된 한 종류 팔레트와 수평 보호영역을 확보할 수 있는 한 지점으로 제한합니다.</p>
+    </section>
+
+    <section class="newsSection"><h3>사전검증 순서</h3>
+      <ol>
+        <li><strong>위험성 평가:</strong> 보호구역, 위험원 정지시간, 접근방향, 우회공간과 사람이 물체에 동승하거나 물체를 들고 진입할 가능성을 작업별로 기록합니다.</li>
+        <li><strong>기준구성 측정:</strong> 기존 뮤팅센서의 개수, 배선점수, 설치시간, 팔레트 100회 통과 중 불필요 정지와 사람침입 차단결과를 측정합니다.</li>
+        <li><strong>형상범위 설정:</strong> 팔레트의 최소·최대 폭, 간격, 개수와 방향을 실측합니다. 보호영역은 최소 750 mm와 최대 물체크기+150 mm 조건을 모두 만족하게 구성합니다.</li>
+        <li><strong>정상통과 시험:</strong> 0.2, 0.5, 1.0, 1.5, 2.0 m/s에서 팔레트를 각각 50회 통과시킵니다. 안전출력, 통과시간, 불필요 정지와 패턴불일치 건수를 기록합니다.</li>
+        <li><strong>금지조건 시험:</strong> 사람 단독, 사람이 팔레트 옆·위·뒤에 붙은 조건, 규격외 박스, 두 물체 간격 10 mm·25 mm 미만과 역방향 진입을 각각 20회 시험합니다. 모든 금지조건에서 안전출력 OFF를 합격기준으로 둡니다.</li>
+        <li><strong>정지·재시작 시험:</strong> 최대속도와 최대부하에서 보호장치 응답시간, 설비정지시간, 정지거리와 재시작 인터록을 측정합니다. 기존 위험성 평가의 안전거리 이내인지 확인합니다.</li>
+        <li><strong>변경관리 시험:</strong> Safety Designer 설정, 검증보고서, 승인자, 장치백업과 복구시간을 기록하고 승인되지 않은 설정파일이 전송되지 않는지 확인합니다.</li>
+      </ol>
+
+      <figure class="techVisual"><figcaption><strong>그림 2. DCM4 검증장비와 측정 위치</strong><br>형상판별, 안전출력, 실제 정지동작과 PC 진단기록을 분리해 측정합니다. 안전기능의 합격은 진단데이터가 아니라 실제 안전출력과 정지거리로 판단합니다. 직접 제작한 설명도이며 실제 배치도는 아닙니다.</figcaption>
+        <div class="techVisualScroll"><svg viewBox="0 0 1120 440" role="img" aria-labelledby="svg-261222-b-title svg-261222-b-desc">
+          <title id="svg-261222-b-title">DCM4 물체패턴 인식 사전검증 측정 위치도</title>
+          <desc id="svg-261222-b-desc">시험 팔레트와 사람 모형이 수평 deTec4 보호영역에 진입하면 DCM4가 형상을 판별하고 안전출력이 안전제어회로와 구동정지로 전달되며, 공정 PC는 비안전 진단정보만 기록합니다.</desc>
+          <rect x="30" y="100" width="200" height="130" rx="14" fill="#e7eef8" stroke="#315d91" stroke-width="3"/><text x="130" y="138" text-anchor="middle" font-size="21" font-weight="800">시험 물체</text><text x="130" y="171" text-anchor="middle" font-size="17">팔레트·사람모형</text><text x="130" y="201" text-anchor="middle" font-size="17">속도 0.2~2.0 m/s</text>
+          <rect x="275" y="70" width="235" height="190" rx="14" fill="#eaf7f3" stroke="#087f6d" stroke-width="3"/><text x="392" y="108" text-anchor="middle" font-size="21" font-weight="800">deTec4 + DCM4</text><text x="392" y="142" text-anchor="middle" font-size="17">차단광 패턴</text><text x="392" y="173" text-anchor="middle" font-size="17">크기·간격·순서</text><text x="392" y="204" text-anchor="middle" font-size="17">측정 A: 판별결과</text><text x="392" y="235" text-anchor="middle" font-size="17">측정 B: 응답시간</text>
+          <rect x="555" y="100" width="205" height="130" rx="14" fill="#fff1d6" stroke="#9a6a00" stroke-width="3"/><text x="657" y="138" text-anchor="middle" font-size="21" font-weight="800">안전출력</text><text x="657" y="171" text-anchor="middle" font-size="17">OSSD OFF</text><text x="657" y="201" text-anchor="middle" font-size="17">측정 C: 신호시간</text>
+          <rect x="805" y="100" width="285" height="130" rx="14" fill="#f2eafa" stroke="#744487" stroke-width="3"/><text x="947" y="138" text-anchor="middle" font-size="21" font-weight="800">안전제어·구동정지</text><text x="947" y="171" text-anchor="middle" font-size="17">모터·로봇·컨베이어</text><text x="947" y="201" text-anchor="middle" font-size="17">측정 D: 정지시간·거리</text>
+          <path d="M230 165 H275 M510 165 H555 M760 165 H805" stroke="#263b54" stroke-width="6" marker-end="url(#arrow1222)"/>
+          <defs><marker id="arrow1222" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#263b54"/></marker></defs>
+          <rect x="330" y="320" width="460" height="80" rx="13" fill="#fff" stroke="#667085" stroke-width="2"/><text x="560" y="350" text-anchor="middle" font-size="19" font-weight="800">공정 PC 비안전 기록</text><text x="560" y="379" text-anchor="middle" font-size="17">운전모드·진단·통과결과·설정버전</text>
+          <path d="M392 260 V320 M657 230 V285 H560 V320" stroke="#667085" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+        </svg></div>
+        <p>합격기준: 모든 금지조건에서 OSSD가 OFF로 전환되고 실제 정지거리가 위험성 평가의 안전거리 이내여야 합니다. 허용 팔레트는 0.2~2.0 m/s 구간의 250회 시험에서 패턴 오판정 0건을 초기 목표로 둡니다.</p>
+      </figure>
+    </section>
+
+    <section class="newsSection"><h3>관련 업체와 국내 접촉 경로</h3>
+      <ul>
+        <li><a href="https://www.sick.com/kr/en/" target="_blank" rel="noopener noreferrer"><strong>SICK Korea</strong></a>는 deTec4·deTem4 안전센서, DCM4 확장모듈과 Safety Designer를 제공합니다. 국내 공식 문의페이지에서 적용장치, 인증서, 평가품과 기술지원 가능 여부를 요청할 수 있습니다.</li>
+        <li><a href="https://www.sick.com/kr/en/contact-support/contact-sick-korea/w/contact-details" target="_blank" rel="noopener noreferrer"><strong>SICK Korea 기술문의</strong></a>는 국내 본사와 동탄 혁신센터를 통해 공장자동화·물류자동화 안전센서 적용을 지원합니다. 업체 구역에는 우편주소를 싣지 않고 공식 문의링크만 연결했습니다.</li>
+        <li><a href="https://www.sick.com/kr/en/contact-support/partners-distributors-sick-experts-in-your-region/w/contact-partners-distributors" target="_blank" rel="noopener noreferrer"><strong>SICK 공식 기술대리점</strong></a>은 국내 지역별 설치·기술지원을 연결합니다. 평가품과 현장지원은 SICK Korea에 공식 등록된 대리점 여부를 먼저 확인합니다.</li>
+      </ul>
+    </section>
+
+    <details class="termBox"><summary>용어 설명</summary><dl>
+      <dt>DCM4</dt><dd>deTec4·deTem4 안전센서에 물체패턴 인식과 블랭킹 등 확장기능을 추가하는 SICK 제품명입니다.</dd>
+      <dt>ESPE · Electro-Sensitive Protective Equipment</dt><dd>빛이나 전자감지로 위험영역 침입을 검출하고 안전정지를 요구하는 전기감응식 보호장치입니다.</dd>
+      <dt>PL · Performance Level</dt><dd>ISO 13849에서 안전기능의 위험저감 성능을 a부터 e까지 나타내는 등급입니다. PL e가 가장 높은 단계입니다.</dd>
+      <dt>SIL · Safety Integrity Level</dt><dd>IEC 61508에서 안전기능이 요구될 때 실패할 가능성을 기준으로 정한 안전무결성 수준입니다.</dd>
+      <dt>OSSD · Output Signal Switching Device</dt><dd>라이트커튼이 침입이나 조건불일치를 검출했을 때 안전제어회로로 보내는 이중 안전출력입니다.</dd>
+      <dt>PC · Personal Computer</dt><dd>Safety Designer 설정과 검증보고서를 관리하고 비안전 진단정보를 기록하는 컴퓨터입니다.</dd>
+      <dt>SPS · Smart Production Solutions</dt><dd>독일 뉘른베르크에서 열리는 산업자동화 전시회 명칭입니다.</dd>
+      <dt>Safety Designer</dt><dd>SICK 안전장치의 설정, 시운전, 진단과 검증보고서를 만드는 소프트웨어 제품명입니다.</dd>
+      <dt>deTec4</dt><dd>손가락·손·출입구를 비접촉으로 감지하는 SICK Type 4 안전 라이트커튼 제품명입니다.</dd>
+      <dt>deTem4</dt><dd>출입구와 위험지점을 광선으로 감시하는 SICK Type 4 안전 광전센서 제품명입니다.</dd>
+      <dt>뮤팅</dt><dd>정해진 자재가 통과할 때 추가센서의 순서신호를 확인해 보호장치 출력을 일시적으로 우회하는 안전기능입니다.</dd>
+      <dt>블랭킹</dt><dd>보호영역 안의 고정 또는 이동 물체가 가리는 일부 광선을 설정조건에 따라 무시하는 기능입니다.</dd>
+    </dl></details>
+
+    <section class="newsSection"><h3>공식 근거자료</h3><ol>
+      <li><a href="https://www.sick.com/au/en/press/dcm4-smart-function-package-for-safety-light-beam-sensors-curtains/s/press-2026-sps-dcm4" target="_blank" rel="noopener noreferrer">SICK, DCM4 – Smart function package for safety light-beam sensors &amp; curtains</a> — 2026-12-15. 신규 모듈, 기능, 안전등급과 적용범위 확인.</li>
+      <li><a href="https://www.sick.com/media/docs/7/07/207/product_information_detec_safety_light_curtains_en_im0055207.pdf" target="_blank" rel="noopener noreferrer">SICK, deTec Product Family Overview 8015526</a> — 2026-08. 해상도, 감지거리, 보호영역과 기능패키지 비교 확인.</li>
+      <li><a href="https://www.sick.com/media/docs/1/41/841/operating_instructions_detec4_safety_light_curtain_en_im0079841.pdf" target="_blank" rel="noopener noreferrer">SICK, deTec4 Operating Instructions 8021645</a> — 2026-02-04. 물체패턴 인식의 속도·높이·간격·재시작 조건 확인.</li>
+      <li><a href="https://www.sick.com/media/docs/4/54/454/special_information_release_notes_safety_designer_en_im0067454.pdf" target="_blank" rel="noopener noreferrer">SICK, Safety Designer Release Notes 8019527</a> — 2026-11-19. DCM4 설정기능과 지원제품 확인.</li>
+      <li><a href="https://www.sick.com/ae/en/catalog/products/safety/safety-controllers/safety-designer/c/g575306" target="_blank" rel="noopener noreferrer">SICK, Safety Designer</a> — 2026-12-22 확인. 설정·시뮬레이션·진단·보고서 기능 확인.</li>
+      <li><a href="https://www.sick.com/kr/en/contact-support/contact-sick-korea/w/contact-details" target="_blank" rel="noopener noreferrer">SICK Korea 공식 문의</a> — 2026-12-22 확인. 국내 기술지원 접촉경로 확인.</li>
+    </ol></section>
+
+    <footer class="newsFooter"><p><strong>작성자</strong> 김남인 · 선행제어기술팀 미래기술파트</p><p><strong>평가</strong> 근거 신뢰성 19/20 · 기술 깊이 18/20 · 신기술성 16/20 · 직무 연계성 14/15 · 검증 구체성 12/15 · 가독성 8/10 · 합계 87/100</p></footer>
+  </div></article>
+</details>
+
+<details class="staticReport" id="static-261221">
   <summary><span class="staticDate">12.21</span><span class="staticTitle">센서 4개와 500 psig 유입을 한 패널에 묶은 Rosemount 105D 액체분석 구조</span><span class="staticAxis">예지보전·센싱·제어반 축소</span></summary>
   <div class="staticMeta"><div class="tags"><span class="tag">액체분석 패널</span><span class="tag">다중센서</span><span class="tag">시료조절</span><span class="tag">냉각수 감시</span><span class="tag">표준화 설계</span></div><p>Emerson은 최대 두 대의 전송기와 센서 네 개, 압력조절·유량표시·차단밸브를 스테인리스 패널 하나에 사전 배선·배관한 Rosemount 105D를 공개했습니다.</p></div>
   <article class="reportBody staticContent"><div class="newsArticle">
@@ -10587,6 +10730,7 @@ reports.push({"id":"261218","date":"2026-12-18","title":"AI 에이전트가 로�
 reports.push({"id":"261219","date":"2026-12-19","title":"말로 입력한 설비 이상을 승인된 조치로 바꾸는 오프라인 AI 작업지원 HMI","axis":"인공지능 제어·현장용 컴퓨터·전기·제어","category":"오프라인 설비 이상대응 지원","tags":["작업지원 HMI","오프라인 AI","Wnn","이상 초동대응","승인절차"],"summary":"오므론 디지털은 작업자가 평소 쓰는 말로 설비 이상을 입력하면 장비·알람 정보로 자료를 좁히고 출처와 승인된 조치절차를 기존 조작화면에 표시하는 오프라인 작업지원 HMI를 공개했습니다.","discovery":"현장표현 정규화, 장비기종·알람 문맥, 승인문서·출처, 결과기록·관리자 확인을 외부망 없이 기존 HMI에 넣어 설비 이상 초동대응을 한 화면에서 지원하는 구조","why":"12월 16일 발표는 일반 챗봇과 달리 장치 내 오프라인 실행, Wnn 용어정규화, 장비·알람 필터와 승인절차만 표시하는 현장 HMI 구조를 12월 21일 상용제공 일정과 함께 공개했습니다.","study":"AI, HMI, PC, PLC, Wnn, 작업지원 HMI, 오프라인 실행, 용어 정규화, 승인절차","companies":"오므론 디지털은 작업지원 HMI를 제공하고 한국오므론제어기기와 OMRON Electronics Korea는 국내 적용·호환·지원 가능 여부의 공식 문의경로입니다.","poc":"복제 HMI에서 현장문장 100건, 기종·알람 100조합, 승인차단 90건과 오프라인 검색 100회를 시험하고 기존 문서검색 대비 시간·오선택·문의 수를 비교합니다.","caution":"공개 내용: 12월 21일 제공, 오프라인 검색·승인절차·기록구조. 현장 확인: 검색정확도·응답시간, 국내 호환기종·라이선스, 문서 개정배포와 실증성과.","source_use":"12월 16일 OMRON 출시자료를 최신 근거로 사용하고 서비스페이지, Wnn 공식실적과 한국 법인·솔루션 문의경로를 구조·기반·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"오프라인 이상대응 HMI","change":"알람화면에서 현장말을 승인절차와 출처로 바로 바꿉니다.","check":"오답 100건의 출처·승인버전·검색시간을 대조합니다."}});
 reports.push({"id":"261220","date":"2026-12-20","title":"로봇·서보·I/O·비전을 한 PC 제어계층에 묶는 가와사키-베크호프 개방형 컨트롤러 구상","axis":"PC 제어·로봇·산업용 통신","category":"개방형 차세대 로봇 제어","tags":["PC 기반 제어","개방형 로봇 제어","EtherCAT","TwinCAT","차세대 컨트롤러"],"summary":"가와사키중공업과 베크호프는 로봇의 실시간 모션과 시스템 제어를 중앙 컨트롤러에 두고 EtherCAT으로 컨베이어·서보·설비·I/O·비전을 연결하는 개방형 차세대 로봇 제어 구상을 공개했습니다.","discovery":"로봇 모션·안전·시스템 제어와 주변 EtherCAT 장치를 개방형 소프트웨어 플랫폼 및 PC 기반 제어환경에 배치하는 결합구조","why":"최근 24시간에 더 새로운 구조 발표가 없어, 12월 14일 공식 재게시로 지난 일주일에 반복된 개방형 로봇 제어 흐름의 실제 장치배치와 후속 시험항목을 선정했습니다.","study":"PC, PLC, HMI, IT, I/O, CPU, EtherCAT, TwinCAT, MOU, 지터, 개방형 로봇 제어","companies":"가와사키중공업은 차세대 로봇 컨트롤러를 개발하고 베크호프는 EtherCAT과 TwinCAT 기반 PC 제어를 제공하며 두 회사의 한국 법인이 적용기종과 평가환경의 공식 문의경로입니다.","poc":"복제 셀에서 8시간 동안 로봇 완료신호, 서보 위치, 비전 트리거와 I/O를 수집하고 99.9백분위 시간차·프레임 누락·안전정지·복구시간을 기존 구성과 비교합니다.","caution":"공개 내용: 협력범위와 장치배치. 현장 확인: 지원기종·실행하드웨어·제어주기·안전등급·출시일과 생산현장 성과.","source_use":"12월 14일 베크호프 공식 재게시를 주간 근거로 사용하고 11월 27일 공동발표 원문, EtherCAT·TwinCAT 기술자료와 국내 법인 연락경로를 구조·기반·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"개방형 로봇 PC 제어","change":"로봇 모션과 주변 EtherCAT 장치를 한 제어계층에 묶습니다.","check":"8시간의 주기·누락·안전정지·복구시간을 비교합니다."}});
 reports.push({"id":"261221","date":"2026-12-21","title":"센서 4개와 500 psig 유입을 한 패널에 묶은 Rosemount 105D 액체분석 구조","axis":"예지보전·센싱·제어반 축소","category":"표준형 다중 액체분석 패널","tags":["액체분석 패널","다중센서","시료조절","냉각수 감시","표준화 설계"],"summary":"Emerson Rosemount 105D는 최대 두 전송기와 센서 네 개, 압력조절·유량표시·차단밸브를 스테인리스 패널 하나에 사전 배선·배관해 냉각수와 공정수의 여러 화학상태를 함께 측정합니다.","discovery":"센서 네 개, 두 전송기, 산업용 시료압력 조절과 저유량 셀을 단일 주문·공장조립 패널로 결합해 반복 설치의 측정조건을 표준화한 구조","why":"최근 24시간에 더 새로운 센싱구조가 없어 12월 14일 공식 발표 중 센서수·압력·온도·유량과 기존 105P 대비 구조차이를 정량 공개한 105D를 선정했습니다.","study":"pH, ORP, OEM, I/O, SST, HT, psig, barg, 로터미터, Rosemount 105D, Rosemount 105P, 시료조절","companies":"Emerson은 Rosemount 105D와 액체분석 센서·전송기를 제공하며 한국에머슨 오토메이션 솔루션즈와 계측기술 문의페이지가 국내 적용·인증·서비스의 공식 접촉경로입니다.","poc":"기존 계측점과 30쌍 병행채취, 압력·유량 단계시험, 농도 계단응답과 72시간 PC 수집을 수행해 편차·응답시간·누설·설치인시·결측률을 비교합니다.","caution":"공개 내용: 최대 네 센서, 500 psig 유입, 표준 0~65°C와 HT 0~100°C. 현장 확인: 센서조합·정확도·위험지역 적합성·교정과 실제 설치시간.","source_use":"12월 14일 Emerson 출시자료를 최신 주간근거로 사용하고 제품페이지, 105D·105P 사양서, 공식 비교표와 계측서비스 경로를 구조·비교·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"표준형 다중 액체분석 패널","change":"현장 조립 대신 센서 4개와 시료조절을 한 패널로 냅니다.","check":"압력·유량·온도별 측정편차와 설치시간을 비교합니다."}});
+reports.push({"id":"261222","date":"2026-12-22","title":"추가 뮤팅 센서 없이 팔레트 형상을 판별하는 SICK DCM4 안전 라이트커튼 구조","axis":"전기·제어·안전센싱","category":"형상판별형 안전센싱","tags":["안전 라이트커튼","형상인식","뮤팅 대체","PL e·SIL 3","Safety Designer"],"summary":"SICK DCM4는 수평 deTec4의 차단광에서 물체 크기·간격·개수·방향·순서를 판별해 적합한 이송공정에서 추가 뮤팅 센서 없이 팔레트와 사람을 구분합니다.","discovery":"추가 뮤팅 센서의 순서신호 대신 수평 라이트커튼 자체의 차단광 패턴으로 물체형상과 통과조건을 판별하고 PL e·SIL 3 안전출력을 결정하는 구조","why":"최근 24시간에 더 새로운 안전센싱 발표가 없어 12월 15일 SICK 공식자료 중 형상판별 매개변수와 2m/s·750mm·2스캔 조건을 공개한 DCM4를 선정했습니다.","study":"DCM4, ESPE, PL, SIL, OSSD, PC, SPS, Safety Designer, deTec4, deTem4, 뮤팅, 블랭킹","companies":"SICK Korea는 deTec4·deTem4 안전센서, DCM4 확장모듈과 Safety Designer를 제공하며 국내 본사·동탄 혁신센터와 공식 기술대리점이 적용·평가품·기술지원 문의경로입니다.","poc":"0.2~2.0m/s 팔레트 250회와 사람·동행침입·규격외 물체를 시험해 패턴판별, OSSD 응답, 실제 정지거리와 재시작 인터록을 기존 뮤팅 구성과 비교합니다.","caution":"공개 내용: PL e·SIL 3·Type 4, 최대 2m/s, 최소 750mm와 형상판별 조건. 현장 확인: 동행침입 차단·정지거리·오분류·설정변경 관리.","source_use":"12월 15일 SICK 발표를 최신 주간근거로 사용하고 제품군 사양서, deTec4 사용설명서, Safety Designer 릴리스노트·제품페이지와 한국법인 문의경로를 구조·검증·접촉 보조근거로 구분","sourceCount":6,"weekly":{"topic":"팔레트 형상인식 안전센서","change":"외부 뮤팅 센서 없이 차단광 패턴으로 사람과 자재를 가릅니다.","check":"2m/s 이하에서 형상·간격·동행 침입 차단을 시험합니다."}});
     reports.sort((a,b)=>a.date.localeCompare(b.date));
     reports.splice(0,reports.findIndex(r=>r.date>='2026-09-14'));
     const weeklyNotes={
@@ -10948,7 +11092,7 @@ reports.push({"id":"261221","date":"2026-12-21","title":"센서 4개와 500 psig
       261025:[16,16,17,12,13,8],261026:[16,16,17,13,13,8],261027:[16,15,16,12,13,8],261028:[17,16,16,13,13,8],
       261029:[17,16,16,13,13,8],261030:[16,16,16,13,13,8],261031:[17,16,15,13,13,8],261101:[17,16,16,13,13,8],
       261102:[16,15,13,13,13,8],261103:[17,16,16,13,13,8],261104:[17,15,17,12,13,8],261105:[17,16,16,13,14,8],261106:[17,16,17,12,13,8],261107:[17,17,16,12,12,8],261108:[18,18,17,13,10,8],261109:[17,17,16,13,11,8],261110:[18,17,17,13,11,8],261111:[18,18,17,13,10,8],261112:[18,17,16,12,12,8],261113:[18,17,15,14,12,8],261114:[18,17,14,14,12,8],261115:[18,17,15,14,10,9],261116:[18,18,15,14,11,8],261117:[18,18,16,14,12,9],261118:[19,18,14,14,12,9],261119:[19,18,15,14,14,9],261120:[19,18,16,13,12,9],261121:[20,18,17,14,12,8],261122:[20,18,17,14,11,8],261123:[19,18,17,14,11,8]
-    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9],261219:[18,17,14,14,13,8],261220:[17,17,13,14,14,8],261221:[19,18,14,13,12,8]};
+    ,261124:[18,18,12,14,14,9],261125:[19,18,15,14,14,9],261126:[19,18,16,13,14,9],261127:[18,17,15,14,12,8],261128:[18,17,15,14,12,8],261129:[18,17,14,14,13,8],261130:[18,18,14,14,12,8],261201:[17,17,14,14,13,8],261202:[18,17,16,13,14,8],261203:[18,17,17,13,10,8],261204:[18,18,16,13,12,8],261205:[19,18,16,14,9,8],261206:[19,18,15,14,10,8],261207:[19,18,16,14,9,8],261208:[19,18,16,14,13,8],261209:[19,18,16,13,14,8],261210:[19,18,16,14,13,8],261211:[19,19,17,14,12,8],261212:[19,18,16,14,13,8],261213:[19,18,16,13,13,8],261214:[19,18,15,13,13,8],261215:[18,17,15,13,11,8],261216:[19,18,16,14,13,8],261217:[19,18,17,14,12,8],261218:[19,19,17,14,14,9],261219:[18,17,14,14,13,8],261220:[17,17,13,14,14,8],261221:[19,18,14,13,12,8],261222:[19,18,16,14,12,8]};
     function drawEvaluation(){const rows=[...reports].sort((a,b)=>b.date.localeCompare(a.date)),grade=n=>n>=90?'A+':n>=85?'A':n>=80?'B+':n>=75?'B':n>=70?'C+':'C',totals=rows.map(r=>(evalScores[r.id]||[]).reduce((a,b)=>a+b,0));$('#evalRows').innerHTML=rows.map(r=>{const s=evalScores[r.id]||[0,0,0,0,0,0],total=s.reduce((a,b)=>a+b,0);return `<tr><td>${r.date.slice(2).replaceAll('-','.')}</td><td class="evalTitle">${r.title}</td>${s.map(v=>`<td>${v}</td>`).join('')}<td><b>${total}</b></td><td><span class="evalGrade">${grade(total)}</span></td></tr>`}).join('');$('#evalCount').textContent=rows.length+'건';$('#evalAverage').textContent=(totals.reduce((a,b)=>a+b,0)/Math.max(totals.length,1)).toFixed(1)+'점';$('#evalHighest').textContent=Math.max(...totals,0)+'점'}
     function bindReaders(){$$('[data-read]').forEach(b=>b.onclick=()=>openReader(b.dataset.read))}
     function highlightRoot(root,term){if(!term)return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){const n=walker.currentNode,p=n.parentElement;if(n.nodeValue.trim()&&!['SCRIPT','STYLE','MARK'].includes(p?.tagName))nodes.push(n)}let hits=0;for(const n of nodes){if(hits>=250)break;const text=n.nodeValue,low=text.toLowerCase(),needle=term.toLowerCase();if(!low.includes(needle))continue;const frag=document.createDocumentFragment();let at=0;while(hits<250){const i=low.indexOf(needle,at);if(i<0)break;frag.append(text.slice(at,i));const mark=document.createElement('mark');mark.textContent=text.slice(i,i+term.length);frag.append(mark);at=i+term.length;hits++}frag.append(text.slice(at));n.replaceWith(frag)}}
